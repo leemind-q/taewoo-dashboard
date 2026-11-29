@@ -2,62 +2,41 @@
   "categories": {
     "IT": [
       {
-        "title": "KT, 소상공인 'AI 홍보 비서' 출시…매출 분석 강화",
-        "link": "https://n.news.naver.com/mnews/article/003/0014351159",
+        "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글플레이 매출 1위",
+        "link": "https://n.news.naver.com/mnews/article/421/0009315859",
         "source": "네이버 뉴스"
       },
       {
-        "title": "스마일게이트 'E7WC 2026' 마무리…7세트 접전 끝에 '키스' 무패 우승",
-        "link": "https://n.news.naver.com/mnews/article/092/0002447370",
+        "title": "카이스트·칼텍, 욕창 위험 측정하는 피부 패치 개발… 배터리 없이 작동",
+        "link": "https://n.news.naver.com/mnews/article/366/0001208001",
         "source": "네이버 뉴스"
       },
       {
-        "title": "AI비서에 맡긴 내 비밀번호…정말 괜찮을까[피클 돌풍③]",
-        "link": "https://n.news.naver.com/mnews/article/003/0014350670",
+        "title": "이노스페이스, 내일 새벽 준궤도로켓 '세빛' 시험비행 재도전",
+        "link": "https://n.news.naver.com/mnews/article/001/0016469136",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'얇은 무선 패치로 욕창 위험 살핀다' 피부센서 개발",
-        "link": "https://n.news.naver.com/mnews/article/014/0005611135",
+        "title": "공소청 상고 포기에 카카오 김범수 3년만에 '완전 무죄'...카카오 인적분할 '가속 페달'",
+        "link": "https://n.news.naver.com/mnews/article/661/0000087195",
         "source": "네이버 뉴스"
       },
       {
-        "title": "지난해 R&D 투자 139조원…GDP 대비 세계 2위",
-        "link": "https://n.news.naver.com/mnews/article/277/0005849196",
+        "title": "작년 국내 R&D 투자는 총 139조원…GDP 대비 5%로 세계 2위",
+        "link": "https://n.news.naver.com/mnews/article/001/0016469419",
         "source": "네이버 뉴스"
       }
     ],
-    "반도체": [
-      {
-        "title": "\"이재용, '반도체 장기구매할게' 머스크에 '그럼 뭘 해줄건데'\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TjBVSEh1SHQ5RXFaM0tOSHBrMzZmTDJPUzhINVlFN29Ea2ZVaGs5c0Vya1R2aTZHUEY2R2VmNnR2YW1pZXROY2ZwaTRkZXhXWkVoc1h3S1V5RE3SAWBBVV95cUxNbWxwczBRbUktS3BrampndUk4bDdxODRSMHA2VXVjMjk4ZTk4Tm5SVW1UNU1xVjMtNXg2eVNSdG9Sa1JFLTJxc3FhQUE4WDJQRlEyazMyV0didWNXd05tSEU?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "화웨이 “美제재 덕에 기술 자립”… 中 ‘AI 반도체 3종 세트’ 가속도 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFB1a3dEWmtSVlg5azBzcWVVeGxhNHlDdURSSnBZenVTcm9iYkpEUEUxeFBucGEwZHowSXF2VFlpRGs2S3FqOURzQnlYcEN2YmJSMnRfS2stekNNUVJwT3AxNGxyMC1naEVDYnFKaXFaRHRnMmMxQUIyekRzbEc0RmlTOA?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00RERSLUljaDE0V2NSUWdUWkQwbUNvM3VlU245d1hsdTF3YmsySjFia09WUnVTWE1GWXFEaTNIQUE5VnVuRVlsME9veURCeGJIVktleUxJTHQtV1E?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "엇갈린 대기업 신용공여…방산·제철 늘고, 반도체·석화 줄었다 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6WlctaTBlbmstR2dFNFZqTTJEeFdWdS1ER1kwY3U0ampjMm51YzItNUZwbDc0WHZaQlFXVFdSZFlsWldZZkVlX1RjOUU5Q1RRSk5OeEduRGEyTVJMaFlKbmx3TThHTkR4ZUdr0gFwQVVfeXFMT0tfSVNHOVkyQ2RBQnVKVmNrMmtmVFhpWGh6OFVqYjk2MGYtVXNSalB0bWpRdkRJMFhwQzFlQjlUM2w2U3UzMUZRbW5ubU1odXFGXzk2TlVidXBGVEI1c3l6OTR5Q2pNbHJpT3MxbVQxNg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체 호황에도 ‘소비 절벽’…10가구 중 4가구 '이자 적자' - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WektJa01JeVN4bjFBNDZrWHBDTkM5VU9kb25ZaE1QNkNRRDJMUFA3d2dUU0hka05pUUhjeWh2Zk5HLTYzSzI0UnF3SDQ1cTVyc2RGWDhaVFFnNmN2dmpNdEo5aDBKMmxmNTBQVWNnX0xxYW8?oc=5",
-        "source": "구글 뉴스"
-      }
-    ],
+    "반도체": [],
     "AI": [
       {
-        "title": "안성시 공직자 ‘인공지능(AI) 활용 바이브 코딩’ 특별 교육 실시 - 시사안성",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdDU1MTVxVi05cDBZMUNiVnltaGVMcGFTM2ExQnJVWDhQMWF4Y0V1Uy1mMkwwR1RSYnpFd1o2a1A3N0NUMXowRmhZT21kVXhtdzMyMEF5S043Q29pUjhramdYRFpPY1BBVC1YQw?oc=5",
+        "title": "수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결 - DongA Science",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbGtyenZqOG5sdjFrLUxPUnMwQ1MxYWowU1FFZXlqWE1YbHZEMlRTMDgzMTR3NWxPTHZORmZaT2NxeGNBR3YtUng2bEJmb0dNLTJVdA?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "세계가 주목하는 스마트시티로…안양시, 인공지능(AI) 선도 도시 도약 - 산경일보",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZ3c5cGdUWXo0Rk55YTFCTW5qQ3BTcTZ0ZGZKLWJ5aVV3bzFIQS1kcWwyTzdUT0t0MFdQTGhxV0RzTExUYVJxS2YwMFkxanFqWW5xbG5LSTN3cnZ1Q2FhdFM0Sk9qU2tPM0lHWXlfWFo?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -66,13 +45,8 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "이재명 대통령, 강원 동해시 'GS 인공지능 데이터센터' 착공식 참석… \"AI 선도국가 내일 비출 것\" - 뉴스21 통신",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DQUt4bkthd05CYXBHRlpKWGxVckdnRWhDc0hxTTYxVzItamM3WlpvZkhpQ0tmUjBjZWJXcnRzT2JFbnUzN0dZVXlRam42TkxZX24xZldB?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "제주 AI 정책 컨트롤타워 ‘인공지능전략위원회’ 출범 - 제주매일",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Q1NiZmNqR1ltUkJEaWF4V1lCOVVRak1uSEFqal9iY2h0QkNnZk52MGJ3UTJCUVZiU1g4YkpSRENXb0dwMXpNU1dDQldpMjViTzRKZnpFNldQMk5fUkJTbVF4MWpxQVhqVGYtZA?oc=5",
+        "title": "시민과 인공지능(AI)으로 그린 미래 도시…‘2026 인천 창의X디자인 위크’ 마무리 - 경기신문",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WbjNtdjJvWUVNWHF4bTdwWTNFTWVvWlJ3ZmlLNVdoSXliVUVkMkQ0RjN3SkJqTWpOcGZTU0xGWExHVmJtUE1yOVdYaTVWZFlwWHJFSTFLN0U3WDJUbENFUFZR?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -83,31 +57,31 @@
     ],
     "사회": [
       {
-        "title": "강풍 몰아친 제주, 패널에 깔려 1명 병원 이송…항공기 68편 결항·시설물 피해 속출",
-        "link": "https://n.news.naver.com/mnews/article/014/0005611053",
+        "title": "남경필 장남, 출소 뒤 전 연인 폭행·스토킹 혐의…경찰, 구속영장 신청",
+        "link": "https://n.news.naver.com/mnews/article/022/0004178803",
         "source": "네이버 뉴스"
       },
       {
-        "title": "1억원의 주인공은?…12월 1일 '모두의 아이디어' 톱5 경연",
-        "link": "https://n.news.naver.com/mnews/article/001/0016469420",
+        "title": "“로또 3등 당첨 축하합니다…이런, 번호 알려드렸는데 안사셨어요?”",
+        "link": "https://n.news.naver.com/mnews/article/009/0005770349",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘마약 투약’ 남경필 전 지사 아들, 출소한 지 1년 만에 또 구속 기로… 전 연인 폭행·스토킹 혐의",
-        "link": "https://n.news.naver.com/mnews/article/021/0002836240",
+        "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
+        "link": "https://n.news.naver.com/mnews/article/003/0014350889",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"맛있는 것 사줄게\"…12세 초등생에 술 권하고 강제 추행한 남성 집유",
-        "link": "https://n.news.naver.com/mnews/article/469/0000968321",
+        "title": "서울 대치동 아파트 1층서 불…70대 부부 숨져",
+        "link": "https://n.news.naver.com/mnews/article/003/0014351141",
         "source": "네이버 뉴스"
       },
       {
-        "title": "평양 중앙동물원[북한 영상]",
-        "link": "https://n.news.naver.com/mnews/article/056/0012303081",
+        "title": "日 성인물 배우들 불러 ‘원정 성매매’…시간당 최대 1000만원 받았다",
+        "link": "https://n.news.naver.com/mnews/article/018/0006417199",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-11-29 03:33"
+  "updated": "2026-11-29 13:01"
 }
