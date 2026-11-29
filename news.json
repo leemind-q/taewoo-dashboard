@@ -2,41 +2,62 @@
   "categories": {
     "IT": [
       {
-        "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글플레이 매출 1위",
-        "link": "https://n.news.naver.com/mnews/article/421/0009315859",
+        "title": "뭐 얼마나 썼다고 월 18만원 ‘순삭’…한국인들 매달 꼬박꼬박 내는 ‘이 돈’ 역대 최대",
+        "link": "https://n.news.naver.com/mnews/article/011/0004687394",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카이스트·칼텍, 욕창 위험 측정하는 피부 패치 개발… 배터리 없이 작동",
-        "link": "https://n.news.naver.com/mnews/article/366/0001208001",
+        "title": "韓 연구진, 뇌에 항암제 전달하는 나노 로봇 개발…뇌종양 치료 효과 높였다",
+        "link": "https://n.news.naver.com/mnews/article/023/0004012306",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이노스페이스, 내일 새벽 준궤도로켓 '세빛' 시험비행 재도전",
-        "link": "https://n.news.naver.com/mnews/article/001/0016469136",
+        "title": "LGU+, 30일부터 전국 5G SA 서비스 개시…내달 5일 네트워크 슬라이싱 실증",
+        "link": "https://n.news.naver.com/mnews/article/030/0003490903",
         "source": "네이버 뉴스"
       },
       {
-        "title": "공소청 상고 포기에 카카오 김범수 3년만에 '완전 무죄'...카카오 인적분할 '가속 페달'",
-        "link": "https://n.news.naver.com/mnews/article/661/0000087195",
+        "title": "우체국서 등기 수취인 11만명 정보 유출",
+        "link": "https://n.news.naver.com/mnews/article/015/0005359579",
         "source": "네이버 뉴스"
       },
       {
-        "title": "작년 국내 R&D 투자는 총 139조원…GDP 대비 5%로 세계 2위",
-        "link": "https://n.news.naver.com/mnews/article/001/0016469419",
+        "title": "이노스페이스, 내일 새벽 로켓 ‘세빛’ 3개월 만에 재발사 도전",
+        "link": "https://n.news.naver.com/mnews/article/023/0004012307",
         "source": "네이버 뉴스"
       }
     ],
-    "반도체": [],
-    "AI": [
+    "반도체": [
       {
-        "title": "수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결 - DongA Science",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbGtyenZqOG5sdjFrLUxPUnMwQ1MxYWowU1FFZXlqWE1YbHZEMlRTMDgzMTR3NWxPTHZORmZaT2NxeGNBR3YtUng2bEJmb0dNLTJVdA?oc=5",
+        "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55TzJKbzJ6WWJlVkx1TVRuMUpzRFRaRy1MRlJUOTFCc0lDQkFlR2hKNmZFVi1lUXBlOUdYWnVpeFFsd2d1bHNKUTNjVFY0SzNnd1ZjNmdteVZCdU3SAWBBVV95cUxOWjl1eXg3aDlzUktpWmpJS3dvV1NVdkJhWGwwcXBLMjE5Rm9fSk96Z0RSVXkySVJ2UnozTktuZlMwLWJjZVJ0WmRtS3AxSkpxX2k4eS1BT3JRNWVkR2JmZmY?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "세계가 주목하는 스마트시티로…안양시, 인공지능(AI) 선도 도시 도약 - 산경일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZ3c5cGdUWXo0Rk55YTFCTW5qQ3BTcTZ0ZGZKLWJ5aVV3bzFIQS1kcWwyTzdUT0t0MFdQTGhxV0RzTExUYVJxS2YwMFkxanFqWW5xbG5LSTN3cnZ1Q2FhdFM0Sk9qU2tPM0lHWXlfWFo?oc=5",
+        "title": "李대통령 \"호남 반도체 팹 유치에 정치적 운명 걸 것…수도권 전력·용수 우려\" - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMDRydkNnNmNGdTc1RkhLendyVDU1UWE5YnIwMkJRd1dwT25tN2RqNW1Xa2xhOW1YWHVVYUJ3cWRmdUtWbV9LdUk0M0ZreUx1UzEzNW5JeGhlNzM4cXc2WlFZa094MVB4RlRPZ3NUdDM?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "AI 반도체 호황, 금융이 변수 - 광주드림",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zS3QzTGduSzIzeWVTSFhaaEJDR2tHOFo4NEdpc0xDZWp2ZS1PLWV1RlMyRjJ5azB0bE9PTTB4V3dOdGREVjZJWUI3T0FfVTdZbUo1ZU1XUEc0cFdsU2lJcmlCVHZpQjdvQ3c?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "美, 한국 반도체 증설까지 문제 삼아…삼성·SK 내년 투자 부담 커진다 - 스트레이트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GM2Jod1VhaU1KUUhTZkpCVGh0cVl2TUFTNkVmendlVlBpaG9seFgwOThtaVJQd1dDUTFUN3ZiNTcxUUNYQVNPMnRYMFFoM05FOHFxWmloU1Y0dmhvNTIybGhGeUx0R0wwbzB5OFhDOEpLaHfSAXdBVV95cUxQQWJhWVNPS1N3MjV3eW5IRzdnZHlvUWRTSEJfYWE2YW0wSmJ1dXR3UVJMdHVVQ3cxQndJNEp6WktiMHBJcldDamlKQk9jN1pJaG44djRPYXRTaDM3V3NCUm9kaE5YZDlBaWJta1FUd2otdVladU1WMA?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "‘반도체 초과이익’ 576조원 어디로?… 올해 소비로 갈 몫은 1%뿐 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXQ1Z0hlTGdNRlNvLWFHaFItb2dLaWxFTU43MDFLTkFxTjZBV3ZjQTZPamZ5TWxNWG5oS1NUT2tDVEJwaFBrbmVCVXh3bnNVMnE4d2pIR190QlVpWlo5bUxETXYzT1ppVUtOUjFaT0tCcERSd2ZpemlLcExvcnl1Tkw1OHJpaGVRV1YxMnJB?oc=5",
+        "source": "구글 뉴스"
+      }
+    ],
+    "AI": [
+      {
+        "title": "안성시 공직자 ‘인공지능(AI) 활용 바이브 코딩’ 특별 교육 실시 - 시사안성",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdDU1MTVxVi05cDBZMUNiVnltaGVMcGFTM2ExQnJVWDhQMWF4Y0V1Uy1mMkwwR1RSYnpFd1o2a1A3N0NUMXowRmhZT21kVXhtdzMyMEF5S043Q29pUjhramdYRFpPY1BBVC1YQw?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -45,8 +66,13 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "시민과 인공지능(AI)으로 그린 미래 도시…‘2026 인천 창의X디자인 위크’ 마무리 - 경기신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WbjNtdjJvWUVNWHF4bTdwWTNFTWVvWlJ3ZmlLNVdoSXliVUVkMkQ0RjN3SkJqTWpOcGZTU0xGWExHVmJtUE1yOVdYaTVWZFlwWHJFSTFLN0U3WDJUbENFUFZR?oc=5",
+        "title": "우송대, '인공지능(AI) 산학협력 및 공동연구 포럼' 개최 - 중도일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWN2hKZzdPMW5RcGc1NS1RN3BJRVRXNUxsbzlvWGI3aG54OFFhZ05nZDVYTktiSjJ4TEp0bncySjBsRUdOc1VxQ3pNeUVUMFlmUUNQM0dqMWhqNHlUcmZEeW1oQTI?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "시민과 인공지능(AI)으로 그린 미래 도시… ‘2026 인천 창의X디자인 위크’ 마무리 - 경기종합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUUhHOG9mdjlwWDRJSy1ZU2poVVdPU0JVWXhrMEUyVERkZmZDMUNLNk9sMUU3dlBGZHBrbDVSNXIwMkR2UXRrNTZ6MnVXaVdqM2lLR1RIdW5iUXU0cmFPWHE4WE9TUXJKTVYwQUQ1bjZCanBG?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -57,31 +83,31 @@
     ],
     "사회": [
       {
-        "title": "남경필 장남, 출소 뒤 전 연인 폭행·스토킹 혐의…경찰, 구속영장 신청",
-        "link": "https://n.news.naver.com/mnews/article/022/0004178803",
+        "title": "군산 도시통합센터 화재…CCTV·버스정보 오류",
+        "link": "https://n.news.naver.com/mnews/article/422/0000931138",
         "source": "네이버 뉴스"
       },
       {
-        "title": "“로또 3등 당첨 축하합니다…이런, 번호 알려드렸는데 안사셨어요?”",
-        "link": "https://n.news.naver.com/mnews/article/009/0005770349",
+        "title": "삼성라이온즈, 9번째 우승 기념 20억원 기부…구단 '9배 매칭'",
+        "link": "https://n.news.naver.com/mnews/article/031/0001079336",
         "source": "네이버 뉴스"
       },
       {
-        "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
-        "link": "https://n.news.naver.com/mnews/article/003/0014350889",
+        "title": "로또 추첨 후 예상번호 바꿔치기해놓고 \"샀으면 당첨인데\" 문자",
+        "link": "https://n.news.naver.com/mnews/article/082/0001409390",
         "source": "네이버 뉴스"
       },
       {
-        "title": "서울 대치동 아파트 1층서 불…70대 부부 숨져",
-        "link": "https://n.news.naver.com/mnews/article/003/0014351141",
+        "title": "설악산서 실종된 80대…영하 추위 속 하룻밤 만에 구조 [세상&]",
+        "link": "https://n.news.naver.com/mnews/article/016/0002729962",
         "source": "네이버 뉴스"
       },
       {
-        "title": "日 성인물 배우들 불러 ‘원정 성매매’…시간당 최대 1000만원 받았다",
-        "link": "https://n.news.naver.com/mnews/article/018/0006417199",
+        "title": "자정 넘어 즐기는 서울광장 스케이트장…내달 18일 개장",
+        "link": "https://n.news.naver.com/mnews/article/014/0005611220",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-11-29 13:01"
+  "updated": "2026-11-29 21:25"
 }
