@@ -2,35 +2,40 @@
   "categories": {
     "IT": [
       {
-        "title": "5G 무제한에 덜 쓰면 포인트로…KT, 디지털 통신 브랜드 냅냅 출시",
-        "link": "https://n.news.naver.com/mnews/article/055/0001407192",
+        "title": "크래프톤, 대학생 AI 인재 키운다…장학금 1000만원에 인턴십 급여도",
+        "link": "https://n.news.naver.com/mnews/article/018/0006418980",
         "source": "네이버 뉴스"
       },
       {
-        "title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
-        "link": "https://n.news.naver.com/mnews/article/001/0016475092",
+        "title": "넷플릭스, 광고 사업 27개국으로 확대…“K콘텐츠 팬을 브랜드 팬으로”",
+        "link": "https://n.news.naver.com/mnews/article/030/0003492423",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"이 요금제가 더 유리합니다\"…이통3사 '최적요금제 고지제' 3일 시행",
-        "link": "https://n.news.naver.com/mnews/article/003/0014356104",
+        "title": "올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
+        "link": "https://n.news.naver.com/mnews/article/374/0000547066",
         "source": "네이버 뉴스"
       },
       {
-        "title": "아모데이 앤트로픽 CEO “차기모델 훈련 6주 이상 연기”",
-        "link": "https://n.news.naver.com/mnews/article/029/0003062025",
+        "title": "카카오엔터 등 18명 '저작권 보호 대상'…불법유통 대응 공로",
+        "link": "https://n.news.naver.com/mnews/article/008/0005449364",
         "source": "네이버 뉴스"
       },
       {
-        "title": "우정사업본부 “인터넷우체국 해킹 피해 손해배상”",
-        "link": "https://n.news.naver.com/mnews/article/056/0012304569",
+        "title": "올해의 여성과학기술인에 조윤경 UNIST 교수 등 3명",
+        "link": "https://n.news.naver.com/mnews/article/001/0016476232",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "반도체 다음 주자는?…뷰티·푸드 등도 수출 역대 최대 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BV2VXVWZ4RnhJY1htZDBXa29KTzc2N3pDZFRJUHdTUUdvcHNQWDRucDdTZUpIMVlLSnVhc2x6X2plbnRvenA2eTU0Ykxha2N5Z21zcWRxNVpYR0FReWlKeEhWZkRJUQ?oc=5",
+        "title": "中 광물 수출 통제, 반도체 소부장 공급망 위기 현실 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZZGY5NTl3czZuNUF3ZVNsMFYxcDZNZTZhUDRMTzBBVm5Kd2NaMi12ZHlFekZCVXRQMFk0dFhxclNxeGJlV3pKeHhEbDZFUQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌나 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0X2VJSDZYUzJDLXZYbFgtejJMS3ZBeUNrMlhSTHFWTkZvUTRfbHJnbkZCenBBaW52XzVNWmZoeFBhUjVNSm5FSXdEeEY1WVBrdGhBTHRB?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -39,75 +44,70 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "AI가 키운 반도체 생산 전쟁, 파운드리 - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxaUpSZWhiRUdZc2pDTDNIQW1DVVFBNGZYSDV0NGt0MnNJU081VXItbDVJSGtKYWFVM0k4UjYxSTBrd1N0UHpaNVJkSDlLdUdfejVxT1VNenFsMDVocFo5VDFOblEwQWxOVVJicWRuNWNUdms?oc=5",
+        "title": "\"기존 장비 수리·유지 보수까지 규제\" 美, 中 반도체 산업 명줄 끊기 나서 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazhpeGE2UGRzVjNwbUlzcTlBYkJJMDd6ZjVnUTViZmlJbi1UN3dBMjl4QmlKRGlfQVhWUlFjTmEwY29QN00tTkhBaTdiUTlvUDRiV2VrSFJoUU5fOGpuQUV4cTFBaTZiZnF4OWRVSEx3V0RwckFYOTNFOF9KWldxclptSQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니 - 지디넷코리아",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xcVVHbkhleWgxQTV2Yk13enFaSzR4bVkwX0xBM3hBOC1aZkY2Nnd6TTlLUENydGJ0Tl9Zc2w1SURvSGpOVVFTRWc3b0lBLTZNOHZySmtR?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "젠슨 황 \"中에 반도체 안 빼돌려…앨리스 황, 中 간첩이라 생각 안 해\" - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUVDU1BNQ2txUnNKOTZGWjdGbUVpM2dpcEFEc1dlRk9fRUpxLV9zUTAyeXh6TDVvUDFkVVMtd29kMnVhbU1KTU5nYmNVU0cwZ2ExRDFtRGwwclNxdGQyT2Z1ZUUzR2tqd0xRMmFuSzJldFRmcXFkOEkzRExPOWs2UVNYYXo2MHJkdkxLM2NJNVZlOWJvZDZCRjlhT3B2Zw?oc=5",
+        "title": "OCI, SK실트론과 반도체용 폴리실리콘 공급 계약…8065억 규모 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdDY0aFN3Sjg1VXRZRGF3VWMwSl9LbmlRVmNicl9qVFE0TTU5YWxEckhLaVZYUy1QLUpqRGtVQUpqQU9hN2dFQy1OWlh2dw?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
       {
-        "title": "“해외 유료 AI 90% 성능을 무료로”…정부, ‘모두의 AI’ 15일 출시 - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9weUQ5eWwtSXQ5bnNvUHR5OEhsbU9iMWp3Q3dBWnpmQkVIOXdLbm5UQ2FxMEJaQWVwbkpUOTJtUlA4VjhkYjhMcXZNSDZ4ckZwWk0yQktKa1llaVBjTF9XbFpMZ1JoM0wyUnBV?oc=5",
+        "title": "국민 인공지능 이름 '모두의 AI'로 확정…이달 15일에 나온다 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZaDV5OWVJVUxfdndnUDZrakp2LWthMGdJOTVJTmZVU1pCSmxTX1dYZXphZUE2MmZVVEJjeUJvcGZzXzlTUWlVeHRMOVlkSXNNbHNMbE5qRmdfeWpLMmdFX0VjOXZoWHNCcGxOX09wSlE?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[포토뉴스]고성교육지원청 6급 중간관리자 대상 생성형 인공지능(AI) 활용 연수 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTSjUwUHdhYjFLVlpZaXk0RllwUkxjb3IxU1R0SlBiY2JlN2xkby01UjhzazNmUUZVZGRKOWQ1RGJTdjJDeTYxT29pV3hpU0VZeTI1N2dYbHVaTlk?oc=5",
+        "title": "[한 손 뉴스] 울산소방본부, 인공지능(AI) 기반 소방로봇 실증 훈련 - 국제신문",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWs2bzdjWmNIOXJDOHFNM3BST21mSEp1Z3hDaHFJR2RWMjNSU2Zxb0hyWFc0XzdtV0NnX0Z6eVNfM2ZYX0FyOU4yZjU2VWFfTnpFc1ZlQWhsX09jU0ctNVBsNVhGd0dDWXFEdzdKU1Q5NTVzZ0R4enpzbUdSQVVsdXFQZ01keGJuQWo1QnhR?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[인공지능 줌인] 경쟁과 수익 압박 속에서도 'AI 안전'을 택한 앤트로픽과 오픈AI - 위키리크스한국",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xTEd3QS1JczV5S1FDR1RjekN6MFRlSjlIX2xsWDdycUl0bWRBYWpBbDFwQVVOa3hpUVpWd2huS1BOeC1ybExla0s5LTQwVzlOMmlrUGVQdG1XaTkyMXdCX28zcXJQalQ0S0FoMUtwdw?oc=5",
+        "title": "‘AI를 등단시킬라’…신춘문예의 고심 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUUmlqdnNoaWtwQU4yQ2pQUFdNaHdjZDNuVjRhUkx1bk1BczJYX3NBQjh2X3puVm41X2d4c0d0OE5GMkY2ZjFPYWprcjB3RmZGTnVWX3NJSXltMXd4dzR6YnM2emp4U1VvQnhKNE5OTnplUQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "조달청, 인공지능 기술 제품 공공 조달 진입 문턱 낮춘다 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUmotbUFQTFU1TFBycE1DNTE2SFNZRHhlV0xnNW9lMWZGcU0xRFZoV3V0b28tb2dLdXp5c2pPRW1EaG5YekJiWG9uVFdBTDduU0o1ODB4OXhNbWVxdFdvMtIBYEFVX3lxTE5OUmotbUFQTFU1TFBycE1DNTE2SFNZRHhlV0xnNW9lMWZGcU0xRFZoV3V0b28tb2dLdXp5c2pPRW1EaG5YekJiWG9uVFdBTDduU0o1ODB4OXhNbWVxdFdvMg?oc=5",
+        "title": "용인특례시, 인공지능(AI) 활용 행정혁신으로 ‘2026 지방자치콘텐츠대상’ 대상 수상 - 투데이경제",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RQTZhVzBaTDdlT09vT1hRYy1jYVBUUzItWTFibVdRZVhXVTVEanQ3VWkwLXFYTzhRY1pVVXFEN29Mci1tNGl3ZnV6dmlpN3o2cDJpSml3TVdCeHBfRW9sUEtnTm1NWEZGX0Nr?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "인공지능(AI)으로 시민별 최적 시간·채널 찾아 모바일 전자고지 보낸다 - 수원시 인터넷신문",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxR1FjelZqTTNEOEVSY2hOb2k3Y0xmWGxKZE9YLTZKVWtJbURYQzRndHZKVnZnTzJrRVZSSGltN2QzUzRtaUh4UE1wTGUtcGQ3b0tNeUVOVEtPYjl5NTVsc0dESVJXTER4NGJPd1BSN0VySjJRZW5IR2V3?oc=5",
+        "title": "전국민 인공지능 서비스 '모두의 AI'로 확정 - 헬로티",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MQlVjdlJuckFSZVg2NEZJOEtoa2dZc0tnekFNeGE2N2VMNmQzRnNlekFQV1hhVDUtRFkyMnpfTklNLTY5Xy1IZE0xZFdncWVCbUhJOGNYOUhIc3Q3M1M4?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "'국감 위증' 류희림 전 방심위원장 1심 집유···\"위증혐의 모두 유죄\"",
-        "link": "https://n.news.naver.com/mnews/article/018/0006418273",
+        "title": "세종 중학교 흉기 난동범 구속영장 신청…살인·살인미수 혐의",
+        "link": "https://n.news.naver.com/mnews/article/018/0006418535",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이임성 특검 “진상규명이 역할”…이해충돌엔 “유념하겠다”",
-        "link": "https://n.news.naver.com/mnews/article/009/0005771487",
+        "title": "광주 군공항 이전 ‘급물살’…호남 반도체 클러스터 핵심 퍼즐 완성 초읽기",
+        "link": "https://n.news.naver.com/mnews/article/011/0004688603",
         "source": "네이버 뉴스"
       },
       {
-        "title": "전광훈, 석방 8개월 만에 또 구속 기로…102억 불법정치자금 의혹",
-        "link": "https://n.news.naver.com/mnews/article/014/0005612266",
+        "title": "부산 도시철도 운전실 진입 시도…겁 없는 중학생들",
+        "link": "https://n.news.naver.com/mnews/article/003/0014357302",
         "source": "네이버 뉴스"
       },
       {
-        "title": "[속보] 공소청, 신용한 충북지사 기소…부정경선·기부행위 위반 등",
-        "link": "https://n.news.naver.com/mnews/article/015/0005360566",
+        "title": "\"세무냥이 따라 했다\" 한양대 논술고사 부정행위 20대 남성 구속",
+        "link": "https://n.news.naver.com/mnews/article/469/0000969151",
         "source": "네이버 뉴스"
       },
       {
-        "title": "3세 아들 학대해 숨지게 한 친부 징역 30년… 친모도 징역 2년",
-        "link": "https://n.news.naver.com/mnews/article/469/0000968912",
+        "title": "파주시, 여성친화도시 국무총리 표창…일자리·돌봄 정책 호평",
+        "link": "https://n.news.naver.com/mnews/article/022/0004179982",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-01 22:59"
+  "updated": "2026-12-02 18:07"
 }
