@@ -2,112 +2,86 @@
   "categories": {
     "IT": [
       {
-        "title": "서울시-KISA-국토안전관리원, 건설안전 CCTV 위해 맞손",
-        "link": "https://n.news.naver.com/mnews/article/018/0006421711",
+        "title": "엘리스, 온라인 평가 솔루션에 AI 커닝 탐지 기능 추가",
+        "link": "https://n.news.naver.com/mnews/article/031/0001082237",
         "source": "네이버 뉴스"
       },
       {
-        "title": "애플, AI 에이전트용 앱스토어 구축 논의",
-        "link": "https://n.news.naver.com/mnews/article/023/0004013978",
+        "title": "피클·닷츠 쓰다 털릴라…안랩 “AI 비서 권한이 곧 공격 통로” [팩플]",
+        "link": "https://n.news.naver.com/mnews/article/025/0003570981",
         "source": "네이버 뉴스"
       },
       {
-        "title": "송경희 \"해킹, AI가 부채 청구\"…티빙 처분, 내년 1분기로",
-        "link": "https://n.news.naver.com/mnews/article/018/0006421474",
+        "title": "삼성 월렛, 국내 간편결제 첫 연간 100조원 돌파",
+        "link": "https://n.news.naver.com/mnews/article/001/0016485698",
         "source": "네이버 뉴스"
       },
       {
-        "title": "양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부",
-        "link": "https://n.news.naver.com/mnews/article/277/0005852612",
+        "title": "TPG리스크 현실화?…카모 지배력 잃은 카카오, 인적분할 암초[팩플]",
+        "link": "https://n.news.naver.com/mnews/article/025/0003571041",
         "source": "네이버 뉴스"
       },
       {
-        "title": "뉴욕 쇼핑거리에 등장한 휴머노이드…일상으로 들어온 로봇",
-        "link": "https://n.news.naver.com/mnews/article/030/0003494147",
+        "title": "'더 쫙쫙 빠진대' 마운자로보다 매운맛 나온다…벌써부터 들썩",
+        "link": "https://n.news.naver.com/mnews/article/015/0005363431",
         "source": "네이버 뉴스"
       }
     ],
-    "반도체": [
-      {
-        "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정' - 지디넷코리아",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체 호황에도 체감경기는 싸늘…예정처 \"파급 효과에 시차\" - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NEdBNHZQWnRCM1UtMXJJYkR2aElGVXNvc0x4dzlXMW9xSVBRTmJKN0FfUm9KOUhHekExb25DMF81TEY0TThYWkRuNG1nY2tpREVkTGZsVHlwLVU1UkxWeUpKS2VPT2MxRVBHeF9tVGo?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "경상흑자, 503억6000만달러 '역대 2위'⋯반도체 수출 257% ↑ [상보] - 이투데이",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3X0NDZ0p2bzlYQi1iRUF4akwxSk5IckxGWHhIVUtYQTlZV18ybEtpeF9DbnNPOENGdG9vcG04TG1nd2phUnZpR0xLZkNmN1lpdV9zQg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CckNadXBQa1dhQ1Z0M1o2eXA4dXh4WEpLaWR6bDVpWERFbDVoX0hJVjFJLVYyZDV6YzZ0SURsY0NzN1p4Z0w0RXRaU2UwcWRwOGZiMDdsTXFNbknSAWBBVV95cUxQMFZocC1BdEVWLVpyeWJRTDRGamR5TV8weGQ1ZmJkYnQtaFdoZTlBY1FtZHE2T0JlYlpaaUNZcEV6NXoySVpNbEw0Y1BrQjVWSVBGdWpIQzVrdFhIYl9YY0g?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체 이어 비IT 수출도 호조…10월 경상흑자 ‘역대 2위’ - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIU3l1MDZmVHA1Yk1hZlUzdElxRHFBX2JTaFZISVdZOURwWHd2ZW5JXy1CWEZOZm5CbGtaODItWXlPaUc2SlR3OVhNTnliRjBJcGdFdUFoZmg5S0N4S2MweG1Sb1RxOWJMeU1BbzRkTVlsY00?oc=5",
-        "source": "구글 뉴스"
-      }
-    ],
+    "반도체": [],
     "AI": [
       {
-        "title": "인천대, AI 중심 인공지능대학 내년 출범 - 디스커버리뉴스(DISCOVERYNEWS)",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FM1Z2c0oyYTNEckxDaU5tWWc5bm40Qk5JdXZnTTQ2dXlmMUkwSWFpVHBMWE9yMGt1SzZ6RHdQSXAyczJ6R1o1YW82ajBtM244aDk1NjdPc2JwbEhBRGdtbjhDbGF5dk5ZQlRWWjNWenV3dw?oc=5",
+        "title": "“DDP 벽면에 시민 창작자들의 인공지능(AI) 제작 영상 상영” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWWRqZG9ieFJ6SXNCS0hoOHlVRGR3VHI0RHVPUVFkZnhPRTI3YU94X0ZaZ0ZsMzRoQ3RXay1JRWhZekNYdDNpUHRTU3otZzBqZU1QSWZJTXh0WUk?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "‘제3회 대한민국 인공지능 혁신대상’ 시상식 성료 - 로봇신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaOThlTlZzTXZfLUNuNG1mNDJITWJocVlQdWNKX1N4am8tMGdXRk10dk1rVTM1MFNHVTZVVXZRX2JRczVmLXBReW1GM3p4R0xpRGtWVHQwanBzTVdXczMwekVrSXVXYmlYR1lsUA?oc=5",
+        "title": "벤지오 교수 \"미·중 AI권력 집중 막으려면 다른 나라 연대해야\" - 연합뉴스 한민족센터",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pT2o4clZOYnFNc21YWUZBTkxBMTlpLU91V2tIdFMxUGhtMWxBRUJsOVlwUi1yUFNGWmdLd2pTR204cHo0b2J1djhLNnVadmNJZ2VINkpWUldsVXhQb29XRmdrMWhlX0d4WkJOWXlMZGM2SnJF?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "인천대, 인공지능대학 출범식 개최…내년 AI 중심 학제 개편 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKdTcyQmhYS1p6OXROeWs5dHp0UFEzQnNWeDI4NWdvUmdSWlg5VDNoWmd6T0lBY3Y1QWxBYW1xb1Y0VGp6Q0lIZVE0WlByMFB2Wk9zVWd1Vmc0Z3hTdGZ6RNIBYEFVX3lxTFBKdTcyQmhYS1p6OXROeWs5dHp0UFEzQnNWeDI4NWdvUmdSWlg5VDNoWmd6T0lBY3Y1QWxBYW1xb1Y0VGp6Q0lIZVE0WlByMFB2Wk9zVWd1Vmc0Z3hTdGZ6RA?oc=5",
+        "title": "현장 맞춤 교수법부터 인공지능(AI) 실시간 통‧번역까지, 이주배경학생 밀착 지원 강화 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IMkhyWU5NWVBoT0tVVWl1ZXRJZ0ZrRm03b3Z2cmMxZ2xHQzl1bC1tUTcyQk5aaDVOZlZyY3pEZXhJNmR1WGwtakZPQlVwUmtSM1A4NV9Gd01NdTNOVVJ1dEVCbDVZdw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다 - 대한민국교육신문",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LbUdBNmtZRDZUa3dxOF9za0Z3dmZTSXBoNXI2QTlJdjhMQmVIN2NDTHJVNWRvcklURHB3T2NxVDlUN0doT2d0UnhjYmJwX0xmc2J2Z2l0clp3YlIwMWh5Q3REbw?oc=5",
+        "title": "김포시, 인공지능(AI)·데이터로 행정 패러다임 바꾼다…시민체감형 혁신 플랫폼 완성 - 타임뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZUNIWVhscWxiMmZYTXlLdmhzWkdFMjQ2OEVXaVFNWnhEeG1FNlNBdDBJNm5xOHVjS1pZYU16ZEZ0eWswQjFjeHE5czMzdEliN0Y3Uw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "인천대 정보대, AI 중심 학제 개편··· 내년 인공지능대 출범 - 인천투데이",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLdE9pdHplVEp4YzdWUTlwVkpPcGpjaHJTVTJnOGJBcnQyTE9LSHRzS3NaZzcwNC1VSzZNNEZDa3pwQVkxQ3VGYnNFLTcyc2FsRjk1YVptck5qSFdiTW9rU3pyeXE4TXM3eGVQdmI1eTY?oc=5",
+        "title": "충남도 인공지능·데이터 행정 책임관, 정부 ‘인공지능(AI) 챔피언’ 인증 - 천지일보",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zR3ZSRG8tZ2ZBYVFkeXpZS2pFTEljbm1WdXdMX1o1eV9IMDVjTjdtbnlnNGw4Q09kVjJpNjB0TFJHUFlUZGQyV3AzeFg1NGxYTE9IZkJtODFqV3B1TEJIOFBDSHQ1U0prSHc?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "한화제약·우리홈쇼핑, 법정기준 웃도는 출산휴가 운영 '대통령표창'",
-        "link": "https://n.news.naver.com/mnews/article/008/0005452001",
+        "title": "사흘전 물 뺀 저수지 제방 왜 무너졌나?… 주민들 부실공사 의혹 제기 [르포]",
+        "link": "https://n.news.naver.com/mnews/article/022/0004181525",
         "source": "네이버 뉴스"
       },
       {
-        "title": "내일부터 지방정부도 노동감독 나선다…30인 미만 사업장 대상",
-        "link": "https://n.news.naver.com/mnews/article/032/0003487442",
+        "title": "반지·귀걸이 빼고 안경 검사까지…'AI 커닝'에 달라진 대학 기말고사",
+        "link": "https://n.news.naver.com/mnews/article/421/0009331833",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"환경미화를 그랜저 타고?\" 경찰에 신고하자…\"우리 아빠는 벤츠 타\" 역풍",
-        "link": "https://n.news.naver.com/mnews/article/088/0001044337",
+        "title": "환자 정보 빼내고 매출 10% 요구…동네 병·의원 노린 해킹 확산",
+        "link": "https://n.news.naver.com/mnews/article/662/0000110233",
         "source": "네이버 뉴스"
       },
       {
-        "title": "[속보] 중앙지법 부장판사들 “부당한 탄핵 반대”…추가 논의키로",
-        "link": "https://n.news.naver.com/mnews/article/025/0003570733",
+        "title": "줄 서서 먹었는데...'과일 찹쌀떡 열풍' 한정선 위생불량 적발",
+        "link": "https://n.news.naver.com/mnews/article/052/0002443856",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘고교 졸업 후 취업 희망’… 3년 전보다 11%p 증가",
-        "link": "https://n.news.naver.com/mnews/article/366/0001209884",
+        "title": "서울중수청, 반부패수사국에 한준호 ‘학력 누락’ 고발 배당",
+        "link": "https://n.news.naver.com/mnews/article/366/0001210164",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-07 23:39"
+  "updated": "2026-12-08 10:16"
 }
