@@ -2,112 +2,86 @@
   "categories": {
     "IT": [
       {
-        "title": "MS 애저 스토리지 장애…국내 리전 두 곳도 영향권",
-        "link": "https://n.news.naver.com/mnews/article/011/0004692560",
+        "title": "'한국 인터넷 개척자' 전길남 등 6인 과학기술유공자 지정",
+        "link": "https://n.news.naver.com/mnews/article/277/0005856596",
         "source": "네이버 뉴스"
       },
       {
-        "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
-        "link": "https://n.news.naver.com/mnews/article/001/0016497693",
+        "title": "李대통령 \"'모두의 AI'는 어린아이…국민이 함께 키워달라\"",
+        "link": "https://n.news.naver.com/mnews/article/018/0006425017",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카톡 안에서 예매·신청…카카오 '톡톡박사'가 해준다[모두의 AI]",
-        "link": "https://n.news.naver.com/mnews/article/648/0000053510",
+        "title": "김지훈 LG헬로비전 CEO, 취임식 대신 현장으로…\"AX로 사업 혁신\"",
+        "link": "https://n.news.naver.com/mnews/article/008/0005455314",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이재명 대통령 \"세계에서도 유례없는 담대한 도전\"[모두의 AI]",
-        "link": "https://n.news.naver.com/mnews/article/031/0001083751",
+        "title": "앤트로픽, 韓 클로드 리셀러 업체 4개 선정",
+        "link": "https://n.news.naver.com/mnews/article/011/0004692841",
         "source": "네이버 뉴스"
       },
       {
-        "title": "피클, 일간 이용자 120만명 돌파…메타 뮤즈보다 2.6배 많아",
-        "link": "https://n.news.naver.com/mnews/article/119/0003166034",
+        "title": "전화 한 통이면 AI가 척척…SKT \"앱·로그인 없이 누구나 이용\"(종합)",
+        "link": "https://n.news.naver.com/mnews/article/018/0006425043",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "GPU에 ASIC까지 가세…반도체 핵심 기판 공급난 2028년까지 간다 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZkN5QjUzdy0zRkMtVnJ1Z0FhcmtuY0pRNFFSeGxqbVhONGZ6MWlmV3c5Tkp5TlhuSUlGVC10amJnd3drZElFLVhlT0FRLVBsYTM2UjltUzZpbEpsUzhRSXNOX2Z6c18tRDhfZtIBckFVX3lxTE5HYWEyQ28yd00zNzdlVy1yRGc2emxFVzhDQTFXRVRpTjdIRXZyWjc3VFBJVzFPOVhjemJqekVLWUU4eXVkY2l3UUFEZjdacmk1X1FNdjJkZDY0cDNZYzFlRUZkMU5OSVRSXzBJdWFrMzg5dw?oc=5",
+        "title": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMzBlak5JYzl5MTRFbnFVaktSYVdNcEZoMlZkMVFsdDJkdVRkckU1Z2pvdmpBaDkxZ1FpX1hTSHUzME45bTlQak1oeDVZMTg3MVh4VllKVTU0M0xiby0tWm82bHV5NWVFa2tpVtIBckFVX3lxTE1mRUhyY09VTnFqZU1neFhkQ0JQd2RHUlN3U3FKMExHUzh2UG1oNmYyQnFZX3pDZGtFYkEyQzlvLWFUYTJJYmNVdjk5YUtXM0xqTy1CaXZaLWNnVVlPRnRiYnlTdmxTWk9GUlZzZlJRR0x3UQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체 담보로 300조원 빌렸다…3년 뒤엔 '휴지조각'? - 이데일리",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG5GUGhqa1hWa3d1REEzYnhtZlNYTVFUOGZnTkRVbHRVLVJ5bkRTZHFUT0NJV3FFNC1jN3JYZWJYYUVtSDhuVkhvUUx6dHNjMVZZM0JVRWxvdmVQUlZ1TlF5eGFDYmF2bmRpRFB3M2tjcUxFc1hJQmhaX0pieXROMA?oc=5",
+        "title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZG1GZWFpY1B6SzZGaFhvTmc2dm1iS0xOcWpXUmFkeW01b25paFo0MzVfN0xWa0VyVi0zVHBHTURUUE51VFF4R0o3cHlocWlRQmN4ZjBpWFd2Rnc?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[포토 뉴스] 전남광주 서구 반도체, 이 정도는 알아야… - 아시아경제",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhaXZOQlB5NEJ6TUxTZlFIczV1SGs2Q1RvNGUzaVpBbVdXM0pDYTRpOFg2bGFQTVhkMk1DSVRYTGpUVFIwWlZQS2ppZHB1RU8tVFFTVWhjRUFHenRMZHRfUg?oc=5",
+        "title": "日 닛케이 “SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획” - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KOEV0WXNYdWp5N3pOS2VZSnVzVldFcTVtYWRaa2ZESGQ2eFFjeDlUNHQ0WW5vN2ZyT1M4YVJNcnljNVJuNXVZRmx1MnZUUQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "\"호남 반도체 성공 관건은 인재 양성·산업생태계 구축\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OalhxTG8zcDdJSXdBaWU5Q0I4REwtTVMwLXBwNUM4NjVhLWFsUVFiWlZtdUVEU19wcTJzdzVMeWpmZ2g5eFE5aTdmT25ZWHdpOHhjNXVHb2RJeGPSAWBBVV95cUxOOXZPUXdYQW9Od09HaHdCY2VYSm1Ucl85eThOSlNhNnFHbWgxQXIzMVpZUHJmTTRvOEJMY0doTGp4T1NtMEhhR1NrT0pLMzl1RWtJWkprNFVYVFdhN0hISHE?oc=5",
+        "title": "[특파원]SK하이닉스, 일본 첫 반도체 공장 추진…미야기현에 후공정 시설 신설 조율 By 알파경제 alphabiz - Investing.com 한국어",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pYkxnUzVYV3Y2d21iVm0tN2w0dnY5TVE4Qk5vbmZEdWg1UThEMHpjbjRQNzlxSWphVnE2TnVNRkZ1N1hPSjRqSFJqaHRyTEM2MjNFM0doUFUxUkw1b3VTNVRGTGc0OWw0Skx2WktsNmQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "전남광주통합특별시, 반도체 정주 기반 조성 속도…인허가 선제 대응 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWUlg4eV9paUtNbF9DMzNtc1laU2R6VklXVXdoQmNNYXptclQyekE5dXhIWjNmNFNnd0JZV1JMT1kyeWxra0xjOTgyajFyZXlFdTFZdk1MeUpYd205WFJ0a1BjaC0?oc=5",
+        "title": "ETRI, 반도체 표준공정 기술 강원TP 이전…지역 반도체 산업 육성 지원 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwUU01eHFTTzRTV3I3azNROW1xT0FwMmo2a1ptS0VnQm1TTHFueFNKOHhGUEVJREZueGlUVUQ2bzhYc3F6T0FBRVBHSW51QQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
-    "AI": [
-      {
-        "title": "[AI트렌드] 금천구, 직원 대상 실전형 AI 교육 실시…인공지능으로 행정현안 해결 나서 外 - 베이비뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYUQtQ0ZnWjZTYVgyLUdwQ0pCdlV5UEhXdUZDNWRYMFNmLTRYOFlKTmtub1J3ZmlfSXpKRW5uY19fM3NPSUhxeExOTjA2cVFEY1JzMUxObEstNlZwNkVma1oya1djVWRRUDY3Sg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "인공지능(AI)으로 상상하고 코딩으로 미래를 열다 > 뉴스 - 대구경북일보",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbFRFQ09SX0E1cjh5cVdsNEpIRzdXSUhXSEc5djJlRllRb3dXX09hZTV3VjhKU2pGR0hGaFNyNTZIbHNWMnpGalVHZWNSQW5OeDdCcVB4NEZiYjl1YWhzUldtWVNtMzZtcnVsYU1rMFFDaV9lYVFFdWVCQ0lZQXAtLWFMNlNoZw?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "인공지능(AI) 시대 필수 경쟁력, 공공데이터 - 한국방송뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UZHBwU1F6TXhaVTY3aVJhUnRaLVVwSy1STWdPbUxKbzNKdHZDMU81RmgwS0Yzc3Q1Mk9TQmQ5cldpZ0hGQWxrYW9zN3k2cGtRemNpeW5aU2l4Ty1yLWc?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "인천시, '2026 인천 로봇산업 컨퍼런스' 열어…피지컬 인공지능(AI) 거점 조성 논의 - 인천뉴스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SSWpzOXZRS0dxREJFX2ZORGFySmRVWUlaSUlhbzZEVmQ1S0pLZHI3YV9EQTRZTmRPcHhhLUdXdXFLekhkZlJ5cC03eXlLM3RtU3Bmc2tBYmRSaGNJalhTZTRiNUFGX2g4RDV3S0Rzdw?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "경북교육청, 인공지능(AI)이 낳은 불신 깨뜨린 경북의 수능 수석 2인 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9US1ZWZ2k0eUJIbXRfMlFOc052d0hUSGZJbU0wUDQ0Z3d3NjhXZDdISFZSOGJEMkVDSktoeWp3TU1jR2haV2FYY191aDVhOWIxYlBSbFlJeGJUOHJQa2JhVWlKSklvZw?oc=5",
-        "source": "구글 뉴스"
-      }
-    ],
+    "AI": [],
     "사회": [
       {
-        "title": "\"전폭적 이해에 감사\" 추미애 찬사 불러온 안민석의 '통큰 결단'",
-        "link": "https://n.news.naver.com/mnews/article/018/0006425116",
+        "title": "경북대병원, 공공보건의료 평가 5년 연속 ‘최우수’...장관상·표창 5점 수상",
+        "link": "https://n.news.naver.com/mnews/article/002/0002470501",
         "source": "네이버 뉴스"
       },
       {
-        "title": "특검, 중앙선관위 前사무총장 압수수색…퇴직 직후 거액 수수 의혹",
-        "link": "https://n.news.naver.com/mnews/article/011/0004692619",
+        "title": "교육청 선심성 현금복지에 제동…교부금 최대 100억 깎는다",
+        "link": "https://n.news.naver.com/mnews/article/421/0009345790",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'지인 사진 AI 합성' 전직 경찰관에 징역 7년 구형",
-        "link": "https://n.news.naver.com/mnews/article/654/0000216946",
+        "title": "조작기소 특검, 檢미래위 진상조사단에 기록 송부 요청",
+        "link": "https://n.news.naver.com/mnews/article/079/0004220359",
         "source": "네이버 뉴스"
       },
       {
-        "title": "경찰, 리트 만점자 고려대 입학 수능시험지 확보",
-        "link": "https://n.news.naver.com/mnews/article/658/0000163895",
+        "title": "차명 법인으로 수의계약…불법 이익 취득한 지방공직자 등 검거",
+        "link": "https://n.news.naver.com/mnews/article/011/0004692951",
         "source": "네이버 뉴스"
       },
       {
-        "title": "스토킹 신고에 앙심… 옛 애인 살해한 60대 구속기소",
-        "link": "https://n.news.naver.com/mnews/article/023/0004015260",
+        "title": "'내란 혐의' 한덕수 전 총리 파기환송심 시작 / '여고생 살해' 장윤기 항소심 시작 / '모두의 AI' 출시 / '쌍둥이 판다' 루이바오·후이바오 환송식[투데이 라인업]",
+        "link": "https://n.news.naver.com/mnews/article/057/0001982699",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-14 08:09"
+  "updated": "2026-12-15 05:30"
 }
