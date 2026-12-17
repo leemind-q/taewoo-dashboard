@@ -2,112 +2,112 @@
   "categories": {
     "IT": [
       {
-        "title": "추천 요청한 상품, 결제까지 ‘일사천리’…네이버 AI ‘버드’도 출격",
-        "link": "https://n.news.naver.com/mnews/article/028/0002837215",
+        "title": "KT, 기업 AI 운영비 절감 해법 제시…'토큰팩토리' 앞세워 AX 공략",
+        "link": "https://n.news.naver.com/mnews/article/119/0003167037",
         "source": "네이버 뉴스"
       },
       {
-        "title": "스마일게이트 개인정보 7천 건 유출…주민번호·결제 정보 불포함",
-        "link": "https://n.news.naver.com/mnews/article/056/0012314422",
+        "title": "“쿠폰가 비교·빈방 조회 8배 쾌속”… 네이버 AI 비서 ‘버드’ 띄웠다",
+        "link": "https://n.news.naver.com/mnews/article/005/0001891661",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'IPTV의 날' 맞은 업계…\"AI 전환·K콘텐츠 경쟁력 확보해야\"",
-        "link": "https://n.news.naver.com/mnews/article/018/0006426160",
+        "title": "\"개인정보 보호, 국민 목소리 듣는다\"…정부, 혁신TF 구성",
+        "link": "https://n.news.naver.com/mnews/article/138/0002252418",
         "source": "네이버 뉴스"
       },
       {
-        "title": "AI발 컴퓨터 혁명 온다…칩 없는 양자컴 승부 걸 때",
-        "link": "https://n.news.naver.com/mnews/article/018/0006426651",
+        "title": "메가존클라우드, 美 싱귤래리티 퀀텀과 맞손…국내 양자컴퓨팅 실증 기반 구축",
+        "link": "https://n.news.naver.com/mnews/article/119/0003167110",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"2045년 '초지능 AI과학자' 준비해야\"…30대 미래기술 도전(종합)",
-        "link": "https://n.news.naver.com/mnews/article/001/0016503434",
+        "title": "올해 주요 해킹사건 유형 1위는 '공급망 침해'",
+        "link": "https://n.news.naver.com/mnews/article/001/0016504296",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "엔비디아, 美 대중국 반도체 수출 확대 기대…주가 3%↑ - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0VVBNWC1BWFgycVI0bHdIZkpHZVhsUUx4YTRELW5RM3JCZGdXVTBWc3hkb2ltYW5QN2N1NDJfMHctSjdhNGxyVmRvZW4tVWdISjBDczJuOEhFT01IdzhVLXFXX2oyUU81ZlhmaERjSEhuSWM?oc=5",
+        "title": "삼성, 美 텍사스 투자 3.6배로 키운다…180조 '통 큰 베팅' - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "엔비디아, 美서 도난 반도체 2억달러어치 발견…유통 관리 논란 확대 - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoS1QzN0xNREN3QW5YbGpQY0tIUXBwZ3c3NVNtcTI5NldDMlUxa0s1ZUtlVDRWd3hEZGRDSzI2NzJtOFJXQm9jZ1dVRm92R0R0Tl9wOE8tWkFNWjVUWUk0cWRRTmItNFNadUUtOVdvZW8zems?oc=5",
+        "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함 - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82eTk2dUN6VnhtR2E3eEtkX01ZSEdXVEJPYThFcGtPOG1rM0oyWDZLaVBwTUNuVTlaUXNXdGlPT0phdU9YeHVWbmRFdzRDVE10ZE93YTFzXzA4VTl2UTRYSmVWUXo4R1d3TlU1R1JzQ29LUnfSAWZBVV95cUxOY0pMbEZ1OW5sNWdaTkpDSHFNZmNuTWpKNUhxb0FOSndrSVU1dzRVWU1jeGtsQ0haRlh3YzFub0ZiM3NoMVhjVXJ0WGZTNnFJcUFZdW5LSXlJck1BRlJaSHNveVRUNUE?oc=5",
+        "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3I1S0dwaVN5U1pOZ0pGcjgtMVU0bkRDeTZYUGVMcDRSYnd0QlMyZ2RiVmpXb2RvaUstY1BtaThnZWhVck5pMmZPM1BWV0dxSVg5NXF1RFYtaFE2OV9yUkJaT2lOclVyd1FYeXNOYTlIdWdBVFdxTW1BSXZNVG9SR1hn?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzay1oQ3Q0VUk2Z2lyd3N0alBoM21oQ1RYS1BTWUNpS0RpVzEtQlJDV0I4UjVlcTN0SU53dUlJa21tUXhObktMV2otSW0tWDNIN1JIYkM4OFdWTGxReDBUb2RaSlBaS00?oc=5",
+        "title": "반도체 기술 유출 알린 한국인, 中서 징역 8년 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMS1HekdqYjI5aEprRnluOTBHM0xjeENpcF84ZmtSZ2w0dVNYWVRVOTNxRklnWU0xeXFhMnZWeTNjVTFlcC0wQjBZSzdOYW5SazdUMEtWd296U3FOOHRWQTBfOWRzcVBBMWZobXpGNG14OFdvelpGQ2tsSDFBd3UtNkRpc285NDdySHVtaE1iWEJzZ3VsR0tSN082MWVuQQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVUstZnVlZlJXQUQ2TzBydHhTSlVBOWNTSjRNMXlUQ09BTE94R2xzNV84ZHptRE03aFB3ckM2VTZtWkJfQ0Q3Nl9aMjgxelI3S1hvQzhmVEd3VUXSAWBBVV95cUxOdFBzU2N0UUY5T2xBVzIyVmtvOXQycEppUnl2OVAtSDBldV9rcW1pSXNWNjI3Q0lHam5zXzZCSWNUN3M5VlVtV2RfYy1sWVowdnB2OTRuajB3VFdDeXVHcnI?oc=5",
+        "title": "中, ‘반도체 기술유출’ 알린 한국인에 징역 8년 선고 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ud1ZLUEYweTNvM0hHRENBemNDVkZmQUZpYkYwX25GUFh1MXhYT2lHczJGeHNaU0tPR01NeW1pekRqeWVlUUJTbUJmTExzNE9GZnZOT2lVNVozeUNacTRMUWhPLUhoODZjQjYzRFpfYk1VZ3fSAWZBVV95cUxOTXNmVHdPYllUQTVjdmRBclBPWDV4dWNxR0lXeWRhb016Z1E5WWpTaHg2STBocWlvMllySEp6cmRNN2FtZFpnblNOdDkxMEJjUDBZeGJaOTVoU0l2b3lTbXlhWGlvMkE?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
       {
-        "title": "수산아이앤티 ‘이세이프 AI’, 인공지능 제품·서비스 확인서 획득 - 보안뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWjNVbTJyMkx5RlA5bG1OVW1kYWZJM2hpSGNmT1Vub0luR2dmVjNBbl9HMnJYSElmbVdqVUd0N1dnTmhSbDVkbk00TTA3a0NHbldMbHBYM3M5RndPcmEwR0w4TkRabFItbkxB?oc=5",
+        "title": "경북교육청, 인공지능(AI)으로 일하는 방식 바꾸고 교육 행정 역량 높이다 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SeF9ZeGhqZXNFQldfNmExcDh0bVk3MEJJSVZkNzBsbFBaSHI5MFh4cXJwbFBGRkJGR21fSGJTenl6WTFjd0FWZFhzMnZHYm9rMnpRNkd4bGxpc0ZnLVI0a0twMTFrUQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "김천시, 인공지능(AI) 선도 보건소 선정 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DYTg5RzVzakJqdWgxd05tWkZLWnpMQUwtdE4wcDlkYXR1dWxpWkZVaW5jbUpKbUlwcThTR2pCak54NnFBdE1MNlRpM0ozQV95QnRwdnptaVZJU2xkNmVNT1RfRDJtQQ?oc=5",
+        "title": "소방청, 2030년까지 '소방 인공지능(AI) 대전환' 추진… 현장은 더 안전하게, 행정은 더 효율적으로 - 뉴스체인지",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93cWkwM3dfX18zMElKWXdjcWd0bnlCcTlmWDF4OHZkaWJrM2ZfaGwwamE2ZGVVR3QtWXBrYnJxekY3NG9MQ3lQbnBuTQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "경찰청, 「인공지능(AI) 윤리준칙」 제정 책임있는 인공지능 활용 문화 조성 - 한국방송뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZzVSbUhVNmhaa0lLNW0yakNxQkxUbUI4ZzIxa3M5TURoMmhEdmZXc0RuSndiSi1rQ3NDemlnNmNtd0czTEt3SHJuaEhVYzVYdjBBYll3S2xhUms5UlE?oc=5",
+        "title": "파주시, '인공지능(AI) 기반 이동약자 맞춤형 대피 지원 서비스 구축 사업' 중간보고회 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PaHJ0cVE0TVRLOHVRMWhxZm9XZ3ZmZWVVYUZqSXh1WHktS2ZhSks0Z1NNMk9lX2dFM24xTzVRNFA4d1ZHMTRnNDBadGJCd3JIQ1FWVHpUNkcyOEZUMFU0eFktQUU?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "목포시, ‘AI 메타버스센터 인공지능 교육 성과발표회’ 개최 - 대한뉴스통신",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TSU1TQjFObm5vZ1RycVQ0NmN6dkhaeDJuVlpYQTY1aUgxZWg4Rl9QN3hpYmZITXhIUk94T0RDMVVkR19qemNqT3U4X29uQjlwOUtVeUZuaw?oc=5",
+        "title": "한양여대 인테리어디자인과, 국제인공지능학회 AI 공모전 은상 1팀, 동상 3팀 수상 - 한국대학신문",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWNjFpZ2dLT3A5eTJzT0kyMzVsNXpyeDZ4TnpQeXlCcXRvcHFhc1NYdVg4M0h1Qi1MUjV4UzNVZUlyUXJIVmFJQm1jdGd5YXoyajlIQm9yRHVCY3lWcVhDSEt3bm5Fdw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "美 4개주, AI기업에 '고위험AI 중단' 소송…\"러시안룰렛 멈춰야\" - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaY0UxaUJFNkxTa3pOYzR5NnB3d0h4Rkk1VHF6VjR2aG1XemIyZlF2RGg2dkVxN3FjY0h2VVZFdkFGUUo2UTBGOU9QMlZiNm5KX1E?oc=5",
+        "title": "공대 밖으로 넓어지는 AI 교육…교육부, 내년 인공지능 개발 지원 대학 40곳 선정 - 뉴스후플러스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHcW93ZDB2QkFNTkx2Nmt0ZU9xMnc0TUV4aFZFaFhRS0h3WGtsVjRScl9ZRmwyd2NtaGFzekxyVk5Ia1A2WFRLQkZxSWRudEZiQlpoN2l5NnVhMllUT1N0NHByYW83MUN0cG5DVDZn?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "헌재, 17일 전원재판부 평의…曺 탄핵심판 진행 논의",
-        "link": "https://n.news.naver.com/mnews/article/011/0004693302",
+        "title": "부산세관, 기계 부품에 필로폰 11㎏ 숨겨 밀반입 외국인 적발…해외 총책 적색수배",
+        "link": "https://n.news.naver.com/mnews/article/081/0003709752",
         "source": "네이버 뉴스"
       },
       {
-        "title": "핵심노선 전원 통과 '사통팔달 춘천' 탄력",
-        "link": "https://n.news.naver.com/mnews/article/654/0000217593",
+        "title": "\"엄마 좋아해요\" 먼저 안아 주던 20대 청년, 장기기증으로 6명 살리고 떠나 [따뜻했슈]",
+        "link": "https://n.news.naver.com/mnews/article/014/0005620725",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'대법원장 탄핵' 이후 법원장 첫 사의…사법부 반발 거세지나",
-        "link": "https://n.news.naver.com/mnews/article/009/0005778850",
+        "title": "해남 배추 프랑스 첫 수출길 올랐다",
+        "link": "https://n.news.naver.com/mnews/article/417/0001168236",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘허위 공시·회삿돈 횡령’ 김용빈 前 대우조선해양건설 회장 1심 징역 5년",
-        "link": "https://n.news.naver.com/mnews/article/023/0004015753",
+        "title": "연세대 기말고사에 'AI 커닝' 적발용 문제?…학교 측 \"사실 아냐\"",
+        "link": "https://n.news.naver.com/mnews/article/003/0014387540",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘서울대 시국선언’ 비니女, 어제는 고대생, 오늘은 시립대생?…중복 참여 논란",
-        "link": "https://n.news.naver.com/mnews/article/016/0002738020",
+        "title": "'7명 부상' 화재 원인은 담배꽁초… 20대 여성 중실화 혐의 긴급체포",
+        "link": "https://n.news.naver.com/mnews/article/469/0000971712",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-16 22:05"
+  "updated": "2026-12-17 02:41"
 }
