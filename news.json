@@ -2,77 +2,77 @@
   "categories": {
     "IT": [
       {
-        "title": "해킹 뚫릴수록 삼전닉스에 기회…\"AI 보안에 반도체 더 필요\"",
-        "link": "https://n.news.naver.com/mnews/article/015/0005366699",
+        "title": "“방어자의 시간 줄어들고 있다”…오픈AI, 한국서 사이버 보안 사업 확대",
+        "link": "https://n.news.naver.com/mnews/article/009/0005779207",
         "source": "네이버 뉴스"
       },
       {
-        "title": "경남도, AI 재난관제 통합플랫폼 가동···시·군 CCTV 4503대 인공지능 전환",
-        "link": "https://n.news.naver.com/mnews/article/032/0003489643",
+        "title": "스페이스X에만 기댈 수 없다…한국도 2033년 로켓 해상 회수 도전",
+        "link": "https://n.news.naver.com/mnews/article/023/0004015975",
         "source": "네이버 뉴스"
       },
       {
-        "title": "티머니모빌리티 결제·가맹점 정보 8.7만건 유출…카드번호 포함",
-        "link": "https://n.news.naver.com/mnews/article/018/0006427089",
+        "title": "'AI 팩토리' 올인 네이버클라우드, 조직 정비 나서",
+        "link": "https://n.news.naver.com/mnews/article/421/0009351604",
         "source": "네이버 뉴스"
       },
       {
-        "title": "시놀로지 \"올해 韓 매출 30% 성장 전망…보안 취약점 신속 대응\"",
-        "link": "https://n.news.naver.com/mnews/article/008/0005456744",
+        "title": "“미래 국방 핵심은 AI”…KAIST-국방대, 과학기술 사관생도 양성",
+        "link": "https://n.news.naver.com/mnews/article/016/0002738187",
         "source": "네이버 뉴스"
       },
       {
-        "title": "네이버클라우드, '각 세종' 찾은 AI전략위에 '민군협력 AIDC' 소개",
-        "link": "https://n.news.naver.com/mnews/article/008/0005456735",
+        "title": "AIDC 생산유발효과 87%가 지역에...연간 6.8조원",
+        "link": "https://n.news.naver.com/mnews/article/092/0002450091",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "마이크론·애플, 美 메모리 반도체 생산 협력…85억달러 규모 계약 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00dEdSUEJDallWUVhDelVqTWE3T08zRmk4aXRrb3pINVdYT1dmVjM3eEJETWRQQnVRaHpHUFFYN3VtVTBLUzlaVkhpc0w0TnpzTTFKMGxkLTNIYnd4R0RxMnJWQTUzaEoxTzlEc0lXTm0?oc=5",
+        "title": "파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MHJ1djBaTlFaRkdXaEM3WGpxR1lXUUUwN3ZoX2NEbkFMRVdyWGRwZlJaU19ULWVGcG40bmlLckk5WmlldkkyRXcyTXhKRVpMZlVFb2ZBZ21wRjJQcTdEdGpyQWc3VzIteXFhb9IBckFVX3lxTFBnZGVMQXJFWG9Zd3BFaFBhV2VhYmtaUWl2WTNSQ3kzM3ZnYWlhR0t5a1BUdXpRdW13MjYyTC0xcFlJd1pRVnRoOGFOR0pLTi1CZnZnWGRCdWpodDYwcnRBTVFJUUtKQ1BXZkNvZzk2T2NSdw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5",
+        "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PRzY1andSQlVYTEJBYk9KdXpWSHJWc2ZQVHB5NmlsZXJhZ2RMZ2tjZEQ2SG1YT29pbEVnR2kya2ZZbVFHU2xodno1YzlZNWtvTHZ6Ump6ckM4SzTSAWBBVV95cUxPLTBOcUZkdm9VWm9WRXVHZU1hNVhmMlNKWHZETS10WjZWa1BoSzVMeWs3dXlXYUMwbUxKaWlEaHo5RUV5d3oxZksybE1oaXpsbVdzTEJmX1ZnYjFONHJBU2U?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTi03NTlIUUpXV3RqQnJCRlJEMGQwYXA0ckg4MTI0MDh4NXV0dU9pdjFQM0s5dFBvMEtqb0pOWW84b3hUeVFSdmFuR0g5SmZYd21kV2pQeTJYYzVHb29zVzRvOFdJTFFiZWNjTk8xdGNUQklIS0HSAXZBVV95cUxNZklsT1lHN3hidnVaSnpESU9PbGNCSEI0ZTZFbVlRNE1MWERMTi1ncXNwZ2lJd2pQVUpJMGt4d1BFZkVtWTM1OVNBU1NwOFNQRW41SkdYYm8zZU5Dd2Npd0pCRzE2ZXVHc1p1SFlSN04wVmFaOUZ3?oc=5",
+        "title": "삼성, 美 반도체 투자 180조원으로 확대 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2pLODVKQnN5WkphRUZ6Y3AwcU5qNS1LUkhsa29oanNGWkJJQzVWME9UX3ZqZGpfeE8tTjkwNTBraU5HT0tNRDRKQWF4dFh0RnloRnkxdnJTV29yOU1vNzBxb0FMWVpfeXNzRzgtM3dsTDVrSmpQX0tqdi1iV2VpUFVrSQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "미국발 AI·반도체 훈풍…코스피 5,100선 흐름 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EQWNtMEVlWWFEZlluS05OR0p3ZUJYOExpb2NmdVdQbTFiN1JuYWVDaUVMLUc1QUVxQzFraWtxdDUyRks3dktwZWZsendTRU9HclhLZEU0UEV6UnZHNG5CVGNQRHJEcFE?oc=5",
+        "title": "중국, ’반간첩법 위반 혐의’ 한국 반도체 기술자에 징역 8년 선고 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02blpqQmJscXRfZ2VxcG8wSHVsdmszWHFncFhQU1c5a2psNEFrS3hTMFVFNTlPTWpCMDU2NWt5Sjk5UjVaS3BQYV9COVdRNXNuMDhWdmlLUnRIbjNWQXRCZ2QyQV9KSFk?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체 빠지면 대중 무역적자 더 커졌다 - 인천일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JajFmU3MtYVZGSnlhVW0tZ2dsd0QxZGRmSWNrakhrZGRvOUVVV2xYYXNvc3Zsay1Rd3JmT0JVdTVJbHVhWVFFeE82S0JXYXZMZW01bTJtV0tOTnpMbDRHdXNWN1VBYjk1LUotR2lvc20?oc=5",
+        "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSlQwdmFXeGI5N3dQdzRUb1J3Ym5qSWpERTBjY3o1S2NJTjNDX1hyLU9XdTdURUhEa0hoYnRvZTZZbm94MlVnN1ZYWDZUd2tSMHp0enhGX2ROUdIBX0FVX3lxTE1QVjF4OW10Y2dtbW5tNWM0Qy14R2JuMFJkdEE1S3RWTEdoam9iSDFlZlEzOWtYSE5OeG5ySVVSbGppbUxTUEVFNDZITVkySU05a2ZWV25OWmQ0Zjdyc2M4?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
-      {
-        "title": "[복지뉴스] 복지·돌봄 현장의 인공지능(AI), 이제 안심하고 쓴다… 한국보건복지인재원, ‘복지·돌봄 인공지능(AI) 윤리 표준교재’ 최초 개발·보급 外 - 베이비뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaHFWc2RXNldsQUlDZW9UWnd5QUZ2TEgzUlNLNm9CRnE3c2ZPRW5wZnNDaTM0X3VoR3B2eG85LTZvQ2luMnFPelNwSklPYm51TURrMURsOFBmdnNpdmZsNnRSRVI3OXh3QlRIUg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "사람·산업 함께 성장 ‘인공지능(AI)수도’ 만든다 - www.pinenews.co.kr",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sX3UtVWJpQXI0SF84dmtORExLbXNXTEg1bnpkUVNtMnNreWFqSzl2a2hXR2FiZmxhS2R5WVE3WGo5RWJnMXJJ?oc=5",
-        "source": "구글 뉴스"
-      },
       {
         "title": "제주 첫 인공지능 데이터센터 '디딤 AI데이터센터' 본격 운영된다 - 헤드라인제주",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zcVhSWE50N053M296SVFsSzY3MWlxcWxRYzZxY000UHpNQ0RHVjdCY25WQ2szVkxoVTc4aUp5MF9pdUFMalBMMlFubnNLaXBsRjFGOE5zZTg2UVJzdThRLWlrR2ZHNXQ2dElzWTJKREJ3djQ?oc=5",
         "source": "구글 뉴스"
       },
       {
+        "title": "사람·산업 함께 성장 ‘인공지능(AI)수도’ 만든다 - 파인뉴스 (청솔뉴스)",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sX3UtVWJpQXI0SF84dmtORExLbXNXTEg1bnpkUVNtMnNreWFqSzl2a2hXR2FiZmxhS2R5WVE3WGo5RWJnMXJJ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "[복지뉴스] 복지·돌봄 현장의 인공지능(AI), 이제 안심하고 쓴다… 한국보건복지인재원, ‘복지·돌봄 인공지능(AI) 윤리 표준교재’ 최초 개발·보급 外 - 베이비뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaHFWc2RXNldsQUlDZW9UWnd5QUZ2TEgzUlNLNm9CRnE3c2ZPRW5wZnNDaTM0X3VoR3B2eG85LTZvQ2luMnFPelNwSklPYm51TURrMURsOFBmdnNpdmZsNnRSRVI3OXh3QlRIUg?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
         "title": "전주시, 인공지능 신뢰성 검증 지원…피지컬AI로 확대 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hQjdBUjBzVU9CS2JTRVg1UGF2MDduS1M3Ul9xQ3p6SFFGa1pydl9jNW5fSllTY1JKejE3VnFSUVlPRGkycGx2OGhUZEJqNUJqS3lZMWtkN0lRVks5bWtMOVlfcWlNZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUTdEdXNwbzlGdkp4M3cxXzhOVXRiVmVkckdhbVAwck9YemxNaXc2UU85TXhFVGZXMW9KMFFmaWJaZnl6QURZZ2VRbEV2bFh3c29OTjdwUlJhVms?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -83,31 +83,31 @@
     ],
     "사회": [
       {
-        "title": "몸싸움 중 승강기 문 부서지며 지하 3층으로 추락…20대 체포",
-        "link": "https://n.news.naver.com/mnews/article/025/0003573341",
+        "title": "수능 부정행위 475명 '시험 무효'…6명은 10년간 응시제한",
+        "link": "https://n.news.naver.com/mnews/article/079/0004221229",
         "source": "네이버 뉴스"
       },
       {
-        "title": "의령군, 청렴도 3년 연속 2등급 … 군의회는 5등급",
-        "link": "https://n.news.naver.com/mnews/article/277/0005857576",
+        "title": "대법원장 탄핵소추에 각급 법원 \"사법 독립 훼손\" 입장 표명",
+        "link": "https://n.news.naver.com/mnews/article/001/0016506428",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'3100만원 사기' 장윤정 모친, 항소심도 징역 10개월…쌍방 항소 기각",
-        "link": "https://n.news.naver.com/mnews/article/014/0005620905",
+        "title": "교육부, 교권보호·악성민원 대응 강화…교육공동체협력과 신설",
+        "link": "https://n.news.naver.com/mnews/article/001/0016506278",
         "source": "네이버 뉴스"
       },
       {
-        "title": "대법원장 탄핵 일주일, 전국 법원 반발 확산… 현직 법원장 첫 사의",
-        "link": "https://n.news.naver.com/mnews/article/661/0000088187",
+        "title": "“쟁점 정리되면 논의 시작”…헌재, 첫 평의 ‘속도’",
+        "link": "https://n.news.naver.com/mnews/article/056/0012315190",
         "source": "네이버 뉴스"
       },
       {
-        "title": "여장하고 워터파크 탈의실 들어가 찰칵찰칵…20대 집유",
-        "link": "https://n.news.naver.com/mnews/article/025/0003573391",
+        "title": "크리스마스 성지 명동 인파에 안전관리 나선 중구",
+        "link": "https://n.news.naver.com/mnews/article/081/0003709921",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-17 09:23"
+  "updated": "2026-12-17 15:58"
 }
