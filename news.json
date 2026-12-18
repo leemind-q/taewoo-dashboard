@@ -2,62 +2,72 @@
   "categories": {
     "IT": [
       {
-        "title": "스마일게이트 퓨처랩, 인디게임 축제 '비버롹스 2026' 개막",
-        "link": "https://n.news.naver.com/mnews/article/079/0004221739",
+        "title": "'모두의 AI' 출시 사흘간 하루 평균 203만 이용…누적 다운로드 120만",
+        "link": "https://n.news.naver.com/mnews/article/003/0014392827",
         "source": "네이버 뉴스"
       },
       {
-        "title": "케이블TV, 매출따라 콘텐츠 대가 조정 제시...\"투자 늘리면 최대 15% 더\"",
-        "link": "https://n.news.naver.com/mnews/article/092/0002450115",
+        "title": "AI 해킹에 AI로 대응...범정부 사이버 보안대책 발표",
+        "link": "https://n.news.naver.com/mnews/article/052/0002448744",
         "source": "네이버 뉴스"
       },
       {
-        "title": "AI가 상품 찾고 결제까지…정부, 내년 'AI 에이전트 쇼핑' 실증",
-        "link": "https://n.news.naver.com/mnews/article/421/0009353006",
+        "title": "고광헌 방미심위원장 \"건강정보 프로그램, 정확·신중한 정보 전달 중요\"",
+        "link": "https://n.news.naver.com/mnews/article/055/0001411560",
         "source": "네이버 뉴스"
       },
       {
-        "title": "엔씨, 김택진 단독 대표제로 전환…변화에 신속하게 '대응'",
-        "link": "https://n.news.naver.com/mnews/article/079/0004221718",
+        "title": "주식회사 원, 원스토어 100% 완전자회사 편입",
+        "link": "https://n.news.naver.com/mnews/article/079/0004221725",
         "source": "네이버 뉴스"
       },
       {
-        "title": "KT, 국가유공자 어르신 대상 '이음큐브' 실습 교육",
-        "link": "https://n.news.naver.com/mnews/article/014/0005621330",
+        "title": "엔씨, 김택진 단독대표 체제로 전환... 구조 개편 종지부",
+        "link": "https://n.news.naver.com/mnews/article/023/0004016149",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
+        "title": "中, ‘반도체 기술유출’ 알린 한국인에 징역 8년 선고 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ud1ZLUEYweTNvM0hHRENBemNDVkZmQUZpYkYwX25GUFh1MXhYT2lHczJGeHNaU0tPR01NeW1pekRqeWVlUUJTbUJmTExzNE9GZnZOT2lVNVozeUNacTRMUWhPLUhoODZjQjYzRFpfYk1VZ3fSAWZBVV95cUxOTXNmVHdPYllUQTVjdmRBclBPWDV4dWNxR0lXeWRhb016Z1E5WWpTaHg2STBocWlvMllySEp6cmRNN2FtZFpnblNOdDkxMEJjUDBZeGJaOTVoU0l2b3lTbXlhWGlvMkE?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "미국발 AI·반도체 훈풍…코스피 5,100선 흐름 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EQWNtMEVlWWFEZlluS05OR0p3ZUJYOExpb2NmdVdQbTFiN1JuYWVDaUVMLUc1QUVxQzFraWtxdDUyRks3dktwZWZsendTRU9HclhLZEU0UEV6UnZHNG5CVGNQRHJEcFE?oc=5",
+        "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSlQwdmFXeGI5N3dQdzRUb1J3Ym5qSWpERTBjY3o1S2NJTjNDX1hyLU9XdTdURUhEa0hoYnRvZTZZbm94MlVnN1ZYWDZUd2tSMHp0enhGX2ROUdIBX0FVX3lxTE1QVjF4OW10Y2dtbW5tNWM0Qy14R2JuMFJkdEE1S3RWTEdoam9iSDFlZlEzOWtYSE5OeG5ySVVSbGppbUxTUEVFNDZITVkySU05a2ZWV25OWmQ0Zjdyc2M4?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "美 AI종목發 반도체 훈풍에도 양대증시 장초반 보합권 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aZ2FxUS1UWDltWkpLcThCVGtqV1JNRnF6SF9NODdtX2NXNEhtd2loZVVGbUlNVW02WlZSckRKaFJZbFR0MUE2Y3dndVhDb0EzWGRTbGhLUVVIY3lMQTNPdnZSMHBkVGh50gFuQVVfeXFMTXg2c2dQMnNCSDdDRFhwSWNuUkpJN01Lc3hQQUs4TU9zXzJKWmRKTFVNYzh3VFdHbXltTzAtNXdpMlNac3F2WlpIWEh1aHEzNEwwRHBpLXFycmw5dkpBTzZrdzlpWlJWXzdYTG1ETGc?oc=5",
+        "title": "‘반도체 기술 유출 제보’ 구금 韓기술자에…中, 징역 8년 선고 - 중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRHk1V0w5X0M4eVR4YjRPQmFmNDlWcjZFUjl2c0w3d080aDgxaFBtWmpKZ3NqeG5CbDE2UEgySm1YaElWa04yQzh6NktUcEpuMGFVOHZzV2hwUQ?oc=5",
+        "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UU041S0VpZXlkTzlzS2hla2MyLXRZU3J6Y2E5VVo1RHhLUDU1N1EwRW9uc0lWM3FWU1VHZHItX0c1YkExWEpHdG5taERRZnBGbzkzZHdwUENMXzktMThYeEV4RVlsRFU?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+        "title": "美반도체 호조에도 코스피, 혼조…코스닥 1%대 상승 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmVuM0dSblh5c3dWb09qM3phQ0RzTUdYZklwVDFDYTFUMUNsU3lVa21CZklHQXRSb2tuTWdsSERwTUE0aXBPWE5hWTcwSzlVYVI0OUxoakRkUWt2TFlDQ01PZnNXbjBMWVhSVlExc0RHRWtnTXdJNXJxNWFjSTdZRQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
       {
+        "title": "'모두의 AI' 하루 203만명씩 찾았다…활성 이용자는 63만명 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTkhxUGlLQm1sVEVUZ2JrVHdScVVEQUdWaTg3RURVa2Q4Xy1YbHVSZDBDZ185c3JLUURpcm1sQVBKOXBBTE9MM2d0cTl1ZmlyM3R6cU4tc09uX03SAWBBVV95cUxQLW9nNjNINHNmdldJTG9wWmNHR05WY1gwWTBkOHBxcE1BMDZQYmV4WHRFcjZENlRxaFBST21aU0FNWENJVUpEdnF3aXNPSXNZZnpGQ0NwTHpYb0RXV1g5eGQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
         "title": "파주시, 인공지능(AI)으로 이동약자의 안전한 대피 돕는다 > 뉴스 - 더코리아",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13aXh1VHBybGh5MWFBVHYwLXk0WkhtODkzVVAxck9tS2UtODROT2Foejh1d3hEemo1VFBpSU1pSFVWWkdOVjNOckhPNA?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "한수원, 인공지능(AI) 경영시스템 국제표준 ISO/IEC 42001 인증 획득 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KY3l6Y2VHRDhHN0xqOHI5QmF3LUdfOVM1U1NBb0hORmR3SlNXcDJNdDYzS1VBUVJrbTNteW55ZzFmbE5WSVRwUVA1b3RxMUp4RmRTNlhZX2lEVVlULURmcFJoajZzQQ?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -66,48 +76,38 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "파주시, ‘재난예방 인공지능(AI) 시스템’ 구축 - 뉴스피크",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RUNxakVyY0JySVdBanhQZm1XR3BzS3BqOENUellMcWEtd0pPcVhrUEVHVzZFbjY0SkhTZXdBbUNTTjN1VjZtVHZndlIyMlI5NUlBaGpmSHhJd2J4ZldESXlFOFkwdkFI?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "[사이테크+] 사이언스誌 \"'올해의 혁신'은 수학 바꾸는 인공지능\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SUVRjXzJKSDdGT2dmVmRabmw0aERTdTJqVW5hbFJsVXJicU53QTJxN3hDMmVmNEViT3cyclBzTEZGTEY3VFJ3OHdxcWRNME9UWmIya1RkeDdSMlHSAWBBVV95cUxPRlN1dk1OOWVSdWk1bkxINm9iU0Rmb1Z2NnBKcWV3ZjJ1VHlmbVhkUUpabUdKLWdMN1hfU2VsYlBNT2VRYlJtSGFYOWh2bFFwdzBtVXdlMERKZGM0MlYxN0I?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "경북교육청, 인공지능(AI)과 산업의 융합으로 미래 직업교육을 열다! - www.newsgb.co.kr",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yRklSNWhhTGlobVJJcmI2bVFCU1FNV0lJNk56a2cxeGtIWmt2ak5meW1TYkI2RVlPSzJsTHl4OTFZTk9kOTA0Q0hHeXNnWEdvWXFXU3VrYWM2X0pwdm9tOA?oc=5",
+        "title": "‘모두의 AI’ 하루 203만명 접속…실제 명령어 입력 63만명 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQaTNuN2pLYzQ4cEQ5X3Y4ZUFXSWhpUUtpQkZ2c3hTN3BRWjNsdUN1RWV4dHNNS09JUFp4dmRyeG00RXVHZnBKZnI0SnE1dTF5cV9VMGVkREJHQkpUVXVBQzZIYTlReGhBUTk2ZGFfSQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "曺 탄핵에 각급 법원 “사법 독립 훼손”…판사들도 줄사의",
-        "link": "https://n.news.naver.com/mnews/article/011/0004694082",
+        "title": "조희대 측 “답변서 작성 마무리 단계…소추권 남용에 초점 맞춰”",
+        "link": "https://n.news.naver.com/mnews/article/009/0005779664",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'7명 중경상' 서대문 빌라 화재…\"담뱃불 실수\" 20대 여성 구속영장 청구",
-        "link": "https://n.news.naver.com/mnews/article/008/0005457014",
+        "title": "대법 \"조희대, '계엄 위헌성' 가장 먼저 지적\"...국회 답변서 제출",
+        "link": "https://n.news.naver.com/mnews/article/052/0002448743",
         "source": "네이버 뉴스"
       },
       {
-        "title": "고려대 ‘曺 탄핵’ 찬반 대자보 훼손 30대… “술 취해 우발적 범행”",
-        "link": "https://n.news.naver.com/mnews/article/081/0003710171",
+        "title": "‘2명 사망’ 평택 창고 선반 붕괴 사고, 경기남부경찰청이 수사",
+        "link": "https://n.news.naver.com/mnews/article/011/0004694321",
         "source": "네이버 뉴스"
       },
       {
-        "title": "“파크골프장 예약해 줘”…부산시, AI시민비서 시범운영",
-        "link": "https://n.news.naver.com/mnews/article/016/0002738825",
+        "title": "공소청, '홈플러스 사태' 김병주 MBK 회장 기소 권고[뉴스픽]",
+        "link": "https://n.news.naver.com/mnews/article/214/0001542958",
         "source": "네이버 뉴스"
       },
       {
-        "title": "영남 산불 피해 의료비 지원 확대…비급여 진료비·간병비까지",
-        "link": "https://n.news.naver.com/mnews/article/421/0009352947",
+        "title": "23년 만에 되찾은 ‘2·18기념공원’ 이름…추경호 시장, 추모·상권 갈등 해법 찾았다",
+        "link": "https://n.news.naver.com/mnews/article/031/0001085439",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-18 04:30"
+  "updated": "2026-12-18 10:58"
 }
