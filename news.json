@@ -2,28 +2,28 @@
   "categories": {
     "IT": [
       {
-        "title": "엔씨, 내년 김택진 단독대표 체제 전환…\"새로운 단계 나아가야\"(종합)",
-        "link": "https://n.news.naver.com/mnews/article/001/0016507208",
+        "title": "'모두의 AI' 출시 사흘간 하루 평균 203만 이용…누적 다운로드 120만",
+        "link": "https://n.news.naver.com/mnews/article/003/0014392827",
         "source": "네이버 뉴스"
       },
       {
-        "title": "모두의 AI 출시 사흘간 일평균 203.3만명 이용…120만 다운로드",
-        "link": "https://n.news.naver.com/mnews/article/421/0009353326",
+        "title": "채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파",
+        "link": "https://n.news.naver.com/mnews/article/366/0001212582",
         "source": "네이버 뉴스"
       },
       {
-        "title": "AI 해킹에 AI로 맞선다…정부, 국산 보안 특화 AI 내년 1월 투입",
-        "link": "https://n.news.naver.com/mnews/article/008/0005457197",
+        "title": "스마트 글래스 '몰래 촬영' 막는다…가이드라인 냈지만, 실효성 의문",
+        "link": "https://n.news.naver.com/mnews/article/008/0005457424",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"스마트 안경 촬영 표시등·블러 기능 넣어라\" 권고했지만… '몰카' 막기엔 역부족",
-        "link": "https://n.news.naver.com/mnews/article/469/0000972309",
+        "title": "몸집 키운 中 가전, 재무 부담 커진다…하이센스·드리미 잇단 악재",
+        "link": "https://n.news.naver.com/mnews/article/030/0003498726",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카카오페이, AI 금융 에이전트·결제 인프라 연동으로 AI 에이전트 시장 대응",
-        "link": "https://n.news.naver.com/mnews/article/015/0005367223",
+        "title": "다큐로 돌아온 '피 몇 방울' 사기극...왜 속았을까?",
+        "link": "https://n.news.naver.com/mnews/article/052/0002449120",
         "source": "네이버 뉴스"
       }
     ],
@@ -34,13 +34,13 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "中, ‘반도체 기술유출’ 알린 한국인에 징역 8년 선고 - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ud1ZLUEYweTNvM0hHRENBemNDVkZmQUZpYkYwX25GUFh1MXhYT2lHczJGeHNaU0tPR01NeW1pekRqeWVlUUJTbUJmTExzNE9GZnZOT2lVNVozeUNacTRMUWhPLUhoODZjQjYzRFpfYk1VZ3fSAWZBVV95cUxOTXNmVHdPYllUQTVjdmRBclBPWDV4dWNxR0lXeWRhb016Z1E5WWpTaHg2STBocWlvMllySEp6cmRNN2FtZFpnblNOdDkxMEJjUDBZeGJaOTVoU0l2b3lTbXlhWGlvMkE?oc=5",
+        "title": "중국, '반간첩법 혐의' 한국 반도체 기술자에 징역 8년 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZDNVSWVnajFHNUNyMVVDX0cyLTJuUzZWanp0RHY1OTNZWE1JVlVmeWFrLXViSGZtb2t1Q3lSNXVwOGtxM0RLb2RRR204QVhjRXo2ektJeXZTWGZxQTVhelBhNjlUcWlOTkNmRWxwbXg5Wk80aHRSWWxoNNIBe0FVX3lxTE5sWlJFSkNhQXJKbFF2a1RsQm52cnZZdUF2ZlFQdU1feF9NT3VUdHVTWERFdFZVRmpwZmZkSi1GM3BDcjRkTVVaRnBpWFRSeDRwRHRxbE01OWVEOUNla1I2cWdreEJZeS1ReG02ZzJ1OS05NFRaOHJUYV9EQQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "중국, '반간첩법 혐의' 한국 반도체 기술자에 징역 8년 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZDNVSWVnajFHNUNyMVVDX0cyLTJuUzZWanp0RHY1OTNZWE1JVlVmeWFrLXViSGZtb2t1Q3lSNXVwOGtxM0RLb2RRR204QVhjRXo2ektJeXZTWGZxQTVhelBhNjlUcWlOTkNmRWxwbXg5Wk80aHRSWWxoNNIBe0FVX3lxTE5sWlJFSkNhQXJKbFF2a1RsQm52cnZZdUF2ZlFQdU1feF9NT3VUdHVTWERFdFZVRmpwZmZkSi1GM3BDcjRkTVVaRnBpWFRSeDRwRHRxbE01OWVEOUNla1I2cWdreEJZeS1ReG02ZzJ1OS05NFRaOHJUYV9EQQ?oc=5",
+        "title": "中, ‘반도체 기술유출’ 알린 한국인에 징역 8년 선고 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ud1ZLUEYweTNvM0hHRENBemNDVkZmQUZpYkYwX25GUFh1MXhYT2lHczJGeHNaU0tPR01NeW1pekRqeWVlUUJTbUJmTExzNE9GZnZOT2lVNVozeUNacTRMUWhPLUhoODZjQjYzRFpfYk1VZ3fSAWZBVV95cUxOTXNmVHdPYllUQTVjdmRBclBPWDV4dWNxR0lXeWRhb016Z1E5WWpTaHg2STBocWlvMllySEp6cmRNN2FtZFpnblNOdDkxMEJjUDBZeGJaOTVoU0l2b3lTbXlhWGlvMkE?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -49,30 +49,30 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
+        "title": "마이크론 호실적도 '반도체 투심' 못 살렸다 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDVVZoTWlSb0JoTHN3SjJPTFZnSHI0UlNGaXdfWFNHQzBtQU5mVUF3NHJTQlBWRmxlY1I2c1pPTU9mQkZORGNVa2ZfcHlvMUJ3WVE?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
       {
-        "title": "수원특례시 인공지능(AI) 정책, 시민 일상 속으로…2027년 추진 방향 논의 > 뉴스 - 더코리아",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XTG1pSmYtdXpEZDlpRFBkVHhoTFltb1diS1hmRkNOc2ZJdGpUMWhIQXZ4eG12UGtqZ0t3TXJ0YV9Va1lIcXpQdzBhaw?oc=5",
+        "title": "목포시, ‘AI 메타버스센터 인공지능 교육 성과발표회’ 개최 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vS245Nm9FcXFQcXdBZ0pJZkhKRkhYRXYtd2lZRm5sZVI0eDdqS0N6MTlyOXVRSW5oN1d6M2xSc0w2UU9WLUpHUFUycw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "\"새만금 수변도시, 인공지능(AI) 특화 시범도시로 만든다\" - 뉴스체인지",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcWhuRWRLT0ZaOWhHTks0cTJiMU9XbURuM2dMaW4zdE5Xa3h5ZlkwaWxXdzRaWHlNZk9ady1aYWcyOHJrWVlRX0RhTQ?oc=5",
+        "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수 - 인공지능신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81aHRTSGFSZURPTEI5TkF0bnF4Z3Y3d01jVDFUQnNVeFpRYjNyM1lkaHlVWnBFX3dScVJndmNpbVMyR0gtdVFBb1ZYSGdodkdObFMtSEJ1cHpPaXVEdWpYRVhKWXdDMlE?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "광진구, 인공지능(AI) 대리전화 확산에 선제 대응… 민원 응대 기준 마련 - 타임뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpSWE4V1dYYmlvSDUtOTBLY1VMWElZTDFsclVYQ1Q1eG5zaUx5clU0OVA0LUhoU1ZYSmtLYmtHaTdSbndDTHc0M1pXN0JERFNYWEhDeA?oc=5",
+        "title": "[인공지능 줌인] 내년 미국 AI 투자 둔화 시나리오...경제엔 악재, 금리·주택 시장엔 호재? - 위키리크스한국",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLODdTSGtGbGMxb2NuNmg1d1JmQnl2aXBFTWdoc2FXdmtib0pyRTJNUHNBWlZ2QVZ6eVNGdVpSUTR2MHNWckpDY1Vobk43bTFWQ19XS2w3R3ZFMHdVMkJDRFZkMlFBaFZrZTdnZ3pmSEQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[게시판] HUG, 인공지능 윤리 준수기관 확인마크 획득 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0TFBkUzZxWDRpYmpEMS1XWkR6QklKLURvTHdDOVgzWHdPUGFfX1liZ2pFYjRRS0NNa2pCbGVrOG5zMHN6OTBrQkxSWkZJYzhrbU16Q3lCckl5a0U5S1JXTdIBYEFVX3lxTFB0TFBkUzZxWDRpYmpEMS1XWkR6QklKLURvTHdDOVgzWHdPUGFfX1liZ2pFYjRRS0NNa2pCbGVrOG5zMHN6OTBrQkxSWkZJYzhrbU16Q3lCckl5a0U5S1JXTQ?oc=5",
+        "title": "'모두의 AI' 하루 203만명씩 찾았다…활성 이용자는 63만명 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTkhxUGlLQm1sVEVUZ2JrVHdScVVEQUdWaTg3RURVa2Q4Xy1YbHVSZDBDZ185c3JLUURpcm1sQVBKOXBBTE9MM2d0cTl1ZmlyM3R6cU4tc09uX03SAWBBVV95cUxQLW9nNjNINHNmdldJTG9wWmNHR05WY1gwWTBkOHBxcE1BMDZQYmV4WHRFcjZENlRxaFBST21aU0FNWENJVUpEdnF3aXNPSXNZZnpGQ0NwTHpYb0RXV1g5eGQ?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -83,31 +83,31 @@
     ],
     "사회": [
       {
-        "title": "특징주 기사로 선행매매해 12억 챙긴 경제지 기자… 1심 징역 2년",
-        "link": "https://n.news.naver.com/mnews/article/081/0003710237",
+        "title": "“열린 방문서 연기가”…대전 모텔 화재로, 1명 의식불명·7명 병원行",
+        "link": "https://n.news.naver.com/mnews/article/025/0003573738",
         "source": "네이버 뉴스"
       },
       {
-        "title": "특검, '투표지분류기 입찰비리' 선관위 직원 2명 구속영장 청구",
-        "link": "https://n.news.naver.com/mnews/article/422/0000937807",
+        "title": "반복되는 ‘천룡인 아파트’…플랫폼사·정부 뒷짐 언제까지?",
+        "link": "https://n.news.naver.com/mnews/article/028/0002837589",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘평택 선반 붕괴’ 고립자 2명 모두 사망…사고 21시간 만",
-        "link": "https://n.news.naver.com/mnews/article/023/0004016169",
+        "title": "“고려대 학생총회 극적 사례”…‘曺탄핵 규탄’ 주말 심상찮은 이유",
+        "link": "https://n.news.naver.com/mnews/article/025/0003573643",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'조희대 탄핵'에 똘똘 뭉친 대학가…서울대도 학생총회 예고",
-        "link": "https://n.news.naver.com/mnews/article/015/0005367528",
+        "title": "헌재소장 \"다수결도 헌법 반하면 시정\"…'曺탄핵' 질문엔 회피(종합)",
+        "link": "https://n.news.naver.com/mnews/article/003/0014393954",
         "source": "네이버 뉴스"
       },
       {
-        "title": "“집 안에서 담배” 서대문 빌라 화재 20대 여성 구속심사…불법 '쪼개기' 임대도",
-        "link": "https://n.news.naver.com/mnews/article/437/0000526279",
+        "title": "평택 위험물 창고 선반 붕괴…고립 작업자 2명 모두 숨져",
+        "link": "https://n.news.naver.com/mnews/article/081/0003710299",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-19 00:16"
+  "updated": "2026-12-19 05:36"
 }
