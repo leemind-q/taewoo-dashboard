@@ -2,86 +2,112 @@
   "categories": {
     "IT": [
       {
-        "title": "불순물 섞인 수소도 골라 저장…저장·정제 비용 줄일 길 열어",
-        "link": "https://n.news.naver.com/mnews/article/421/0009355609",
+        "title": "혈당측정기 4개사 제품 회수…\"10번 재면 4번 부정확한 제품도\"",
+        "link": "https://n.news.naver.com/mnews/article/001/0016512326",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'피지컬AI 동맹' 490곳 모여…내년 상용화 속도",
-        "link": "https://n.news.naver.com/mnews/article/018/0006428519",
+        "title": "공공 AX 확대로 내년 SW·ICT 장비사업 규모 7.3조원 전망",
+        "link": "https://n.news.naver.com/mnews/article/277/0005859269",
         "source": "네이버 뉴스"
       },
       {
-        "title": "엔씨, 내년 신작 10종…김택진 단독체제 '시험대'",
-        "link": "https://n.news.naver.com/mnews/article/648/0000053672",
+        "title": "'피지컬AI 얼라이언스' 490개 기업·기관 참여…범부처 협력 나서",
+        "link": "https://n.news.naver.com/mnews/article/421/0009355915",
         "source": "네이버 뉴스"
       },
       {
-        "title": "메가존클라우드, 양자컴 도입 문턱 낮춘다...이스라엘 퀀텀아트와 QaaS 등 속도",
-        "link": "https://n.news.naver.com/mnews/article/030/0003498961",
+        "title": "네이버 AI 에이전트 ‘버드’, 친구 초대하면 최대 2만원 준다",
+        "link": "https://n.news.naver.com/mnews/article/366/0001213081",
         "source": "네이버 뉴스"
       },
       {
-        "title": "엑스게이트, 양자보안 기술 3종 결합…양자VPN 통신 실증 완료",
-        "link": "https://n.news.naver.com/mnews/article/008/0005457955",
+        "title": "클로드 끊기 운동까지…앤트로픽 학습 사용 제한에 들끓는 AI 업계",
+        "link": "https://n.news.naver.com/mnews/article/011/0004695120",
         "source": "네이버 뉴스"
       }
     ],
-    "반도체": [],
+    "반도체": [
+      {
+        "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M1NlNmxYUUhsQlcxcFZKNmNGZG9wdVV6andhN3FQUmdodVlyQTk5WkJ5elE5UFFHSU5lUVVfdndiRFIyVENYNWREV2w4N21Fc19Fbk84WHVmS3PSAWBBVV95cUxQVlczekd3aHNXcTZETkJlUjdOQVJKU0YzYm9tdnU5MFRURUs3aWFnakJoWXdPMUkzY0tjblRRS0NGYzZzdkN5UVAzS2x4UmxPeDZwZFZ5QXlPTjBUcnNVeFo?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "[단독] 가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRFBSMWgtMEdEd3V2OUxrQWJld0gxXzhndkRFQTlhMWQwOHlYYXNLbEI5T0E4bGN5Umc3c2dZZ19YdjlSYjFzQ1RfakRZeWpZZ1p3ZHBuU0hRUQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "최원 어보브반도체 대표, 9개월 만에 무보수 벗어났다 - 디일렉",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dUthLWpqUlZmV0h6MGxLZ1Q5Q1VZRXdRMjdRZHo1RkVJMk9iZWRFLTZuMnloaWo3M2hhNmhBSU1ZdnMzSkVEcmpaR0VOcFU1VGp6UUZVWVpKQkUzOW84ZGFSVHo0UQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "용인 반도체국가산단 수용주민들, 무리한 사업추진과 공사강행 강력 규탄 - 인천일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVGFXcGt6dk1seHBqWEtHRXJ4aFE1SFI0a3BPcHJpLVptZlhxYW5kOTk2VlY2Sk41R1JaQzVpVXlzam9mMHJYQ09PZFBGWWtETV9heXpBbUpacjIwS0hzTFNIVDROUS12SmhZSXd4QQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "전남광주교육청, 직업계고 교원 대상 '반도체 전문교육' 시작 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1McU5uZFpzcm1GTUVQdERTRHIwVlNVWXQ0ME1rN0xRRHNSemlpWGREalA4U1JwZ1B0Yy14OVJCS1Z1UlhibFpoRklqb3M2ZDBnNkVmYTNNVWtvaEhsanJz?oc=5",
+        "source": "구글 뉴스"
+      }
+    ],
     "AI": [
       {
-        "title": "경북교육청, 2026년 직업계고 인공지능(AI) 역량 강화 및 10차 산업 교육과정 성과공유회 개최 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWGdYemNlZ2FYenJCb1dhQXZWeHYzU3ZXS0pSZWx6c0ZYV0JoUDVRbjlBd3Zfd3lfT2JXLTVfVmRVSFhLWXQ5THIyblNlX01qRTB3OG5TRHVJU2R3eU4xLXBGNkVTUQ?oc=5",
+        "title": "[포토뉴스]춘천폴리텍·한국인공지능고, AI·SW 미래인재 양성 교육협력 협약 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41ekRxTDF0ekJqWjBkT0FwODZ0bjlwMV9uTjZxN0lkMEw5NkZoOERVLWJLS2NnMEVUY29RVG5RNzc4WGxaS0FLR2JNaUZmdVFlSUs0Z3Fxbk9TVHc?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "안산시, 인공지능(AI) 실무 인재 양성 교육 마무리… 행정혁신 기반 마련 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzNC1Sb3BrLUZhUXMtS3k4c1Z0YnZ2MHlHRlNiSF90R2J0UmRHdW5WZEkydGh2OFlvM2dDMUdiRE5jQy1UYU1QMTBnN2hUVUthTERXSlc4UWRRQWxjLTVoOEFkV1k?oc=5",
+        "title": "왜 AI가 인간 창의성의 변혁적 힘을 대체할 수 없나? - 히트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VS2VMbzl2aEkxRjkwZnNJdUZydm8tbGU5SjM0b0RnbDhieHA2RDJHa0xlMFhXd192bjhVVXpQWjQtN0tHMEwyVjBqVlQxMUl2VVo1bW9oSXN5MzAzdE5TdUdZNlBtZFM4UC1n?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "강남구, 서울 자치구 최초 'AI 활용 윤리지침' 훈령 제정 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVEhOVFZYaTRPeDN3a2hZdVlBTnhEejhjQy1FRDROT21xZm9NeTRQb2cxZmZLcl9YOWhfZTdzNkQtY3ZXQVhiNDlRTU1yNk12TDVvd09YbGI1a2M?oc=5",
+        "title": "천안시, 드론·인공지능 접목해 하천 재해 선제 대응 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSWNfaktNbmplN2JxRWJNMERNVUtaN2hEblByNmZVQl9tS28wVXhSZ0liWU1yTl9BanZuTkZvLTBBS2s2bHFGdHIyN3JPYnZXaS1WamhtUG8yNHBINkFtdNIBYEFVX3lxTE5mSWNfaktNbmplN2JxRWJNMERNVUtaN2hEblByNmZVQl9tS28wVXhSZ0liWU1yTl9BanZuTkZvLTBBS2s2bHFGdHIyN3JPYnZXaS1WamhtUG8yNHBINkFtdA?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "안산시, 인공지능(AI) 실무 인재 양성 교육 마무리… 행정혁신 기반 마련 - 경기종합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JUGxnN2RjQzhfUzRreUp6VzdMbXl3YjdYUzJxSzRoTGNiZWdJWlJ3T2huV3RDckNjSmNqQzhaMVFTN3UxUHNKNjFwU0RLSmhtRUNCSEt4c0ZVWDJrUGFLZXRsbmpXSWVnOWpYWm9XSmRxaDNy?oc=5",
+        "title": "안산시, 인공지능(AI) 실무 인재 양성 교육 마무리… 행정혁신 기반 마련 - 뉴스파노라마",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yZ3htQ0JqcW93ZEpVZmdqdEViaG9MRi1Za3BNOGlrVDBTWjRtRzRkWkZBYl9IZFdmOTJESndYcUNkRFZPRkVveUFDVFo1VFltN21EYTRiNWFEeW82aTF4X1RlOEowbjYwYnlTQzhUSQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "2026년 인공지능(AI) 예측 10가지 - 뉴스타운",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HVTRfRTQ1a2JrNGtJYW9lTzhfWWxhRE1RLUJ3MVY0LThUR19HZW5URXBzOTF3QXkxd1hhWTNaYWhUVkVyZUFPVTdWa0NzWWNEbi1kaThmYW9iMEJyOUJtR2FOV19wdE5KNzliZGtR?oc=5",
+        "title": "경기도교육청, 인공지능(AI) 시대 학생 건강 중심의 학교급식 방향 모색 - 뉴스Q",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WWVtcHhqTFF1S0RkZWtKX1hDamhCUU5Dc1pON2ZOWW55ODhTcVFqU01wSkdFcXE1MUtlbW16eHIxSnBqQld0clY5eHVrSDR1NFcwampZQ0kyU09BekpDNVAtb2s?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "대학가 ‘조희대 탄핵 규탄’ 확산…전국 총학생회 공동 대응 논의",
-        "link": "https://n.news.naver.com/mnews/article/056/0012316847",
+        "title": "여객기참사 2주기 유족들, 진상규명 촉구…정부추모식은 거부",
+        "link": "https://n.news.naver.com/mnews/article/001/0016511179",
         "source": "네이버 뉴스"
       },
       {
-        "title": "24일부터 병원 안 가도 된다고?…관련주 줄줄이 치솟았다",
-        "link": "https://n.news.naver.com/mnews/article/015/0005367924",
+        "title": "UNIST 창업 생태계 결실... 학생 창업기업 첫 코스닥 상장",
+        "link": "https://n.news.naver.com/mnews/article/009/0005780713",
         "source": "네이버 뉴스"
       },
       {
-        "title": "경남 출근길 음주운전 481건 적발…연말 숙취운전 단속",
-        "link": "https://n.news.naver.com/mnews/article/003/0014395634",
+        "title": "軍휴가 첫날 숨진 21세 병장…“60만원 빌리고 하루 이자 22만원”",
+        "link": "https://n.news.naver.com/mnews/article/025/0003574121",
         "source": "네이버 뉴스"
       },
       {
-        "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려",
-        "link": "https://n.news.naver.com/mnews/article/023/0004016540",
+        "title": "조희대 측 “명백한 소추권 남용…탄핵심판 각하돼야”",
+        "link": "https://n.news.naver.com/mnews/article/011/0004694956",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"저항하지 않았다\"…미성년 연인 6시간 감금·성폭행한 20대 징역 6년",
-        "link": "https://n.news.naver.com/mnews/article/654/0000218238",
+        "title": "법관회의 \"탄핵 깊은 유감...외부 영향으로부터 사법권 독립\"",
+        "link": "https://n.news.naver.com/mnews/article/052/0002449886",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-21 01:53"
+  "updated": "2026-12-21 08:33"
 }
