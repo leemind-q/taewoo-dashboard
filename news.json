@@ -2,40 +2,45 @@
   "categories": {
     "IT": [
       {
-        "title": "장애인용 TV 대신 유료방송·AI 이용권 바우처 나눈다",
-        "link": "https://n.news.naver.com/mnews/article/092/0002450798",
+        "title": "누리호 5차 발사·행성계 형성 원리…‘올해의 10대 과학기술 뉴스’",
+        "link": "https://n.news.naver.com/mnews/article/028/0002838235",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카카오, 웹툰·웹소설 사업 日 픽코마로 통합",
-        "link": "https://n.news.naver.com/mnews/article/011/0004695777",
+        "title": "여권 복사본으로 개통하고 명의도용까지…알뜰폰 7곳 제재",
+        "link": "https://n.news.naver.com/mnews/article/003/0014403500",
         "source": "네이버 뉴스"
       },
       {
-        "title": "누리호 성공·AI 3강 시동·R&D 혁신…올해의 과학기술뉴스에",
-        "link": "https://n.news.naver.com/mnews/article/030/0003500275",
+        "title": "카카오엔터, 6년 만에 다시 쪼갠다…웹툰·웹소설은 일본 픽코마로",
+        "link": "https://n.news.naver.com/mnews/article/032/0003490770",
         "source": "네이버 뉴스"
       },
       {
-        "title": "일레븐랩스, 회의록 작성과 음성 입력 통합한 ‘일레븐AI’ 공개",
-        "link": "https://n.news.naver.com/mnews/article/366/0001213688",
+        "title": "IPTV '점유율 3분의 1' 제한 규제 폐지",
+        "link": "https://n.news.naver.com/mnews/article/015/0005369193",
         "source": "네이버 뉴스"
       },
       {
-        "title": "여권 사본으로 선불폰 개통…방미통위, 알뜰폰 8곳에 과징금 5.6억원",
-        "link": "https://n.news.naver.com/mnews/article/138/0002253224",
+        "title": "포스코DX, AI 전담조직 신설…피지컬·에이전틱 AI 공략",
+        "link": "https://n.news.naver.com/mnews/article/001/0016515581",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FN2o0QlhoajFhVTlXc3Rnb0NDX2xzWGJFal9RN25qMWxhcWNQQlJvR0NicjY4dmRqQ1liQmJMVkpKS215OHJnbFJFb0ctMFJ2RlZINFN6Sk1NeHfSAWBBVV95cUxPWTlmM3VEU0NDQUc3SWZ1bFh4bFQwN19yS0F0Y0U3R1IxM1E5aEwtVUVUUVpHQmt2N1dqWFA4SEhZaEc1ZGZRSkEyaDJLelhja1d6TXdObEdSU2NNN2V1aWw?oc=5",
+        "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEnSAWBBVV95cUxPX0lnVEREOGNIVFJ4ejVVUnBwWDVpMlFmelNEX3UxRVdaa1htYUUzQ0tBME84ZXZLX0J2bm1FZEpXUkhpd21RTG1WREVaVmg1MDNEdkQzY01McURna1k2UlE?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "최종현학술원 “韓 메모리 반도체, 고객사와 공동설계로 한계 넘어야” - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NVFdKb3lvYV8wVHRPUWlHRWQ3Q1Z2V1NSbVJudGNiNW1meUhrRWtnSVVkczBKR1ppVXBORk96djFmT21NaGFWdFlpN2tMRHZ1by12d09FTk1UdDh3cHE3V3R3QU1jM2RZLXNRVzQ4bEVtLXk4a2fSAWZBVV95cUxOMHBGOWx4VEptTE1JRnFYTEprS3Z2bjRrR2ZyRzdlWnJvdnNDdU1wNlJRQnVYbXJrcWpXS1ZzMnZlU3ZZZk0zTkQ3STEzaWF6by1TSzdydm1ia2NPWW5OWHItM1RhRkE?oc=5",
+        "title": "\"中, 美 반도체 수출 통제에 희토류 수출 제한 검토\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5veFNWa3dYTFFSSmZadGwya1lJNTRKOU9TTG5vZXNHYnU5dk85dGdHb08tT1ZLNUVnRzkxb2NBVVBrYjFFVUxlbXRRdFZaOEc1Y05GLVBJb1Bib3laODZKS3UxX0FQWjQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "ASML, 美 반도체 수출규제 대응 로비 추진…주가 반등 - 마켓인",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaVZOaVJnZW56eU1VVVFmTWRpcmxTTzcxc21XOW9TVzBCaUJqOXdYTWg4NXk2cFlvc2xGcFYwODF5TUhLU0FLWGZFZHk3ckFjam1vcjlERjNWWXNLVzRaRVYxbG9yakVZaklUR3ZfQk9uQUE?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -44,13 +49,8 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "\"K-반도체, 고객 공동설계 강화…'메모리 파운드리' 검토해야\" - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdE0yRVVyNW02X1dlVFU4Z2ExRllLZUhjcTVLbnBMVGtSV0dBRDhkTDNwQXRnanluX0hmb2k3bmVkbnFYOXBCTGM1YUdXa1FsTFM4a1FnMmp4QWVaZ2U2RjdrNHk?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "젠슨황 \"AI 반도체 中 밀반입 막기 위해 사업모델 바꿀 것\" - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelJ2ajAwWnk4ajhLVk0xT2JKOXFlMlpHYy1ORWU0MFBNb2Y0N0dvZWw4cWRvbkpPOUgxZFZQcDlMSzE2YjhxbUtyY1NwejRZVDNyMXBVcVZneU9pWnFzWlMxd0ZLeC1GT21fX1JzMnVVVEE5UFl6QWkyUU1xNDFWNncwVQ?oc=5",
+        "title": "3분기 건설공사 계약액 77조원…민간 반도체·주택사업 증가세 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uQmd1UWFlS3dCX2RDSC10dk1zR05wSG9tS0xnUVhNU1p0cjE0b09fTjR1SUY5dUs5NjZhcVJhVl85Ylc4NDBORC1HSmVMdTJFLWFHaWg1VERVemvSAWBBVV95cUxNX0Z6TUZDQW9oM09YRGo4TE9tUnZYRVB6QlppaTBaNW5WeHkwdGcyVW5oUjJsX1RsNTVPR3ZxVGFXZmpNZF9LV0RMMU8tM1pxYWtqenB5d2hLa0Y4cEFUbW8?oc=5",
         "source": "구글 뉴스"
       }
     ],
@@ -71,8 +71,8 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "전북특별자치도교육청, 내년 인공지능(AI) 교육 선도학교 110개교·AI 중점학교 90개교 운영 - 타임뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10djgtcEZ3UGJCSlpPTk1yYXdRaEdiQmNxdVVCQnZhSUZiR25mTzRmLWVaYjUxR19DVzBsVTB3cnBjbEpkOEY4TTNQSGNPczVxYnIwNQ?oc=5",
+        "title": "관세청, 부총리배 인공지능(AI) 경연대회 대상·최우수상 수상 - 뉴스체인지",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LNEpXeDhjVGJsZkpmZ2xodk1kYWxsYzBQVElnSUJ6QXVwQy1SOWQ4LTIwUTdKa3hJb2Q4OXQ2cVI4NTFBVWV5aWozZw?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -83,31 +83,31 @@
     ],
     "사회": [
       {
+        "title": "'대법원장 탄핵 규탄' 5000명 집결…대학생들 \"정치보복 반대\" 국회 행진",
+        "link": "https://n.news.naver.com/mnews/article/629/0000564947",
+        "source": "네이버 뉴스"
+      },
+      {
+        "title": "민심 외면한 ‘탄핵 독주’… 與, 증거없이 무더기 증인신청 ‘무리수’",
+        "link": "https://n.news.naver.com/mnews/article/021/0002842105",
+        "source": "네이버 뉴스"
+      },
+      {
         "title": "아주대 학생총회 개회…가천대·충남대도 총회 개최 예정",
         "link": "https://n.news.naver.com/mnews/article/011/0004696099",
         "source": "네이버 뉴스"
       },
       {
-        "title": "전국 대학생 94.8% “조희대 탄핵소추 반대”",
-        "link": "https://n.news.naver.com/mnews/article/366/0001213711",
+        "title": "마사회도 공항공사도 놓쳤다…제주 공공기관 유치전 완패",
+        "link": "https://n.news.naver.com/mnews/article/001/0016516349",
         "source": "네이버 뉴스"
       },
       {
-        "title": "중증장애 7세 딸 숨졌는데…친부가 방치",
-        "link": "https://n.news.naver.com/mnews/article/056/0012319117",
-        "source": "네이버 뉴스"
-      },
-      {
-        "title": "강원도 원주에 공공기관 18곳 유치…직원 2000여명 온다[2차 공공기관 이전]",
-        "link": "https://n.news.naver.com/mnews/article/014/0005623534",
-        "source": "네이버 뉴스"
-      },
-      {
-        "title": "부산대 이어 국립부경대도 28일 탄핵소추 규탄 학생총회 소집",
-        "link": "https://n.news.naver.com/mnews/article/016/0002740738",
+        "title": "[속보]‘난이도 다르다’던 전남대도 학생총회 열었다…曺탄핵소추 논의",
+        "link": "https://n.news.naver.com/mnews/article/021/0002842217",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-23 15:57"
+  "updated": "2026-12-23 21:12"
 }
