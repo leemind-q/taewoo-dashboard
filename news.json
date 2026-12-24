@@ -2,23 +2,23 @@
   "categories": {
     "IT": [
       {
-        "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정",
-        "link": "https://n.news.naver.com/mnews/article/055/0001412926",
+        "title": "과학 논문 믿을 수 있나…\"AI 가짜 참고문헌 인용 또 인용\"",
+        "link": "https://n.news.naver.com/mnews/article/422/0000939339",
         "source": "네이버 뉴스"
       },
       {
-        "title": "티맵모빌리티, 골드만삭스에 인수…인수금액 6천억원",
-        "link": "https://n.news.naver.com/mnews/article/448/0000659575",
+        "title": "국가과학기술자 17명 첫 선정… 후보 3명 ‘난수 데이터’ 논란 등 추가 검증",
+        "link": "https://n.news.naver.com/mnews/article/366/0001213859",
         "source": "네이버 뉴스"
       },
       {
-        "title": "정부, 피지컬AI로 국민 생명 구한다…해양·소방으로 확산",
-        "link": "https://n.news.naver.com/mnews/article/014/0005624460",
+        "title": "티맵모빌리티, 골드만삭스 품으로…6천억원에 인수",
+        "link": "https://n.news.naver.com/mnews/article/001/0016519751",
         "source": "네이버 뉴스"
       },
       {
-        "title": "앤트로픽, 11% 뛰어 시총 2조달러 복귀…'AI 통제' 경고음도",
-        "link": "https://n.news.naver.com/mnews/article/018/0006430427",
+        "title": "AI끼리 하루 수천만 건 떠들고 지시까지…인간은 감독조차 벅차다",
+        "link": "https://n.news.naver.com/mnews/article/008/0005460030",
         "source": "네이버 뉴스"
       },
       {
@@ -29,18 +29,13 @@
     ],
     "반도체": [
       {
-        "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정' - 디일렉",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQlRlbzVCZnFrRkI5WWQzaGhVSi1kd0thNEJOeFlqV2M2VkdTNEZsd1gycmdXU19zN1lBamsxZEEtdmFKV05fLVVKUGx4dFFjN1l3TzdEcjY4cmN4VmVLOXFGekx5dw?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
         "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화 - 전자신문",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81cjZXT2hXeER1Skc2T2FJWnhVM3JvZ2N4Q1lPbGRWYTRQNkJpTGx6UXEtWTBvWGZXUUUwV3VsQTZ6WlpheTRqOXpkUzJSUQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5",
+        "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -49,8 +44,13 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "호남 반도체 산단 토지거래허가구역 94% 풀린다…29일부터 적용 - 남도일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMks0SE1LZGxGUjJUQk55ejdVdnFSaVlZOXF4cXQ5Q0pFSmw4bURodXNoRDNFcDJSYnRoalo0UkVCRjlSNWhkTFZCNUxRcVZIVzRGN0QtWlhDVXNhOTcxaXpxaFlLbXBOMnVOTdIBcEFVX3lxTFBLbDZPUFV1MFNBdlBCUWwxTzZzRTFLX0VGclJZSEVnQnhPZFQ2eFNwMDBkRmJhc2RiZ2lrSHNyRlUydGZLZF9tRlZ5QnJ1M2lHOTRkLUlzX1d1Vm42Q3prSWgwNkZKMF9vVUU5dXhjNGY?oc=5",
+        "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정' - 디일렉",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQlRlbzVCZnFrRkI5WWQzaGhVSi1kd0thNEJOeFlqV2M2VkdTNEZsd1gycmdXU19zN1lBamsxZEEtdmFKV05fLVVKUGx4dFFjN1l3TzdEcjY4cmN4VmVLOXFGekx5dw?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손 - 제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
         "source": "구글 뉴스"
       }
     ],
@@ -66,48 +66,48 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "2026 대한민국 농업, 인공지능(AI)을 입다 - 농업인신문",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LYzdmWHlCSVJHM1hDQlFUYWMtZlZvMkFLS2E1aEpWekZJaldCelZNVmIycXhJQ3VjVTZQUUVVcEJkNmFnOEVwY3B1ZWVFNTQxMXJLVWpBX0lUZUdQakJ3cDdub2c2OEJHdV8wc293?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
         "title": "대만, 1인당 40만원 'AI 보너스' 내달 지급 시작 - 연합뉴스",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85WkNwdkEwVTJweVZLZ0ItWlRUS0hRNk13ZEdKVGd5Yzl6aTNiZlNKbkZqZHRBX0ZrOVl0OG1UR1BVeU9RRVI4UjFQVVJYdndMUHRxZVpCTzFkX1nSAWBBVV95cUxPUV9ERC1semVvQnZlQzBvcHVCektFcUh4LW90R1R6cGZ2X2daQUJWWXlucHhGT3ZZcjg5SHU2V1B4UW9ia0g1azQwU3kxR1pvNE5KLVRQZkJpU3BVYWt5bGk?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[AI 이슈] 인공지능이 과학의 기록을 왜곡한다…코넬대·UC버클리, 한 해 허위 논문 인용 12만8000건 추산 - 인공지능신문",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYUxtY05CYzlGMmtmVkFtYlcxVlB6VExNSk1mVmp4ZmFzaFBBVFdjVzZlTjBZNFZKekFZcUlMRVhjdkd5SmUyQmdNVEE3VUozU0hYTnlST0JKVGlkTUNxMGV2alR6ckk?oc=5",
+        "title": "2026 대한민국 농업, 인공지능(AI)을 입다 - 농업인신문",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LYzdmWHlCSVJHM1hDQlFUYWMtZlZvMkFLS2E1aEpWekZJaldCelZNVmIycXhJQ3VjVTZQUUVVcEJkNmFnOEVwY3B1ZWVFNTQxMXJLVWpBX0lUZUdQakJ3cDdub2c2OEJHdV8wc293?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "경주시, 인공지능(AI) 비서 민원전화 응대 기준 마련… 전 부서 적용 - 대경일보",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjSXFkYmp6YTZIY3pkNUhwcjlyTVV4X2RBSTE4RUxFdnFGVFpEdmZ4UUZzc2ZIY0F5N0ZUWUtYV2U4VHUzVDJyTnBadGRhWEpqeUxqd1FGSFN3SDJLdGx5WW9TcThINEhH?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "김건희 이어 윤석열도 ‘명태균 여론조사 수수’ 무죄 확정",
-        "link": "https://n.news.naver.com/mnews/article/029/0003066162",
+        "title": "10만 원에 '묻지마 시비' 생중계 난동 20대에 징역 1년",
+        "link": "https://n.news.naver.com/mnews/article/660/0000124379",
         "source": "네이버 뉴스"
       },
       {
-        "title": "한학자 2심 징역 2년 4개월로 늘어… 法 \"정교유착 불신 초래\"",
-        "link": "https://n.news.naver.com/mnews/article/469/0000973543",
+        "title": "“전기도 자급자족 시대”…광주 도심이 발전소 된다",
+        "link": "https://n.news.naver.com/mnews/article/011/0004696327",
         "source": "네이버 뉴스"
       },
       {
-        "title": "[단독] 못믿을 국가자격시험… 부정의심 9천명",
-        "link": "https://n.news.naver.com/mnews/article/009/0005782554",
+        "title": "오늘부터 비대면 진료 정식 시행…비대면 초진 처방 7일로 제한",
+        "link": "https://n.news.naver.com/mnews/article/056/0012319489",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘김건희 양평고속도로 의혹’ 첫 판결…국토부 서기관 무죄",
-        "link": "https://n.news.naver.com/mnews/article/028/0002838426",
+        "title": "경북대·영남대 이어 대구대도 28일 '탄핵 규탄' 학생총회",
+        "link": "https://n.news.naver.com/mnews/article/001/0016519788",
         "source": "네이버 뉴스"
       },
       {
-        "title": "연세대 미래캠 학생, '한준호 사과' 총회 안건으로 발의 제안",
-        "link": "https://n.news.naver.com/mnews/article/052/0002451265",
+        "title": "대법, 尹 ‘명태균 무상 여론조사’ 혐의 무죄 확정",
+        "link": "https://n.news.naver.com/mnews/article/366/0001213843",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-24 15:52"
+  "updated": "2026-12-24 21:06"
 }
