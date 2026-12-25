@@ -2,45 +2,45 @@
   "categories": {
     "IT": [
       {
+        "title": "티맵모빌리티 몸값 반토막에도… 어펄마·이스트브릿지, 원금 1.4배 회수",
+        "link": "https://n.news.naver.com/mnews/article/366/0001213958",
+        "source": "네이버 뉴스"
+      },
+      {
+        "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
+        "link": "https://n.news.naver.com/mnews/article/009/0005782496",
+        "source": "네이버 뉴스"
+      },
+      {
         "title": "오픈AI, '스스로 시쓰고 노래짓는' 실험용 AI 내부 사용 재개",
         "link": "https://n.news.naver.com/mnews/article/001/0016519599",
         "source": "네이버 뉴스"
       },
       {
-        "title": "[단독] '국민 내비' 티맵, 골드만 품으로...몸값 7000억대",
-        "link": "https://n.news.naver.com/mnews/article/015/0005369484",
+        "title": "카카오게임즈·슈퍼캣, 취약계층 아동에 성탄 선물[게임스냅]",
+        "link": "https://n.news.naver.com/mnews/article/001/0016519227",
         "source": "네이버 뉴스"
       },
       {
-        "title": "크리스마스엔 게임 속 선물도 쏟아진다…넥슨 20종·엔씨 9종 이벤트",
-        "link": "https://n.news.naver.com/mnews/article/421/0009364845",
-        "source": "네이버 뉴스"
-      },
-      {
-        "title": "생명 위험한데도 \"병원 싫다\" 고집하면 \"안 가도 된다\"… 환자 비위 맞추는 AI",
-        "link": "https://n.news.naver.com/mnews/article/469/0000973569",
-        "source": "네이버 뉴스"
-      },
-      {
-        "title": "SOOP, 16년째 스트리머 대상…내년 사업 비전 공개",
-        "link": "https://n.news.naver.com/mnews/article/018/0006430912",
+        "title": "'더블 캐치' 성공한 스페이스X, 한국은 언제쯤?",
+        "link": "https://n.news.naver.com/mnews/article/008/0005460220",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
-      {
-        "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
-        "source": "구글 뉴스"
-      },
       {
         "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51V1MyTDVDSk9pU0k0WW5oNkxQWXZOeXdNM2F0aUp0bExGMGZaVlJUMWZZeFNxNzRsbjNWbG9HM0NDWFpoNTVYdkItZUxPUnltdVFvTA?oc=5",
+        "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWc?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -49,39 +49,65 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5",
+        "title": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것” - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tOVJKQUlmWlAxeTE0aGNyNVFJcXNYQXNUN2d5TW5oVnFnQnZEcTFsUEZjRlc1U3NNUktqQUg4RnJRZTg4RTE5X1dVNDJJQQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
-    "AI": [],
+    "AI": [
+      {
+        "title": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LV1VleVNRejQ2b25sY29WaFMwQ1RhRDItMmRHdDBhSU5ORFdhbmxJZXk3T0R0M2tvVEhLZmxkWUNMdDRDTHBlcmdhUQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "오픈AI, 통제 벗어난 인공지능 에이전트 실험 중단 - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EVXV2SURVSU1neVNQWTFqUmp3eTdFZGpDWDBnTndWa194QnVLVjAzNVdZVWc0eV9aSTJFSjM2N1k2cUdEdTdoREZ1VzkwQks4bURsWldkdFcxUjlJcGfSAWNBVV95cUxPZlFmNENCY19PWC1RUVBfSXpZMnpOdXdLVGx1SGhUM3ZRenBRZlpKSnRHYk12UW8yWGV6cEZFMTZfZnU0bGtaaG1nQXIwSFlBMkJjazhPN0txc3N2VlpPQTN3eG8?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "[AI 시대] 인공지능 시대, 우리는 무엇을 준비해야 하는가 - 강릉뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYeGVrRzJhWFhGR0puT25QOHFXemlBaExNdVJBOV9PUEcwN2JWNUNrRmRoN1FKV1MyaXZrZTdLVEJ3c1liZjNTNEdhblEtTWZIdExqeTlzN0FUSzBlZVloQl9qRjV0R1R0R3hDWlVCVQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "[칼럼]대한민국의 국가적인 초지능 대응 AI인공지능 관리청 신설의 중요성!! - 전국안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04dXFQaklqenVhc29ZOGdFMDdOWDRadVp0YTBkX0pwNnZuMDd5OFpBMzdSVldMT0pacXRDVUdESGZHUkk0Vm1TbnFfTjM?oc=5",
+        "source": "구글 뉴스"
+      }
+    ],
     "사회": [
       {
-        "title": "부산대 이어 동아대·창원대·UNIST도… 탄핵 규탄 학생총회 전국 확산",
-        "link": "https://n.news.naver.com/mnews/article/025/0003574987",
+        "title": "강릉아산·강원대병원 '상종 탈락' 반발 확산…도 \"진료권 3분할 건의\"(종합)",
+        "link": "https://n.news.naver.com/mnews/article/421/0009364576",
         "source": "네이버 뉴스"
       },
       {
-        "title": "청소년들도 27일 교복 입고 국회로…“정치인은 사양”",
-        "link": "https://n.news.naver.com/mnews/article/028/0002838570",
+        "title": "'故 조석래 효성 명예회장 사망' 의료진 살인 혐의 수사…경찰, 서울대병원 압수수색",
+        "link": "https://n.news.naver.com/mnews/article/660/0000124369",
         "source": "네이버 뉴스"
       },
       {
-        "title": "[속보] 尹 '명태균 무상 여론조사 수수' 무죄 확정…상고 기각",
-        "link": "https://n.news.naver.com/mnews/article/123/0002396892",
+        "title": "충청권 대학 10여곳도 대법원장 탄핵 규탄 학생총회 예고",
+        "link": "https://n.news.naver.com/mnews/article/028/0002838516",
         "source": "네이버 뉴스"
       },
       {
-        "title": "주택 화재 삼남매 참변 일가족은 장애인 등록 가정···낡은 주택 거주",
-        "link": "https://n.news.naver.com/mnews/article/022/0004185891",
+        "title": "한 총리 \"진도 선박 사고 수습에 가용 자원 총동원\"",
+        "link": "https://n.news.naver.com/mnews/article/052/0002451820",
         "source": "네이버 뉴스"
       },
       {
-        "title": "4000만원 돈방석 앉으려다…포켓몬 카드 훔친 알바생 최후",
-        "link": "https://n.news.naver.com/mnews/article/015/0005369727",
+        "title": "태안 침몰 해광호 실종자 시신 전남광주 신안서 발견",
+        "link": "https://n.news.naver.com/mnews/article/056/0012320581",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-25 08:43"
+  "updated": "2026-12-25 16:19"
 }
