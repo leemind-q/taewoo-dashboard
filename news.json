@@ -2,55 +2,55 @@
   "categories": {
     "IT": [
       {
-        "title": "\"AI가 미공개 아이디어 무단 활용... 연구실에서 클로드 안 쓰겠다\"",
-        "link": "https://n.news.naver.com/mnews/article/469/0000973826",
+        "title": "보안 구멍 뚫린 'AI 에이전트'…새롭게 떠오른 해킹 통로",
+        "link": "https://n.news.naver.com/mnews/article/057/0001984342",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'모두의 AI' 서비스 개선 속도…답변 정확도 높이고 KTX 예매 지원",
-        "link": "https://n.news.naver.com/mnews/article/030/0003501077",
+        "title": "네이버클라우드 해킹…공공 200여곳 영향",
+        "link": "https://n.news.naver.com/mnews/article/015/0005370178",
         "source": "네이버 뉴스"
       },
       {
-        "title": "경영진 회의 새해 반으로 줄인다…LG헬로비전 CEO “고객에게 집중하자”",
-        "link": "https://n.news.naver.com/mnews/article/016/0002741925",
-        "source": "네이버 뉴스"
-      },
-      {
-        "title": "해킹 위협 고조에…삼성SDS, 보안 특화 서비스 확대",
-        "link": "https://n.news.naver.com/mnews/article/018/0006431218",
+        "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
+        "link": "https://n.news.naver.com/mnews/article/055/0001413431",
         "source": "네이버 뉴스"
       },
       {
         "title": "주택가 한복판 18만평에 데이터센터 8동…“미쳤냐” 日주민들 시위",
         "link": "https://n.news.naver.com/mnews/article/009/0005783145",
         "source": "네이버 뉴스"
+      },
+      {
+        "title": "삼성전자 하만, 디지털 콕핏 생산량 저조… 獨 ZF ADAS 사업 인수 시너지는",
+        "link": "https://n.news.naver.com/mnews/article/366/0001214201",
+        "source": "네이버 뉴스"
       }
     ],
     "반도체": [
+      {
+        "title": "“삼전닉스? 안 가요”…연·고대 반도체학과 60% 수시 등록 포기 [이런뉴스] - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "삼전닉스보다 의대?… 연고대 반도체 계약학과 60% 등록 포기 - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUx5R2txS1d6TldXbkJ0T1RCaGpSdm5DUEM3ZHBfY0lTYkRZS2UzdHhLenduWXI2NGpMR09pSXRpdzNsdHpDdjdkUFNZR2pDSWZkWDJaZnV4amVYM1pXUlJmYjZMQWYzRFZGWFlieEZwb2JNekZNMVpWU2F6UGxURGkzNlZwYWxzYUHSAZ4BQVVfeXFMUGZ0b3JzVFgwNU0yc1hTSVVWSUx5RllFRHhhMV9MMnBud0dKWWZiRmZDQzladzg0d1NlUG1VRXh5bmJqZUdHeWhrb25SUEtxU3JkUXlUc3JPeXJwbmlhb18zYml1ckE0Z1preUFITHhMa2laeXdXb0xMVmljWXZiR0ZCbVFYTlJ3dGhCbTN1akc3eFBRaDFtNXpSNHdlMlE?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "삼전닉스 취업 보장에도…연고대 반도체학과 60% 등록 포기 왜 - 중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVmRUdUhfZVJ5RWg1YUN3U3hWaV9Zald2WHp3MHNZQ0ZJQUwwd2c2d2VLaE5aNHFuMUFqenVEVHRnMEFWZmQwNGN1b2FWV3h0QnVEcEFB?oc=5",
+        "source": "구글 뉴스"
+      },
       {
         "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다” - 매일경제",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN19uLXJiYXpBNXQ0d01pNWlDdmhiREhTSUpoQWlZNHk0czdxX0ZIMXVaOS1lbFBQd0JoODNZTGNNZ1p6TlpheEdKTElkcHNUSVE?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체 대박은 우리 몫, 나랏빚은 자녀 몫…‘K보너스’의 함정 - 시사저널",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBucUdCLUZ6QVg4R0xOemo3dUtTTFZBRWs4T1RSeWxSU2pJNjBMU0FLNmg3bURrN0Y2anRYX0l5T21fM3ZCZVBKQk83TXJFOHRGeG1aZkNUeTN1RlhtNWg1enRwUUFqNVZUTFF3cS1rY9IBc0FVX3lxTFBFNlZUOGNYMGdJN0hfUHROOXBvUHBYTDd3V1o2elhIdFJ4OHdyaVNLc0pORThBaUVqRVAwbm0ySE43Y0Rqc0tRSmNpb21vR0tQMEJFcHgzMTZyQWRoaVREU2k0VHZBUGsyNHhxbXpXajduSDQ?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xR1RKYmh0QU5MV0tDaG5yYVNOTmt2N3ZwOGN0d3p1NHE1dS16cmU3RVZYeU9nUUNoTFFPcDV5Q3hhVGZuZ3BWTGRnOWVtdw?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "내수 부진에 새해 제조업 경기전망 하락…반도체는 ‘최고치’ - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DNFhCTXRNaEk0dldXUTJkcy00T3dkOGc1NktyTEMxR1c1dGZ3RmlxOUU3MGpKUDYxeHUyc0tTeTFxWUVhZlBGS3lEeEE2dHRNbm84ZFp6NGM3R0o3U09wOEo0UnUyNlRBd05tWUU3WDB6WXo4MlHSAWZBVV95cUxNTURiSHNLM0VDWVN0Y2Jtbjl6dmFHb3F4Mm5QMk1DN2tBSjFkQnJ1VnkzVEpKWDNONlp0UDBwWmt3bFQ4dm8xV2wzc3ZhZ3d3V05HX2U3RDNMNXI4RUE4ZlFMVnhpbnc?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "‘반도체만 맑음’… 내년 1분기 제조업 체감경기 ‘79’로 7p 뚝 - 국제신문",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTJVZmRCVi1UWmxYYWVGYXAyMkpxSkVGZm1RMUFwcERESWEzR0Q0WkhZNHlWV3VlYkJNbWpUUUN1VWUtUHZKNUtVTk1SbHR6QjdfdW1LMHBmckFfWjZlOGloUHExVElJQ2s0algwMFloN202Q183VEozR3Y1QmY3VWhQZlZqR2g0a085TU1R?oc=5",
+        "title": "[열린송현] 반도체 산업, 근로시간 특례 필요하다 - 서울경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2NXFqb0VsZTVZcGxPWUZvVjJJU3hMRVIzOWdCdFVQbEZWMS1YZG1tSmVpeVBpakxDZWxpdGd3SGRLenpRaVlhWjVRQTJMWXA3bFHSAVNBVV95cUxQVFk4QkVYaDFPVWlFcS1tWDBrczFLcFY1OHVzV2hvUUpXcUFQSzR3NWlreWc2MEFZcmNxVFJpU1ZJN3g1cnBMLTZnZlBQNVdlTTI1Yw?oc=5",
         "source": "구글 뉴스"
       }
     ],
@@ -61,8 +61,8 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "일손 부족한 일본, 인공지능 도입 박차…\"K기업에 진출 기회\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcUZNZlBLb2JXczc4SXpaZy1UYU13eHRSNnhmNTlzRjlZMXl2TV9GU3RwcVVXaTZUZFUxT2I3Nzc1OHVrbDhBT0hhVXdFbURCMmFYQ0lIcFFTaU3SAWBBVV95cUxOaWNHOU80NTFnSC1DODZ5RTFwaGZOV3VXeHFNMDd4bWIyblI2Tlc4dmZtbHdyaVpHcGxHbEZJbG45UkpENFY4XzZCYko2YVY5Mkstd0hOS19VWkowQUE4WnI?oc=5",
+        "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43X3FTRlE5ZTRUZVF6enFfRDZXcXNhTGtOanlqQXRaTFppc0w1cnRKQVJhLXlxXzRfcExiZmF0Mi1TbVVKclBHVTYzbGNmc3pMdWZlS2JiaENkVEXSAWBBVV95cUxNMlBBZUIyVXBzUll4R3BEcUVhdnpBZzQwUkI1a0hNMVNtSks5LWVHamw5M294SnVRbWZWWENpbzdMaDBCR01zUS1ldk1Bd2VQVXBXLXJFb0l5TUZnVlpFQnk?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -71,43 +71,43 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "교육부, 전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최 - 대한민국교육신문",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pUzJTcmNrNVdkVV9jMVoydWp1ZkRjVmY3ZTdqbXVFVVRQbG9pVUY3WWUxZHNaazdGc3RjQ1FPZHQ1XzZRRThmSFNkMFAwX05fVHZUUExQRnMzdERod1BwcDlhbw?oc=5",
+        "title": "[AI 활용백서] 2027년 새해, 누구나 배워야 할 AI 활용법 10가지 - 강릉뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UUjM0bXNtb1AweGpqTjRKQk5rN3pGanoyTi1aNklhQndoS283WDE3RlQ5ZnBvWmYwTTJNaUlBcmJMcEtYa3ZIeHJwNi1lTlMwUm1iSXFsUV9DSGM5UENTb3k5S3FMT0tUVWFkc3ZVNA?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "오픈AI, 통제 벗어난 인공지능 에이전트 실험 중단 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EVXV2SURVSU1neVNQWTFqUmp3eTdFZGpDWDBnTndWa194QnVLVjAzNVdZVWc0eV9aSTJFSjM2N1k2cUdEdTdoREZ1VzkwQks4bURsWldkdFcxUjlJcGfSAWNBVV95cUxPZlFmNENCY19PWC1RUVBfSXpZMnpOdXdLVGx1SGhUM3ZRenBRZlpKSnRHYk12UW8yWGV6cEZFMTZfZnU0bGtaaG1nQXIwSFlBMkJjazhPN0txc3N2VlpPQTN3eG8?oc=5",
+        "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94SC1yUTNGOVR4QlNZNjM1bTZGWG13cEx5ZGVqeG1EU0RPM1VlSHVtdXZmM1FfVEIwMTVySTV5MXNqYjdtQ0tmaEdQOUIzN0FmYXB5b284bnNjdw?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "오세훈, 또 1인 시위…대법원장 탄핵에 \"대통령 침묵은 무책임\"",
-        "link": "https://n.news.naver.com/mnews/article/437/0000527533",
+        "title": "급격한 추위와 눈 폭탄에 전북지역 곳곳 피해…화재, 교통사고 잇따라",
+        "link": "https://n.news.naver.com/mnews/article/081/0003712499",
         "source": "네이버 뉴스"
       },
       {
-        "title": "진도 해상 충돌 화물선 벙커C유 누출량 422㎘ 추산",
-        "link": "https://n.news.naver.com/mnews/article/422/0000939962",
+        "title": "‘디엘 앰버호’ 기름 유출…해수부, 제주 연안 오염 차단 총력",
+        "link": "https://n.news.naver.com/mnews/article/119/0003170942",
         "source": "네이버 뉴스"
       },
       {
-        "title": "부산 동아대 학생총회 오늘 오후 소집",
-        "link": "https://n.news.naver.com/mnews/article/052/0002452449",
+        "title": "법관들 증인 세운다는 국회…曺 '조기 각하' 맞불",
+        "link": "https://n.news.naver.com/mnews/article/009/0005783279",
         "source": "네이버 뉴스"
       },
       {
-        "title": "총궐기 후 탄핵규탄 확산 … 학생총회 소집 100건 넘어",
-        "link": "https://n.news.naver.com/mnews/article/009/0005783348",
+        "title": "근로자 데리러 간 경주시 공무원, 캄보디아서 구금",
+        "link": "https://n.news.naver.com/mnews/article/055/0001413425",
         "source": "네이버 뉴스"
       },
       {
-        "title": "중고생 2100명 거리 나왔다…“교과서 속 삼권분립 지켜내자”",
-        "link": "https://n.news.naver.com/mnews/article/025/0003575381",
+        "title": "강남 프랜차이즈 식당 탈의실서 ‘몰카’ 나왔다…40대男 직원 수사",
+        "link": "https://n.news.naver.com/mnews/article/025/0003575435",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-27 16:50"
+  "updated": "2026-12-27 21:16"
 }
