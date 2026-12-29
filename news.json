@@ -2,112 +2,60 @@
   "categories": {
     "IT": [
       {
-        "title": "SKT, 연말연시 통신 대책 가동…보신각부터 공항·철도서 품질 관리",
-        "link": "https://n.news.naver.com/mnews/article/018/0006432031",
+        "title": "네카오 클라우드 해킹에 정부 긴급점검…업계와 보안점검 회의",
+        "link": "https://n.news.naver.com/mnews/article/421/0009369748",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카카오, AI·클라우드 개발자 키운다…부트캠프 5기 시작",
-        "link": "https://n.news.naver.com/mnews/article/001/0016525196",
+        "title": "올해 한국인이 가장 많이 쓴 앱 '카톡'…챗GPT는 10위권 진입",
+        "link": "https://n.news.naver.com/mnews/article/014/0005625796",
         "source": "네이버 뉴스"
       },
       {
-        "title": "\"LG유플러스 서버 폐기 의혹, 관련자 조사 마쳐…법리 검토 중\"",
-        "link": "https://n.news.naver.com/mnews/article/018/0006431607",
+        "title": "과기정통부 \"클라우드 긴급점검…범정부 사이버보안 대응기구 조만간 발표\"(종합)",
+        "link": "https://n.news.naver.com/mnews/article/008/0005461488",
         "source": "네이버 뉴스"
       },
       {
-        "title": "안랩, 보안 수칙 7가지 공개…\"출처 불분명한 링크 열람 자제\"",
-        "link": "https://n.news.naver.com/mnews/article/001/0016524659",
+        "title": "태국엔 인공위성, 남아공엔 지상국… 수출 영토 넓히는 K우주 기업들",
+        "link": "https://n.news.naver.com/mnews/article/023/0004018067",
         "source": "네이버 뉴스"
       },
       {
-        "title": "네이버 D2SF, 오픈그래프랩스·리추얼리 신규 투자…피지컬 AI 데이터 확보",
-        "link": "https://n.news.naver.com/mnews/article/030/0003501646",
+        "title": "AI 비서 '피클', 플랫폼 차단에 '자사몰'로 돌파구",
+        "link": "https://n.news.naver.com/mnews/article/421/0009369618",
         "source": "네이버 뉴스"
       }
     ],
-    "반도체": [
-      {
-        "title": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 적극 매입\" - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSzh5SkJEcEV4UEhVVGl5NW9CVk9xdWQ3MW9oMDY5UnExN1p5cktESzVsZ3VNd21aVUoyYzRBa2tNeVR2T1hXc3M3SW5TbGY1MzFBSlJ4SWh1UQ?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체값 4배 뛰자 사무실·공장서 ‘슬쩍’... 메모리·SSD·GPU 도난 잇따라 - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVG53YXh6LXU4QjRkdy1EWWZiMWE1UHYzeVFWMjJGTjBmTjBCdkFkdWpvR3BUX2lDdVU1Y1RUeUl1Zndrd3Z2dmRZb0JjRF9PdmZldVMyUGd2djI2bEloQ2VWN2xTZXFtUkk1eHhTREVMalp3ZnFrMXBsV2hwUHl1VGhSWENhRmVfMEHSAZ4BQVVfeXFMUEVRVm1YaWVqLXRqT1VELS02TDhOZG9Sdy1iMUdkV0RTeVcyVkNpXzdJQjdpekEwaXhEdlA1anlkRHM4TDBfQkVvbnlMLVhDMmVaRnQtdkdWRDNodUoxUVdHWVFzZHFUMHdsY3JZYnhSMWIyU0FrVjJJNTF0N3NBVXdfN3h4ZWFfazI2V2kyTm5qZGVoMjk1Sk1Tbm5yZkE?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "경기도의회 반도체특위에 여주 빠져…지역 반발 확산 - 경기일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdVIydlFxM1RlVWhaQ19NOUZIUUU0ZXRfX0VDT1pYY0lrd0Zza1drQWRUaXpvdEJLbVBZcGZkN3Y2a29pbEp3cHZ3MUU0MHFSSkhjc29YV3g5SjA?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "반도체 호황에도 소기업은 이자 부담에 ‘허덕’…짙어진 ‘K자형 양극화’ - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ibjlIYU5NOVUtRDIyeTQ1c09Ta1BVYnhWdDFtamFlcWUzMDNpYjd0Mm9zcjRHVWh6cGUzZ1Y2cXBnZ2pxRFpGS2RpcEJoSl9Ic2ZVcDdnSE5UUjNqeWpISE93UW04VUJRTDg3Y2JHTDNJaFU?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데 - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nWTJZVnlId2pBSWdvRWJtZXBmZmhockdSOHRqZXlFSENYZDdYQVJuV1YxLU0yT09rYUVCV3U4bmx0UEhvcURXb29rMVdyX2NfWFE?oc=5",
-        "source": "구글 뉴스"
-      }
-    ],
-    "AI": [
-      {
-        "title": "인공지능산업융합사업단, AI 스타트업 미국 진출 지원 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nM2YwdmwtR2F3dkV2b0c1bnJXUko2eGtfbHpIUGREeVN6MG9xam9JSjJVMmFWZHY0dGQ0UkNmeHJ6TVJSTGh4THF6OHVMRjFndnZLSEpjdWg5WU3SAWBBVV95cUxNaS1VTy04ZEM3MHZfLXFSRVBTQVFMUlFjX0RmQnJRclN2eG9JeG1KeDhMRXZJUlgyTTJSMG55ZWdQX1d2c3RJWE1KX2ZRY2xIMlpEc1JsN2c2aEZPdWlCLXg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "충남도의회 “인공지능, 성과는 골고루 나눠야\" - 충청뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBWFJIM05mYzhGTnc1NGdac1dUZXVVTmRaUUp5enA5alZrLVJ3ZHpNRE9mTlgzOGxxTGlfeHh4NmpmU3Z5Uk05a2JGRHZ1SmxmSS1ZblZ6aUhMbmFvUkVuRTZSYUpiMTN5LWN0Mg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지 - 인공지능신문",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ibnYwYVptSTBfa3BTZGpsOW4xU0hvdm5RaEVPYkxsOFJkSWZUbmgwQkEzd29IUUQyN285M2JZV1RlMTM1ZUdoTVQyeVZ3UVJXa2FwNnptUG9Bd184QW9RYzYtcGo0MUE?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "인공지능이 ‘일상의 기본권’ 되도록… ‘모두의 AI’에 거는 기대[전문가 시선] - 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmdTExaTRwMXRvOHRHQzB2UEdVT3BDbW5rZHNURTg1NlVZTjMtZlZsc2tiQVNJVFRzMVV5cWlGQVlleF9Sbk1Bb1lWOWQ3Rllw?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "이재명 대통령 “모두의 AI, 어떻게든 살려 독자 생태계 만들어야” - 경기일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTEhoTXhycU13MzlzdTRWblJnellDNXlHYjdYTUdxZXF6ZEp6TlotMnBKNE9RTlB2TWtmWS1HOWdNREhMalI4YnFWOFNwQUgwOUdLdHpLaHg0d1U?oc=5",
-        "source": "구글 뉴스"
-      }
-    ],
+    "반도체": [],
+    "AI": [],
     "사회": [
       {
-        "title": "헌재, 김상환·오영준 회피 없이 조희대 탄핵심판 진행",
-        "link": "https://n.news.naver.com/mnews/article/088/0001048257",
+        "title": "30일 아침 영하 11도 강추위…새해 첫날 기온 급강하",
+        "link": "https://n.news.naver.com/mnews/article/277/0005862211",
         "source": "네이버 뉴스"
       },
       {
-        "title": "경북대 학생총회 5746명 참석... ‘탄핵 규탄’ 99.8% 찬성 가결",
-        "link": "https://n.news.naver.com/mnews/article/023/0004018071",
+        "title": "법무부, 교정시설 부지로 의성군·보은군·제천시·정선군 선정",
+        "link": "https://n.news.naver.com/mnews/article/052/0002453559",
         "source": "네이버 뉴스"
       },
       {
-        "title": "인천 공동주택 천여 개 단지, 내년부터 종이 팩 등 분리배출 시행",
-        "link": "https://n.news.naver.com/mnews/article/056/0012322034",
+        "title": "[단독]‘조석래 사망’ 관련 영장에 “골프장서 청탁 의심”…공소청은 반려",
+        "link": "https://n.news.naver.com/mnews/article/449/0000372167",
         "source": "네이버 뉴스"
       },
       {
-        "title": "관세사 수석 남편도 화공안전기술사 시험서 ‘AI 부정행위’ 적발···“부부 공모 가능성도” 경찰 수사 중",
-        "link": "https://n.news.naver.com/mnews/article/032/0003491764",
+        "title": "공공기관 2차 이전 ‘경남 홀대론’, 지방시대부위원장은?[이슈대담]",
+        "link": "https://n.news.naver.com/mnews/article/056/0012321614",
         "source": "네이버 뉴스"
       },
       {
-        "title": "가족을 잃은 지 2년, 아직도 장례를 치르고 있습니다[팩트체크 12·29 무안공항 여객기 참사 2주기]",
-        "link": "https://n.news.naver.com/mnews/article/088/0001048205",
+        "title": "12·29 참사 기억식서 고개 숙인 韓총리…“답 드릴 책임 국가에”",
+        "link": "https://n.news.naver.com/mnews/article/029/0003066812",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-29 02:49"
+  "updated": "2026-12-29 10:34"
 }
