@@ -2,59 +2,64 @@
   "categories": {
     "IT": [
       {
-        "title": "배경훈 \"10조 개 파라미터 프런티어AI 도전\"",
-        "link": "https://n.news.naver.com/mnews/article/421/0009373204",
+        "title": "정부, 내년 GPU 3만3000장 배분…올해보다 2만4000장 확대",
+        "link": "https://n.news.naver.com/mnews/article/277/0005862708",
         "source": "네이버 뉴스"
       },
       {
-        "title": "포스코DX, 제조기업 AX 추진 본격화",
-        "link": "https://n.news.naver.com/mnews/article/022/0004187088",
+        "title": "수수료 5%p 깎아주는 구글의 셈법…생태계 영향력 더 커지나 [IT클로즈업]",
+        "link": "https://n.news.naver.com/mnews/article/138/0002253922",
         "source": "네이버 뉴스"
       },
       {
-        "title": "SW 기술자 하루 평균임금 43만5345원…전년 比 5%↑",
-        "link": "https://n.news.naver.com/mnews/article/366/0001215057",
+        "title": "AI에 어디까지 맡길까…NIA ‘새해 12대 AI·디지털 트렌드’ 전망",
+        "link": "https://n.news.naver.com/mnews/article/025/0003576556",
         "source": "네이버 뉴스"
       },
       {
-        "title": "글로벌 이용자가 선택한 ‘K-게임’은 ‘배틀그라운드’…“‘한국산’ 긍정적”",
-        "link": "https://n.news.naver.com/mnews/article/009/0005784630",
+        "title": "KT AI 서비스 '이음큐브', KTX 열차 조회·예매·결제 지원",
+        "link": "https://n.news.naver.com/mnews/article/001/0016529336",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'KT 이음큐브'서 KTX 예매·결제 지원…환승 검색까지 한 번에",
-        "link": "https://n.news.naver.com/mnews/article/138/0002253853",
+        "title": "카카오 '프로젝트 단골' 39개 상권 지원…온라인 매출 3.7배[테크스냅]",
+        "link": "https://n.news.naver.com/mnews/article/001/0016529445",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xclBkS0JKZTR6TGctUnZqY01meGNIc09BNnEyY2xsOHNnTk9tSUtzaHQ3WnNlMlB2eEJDenJacEVBdVdDN09FOUFibHJvdGFQVDVXRA?oc=5",
+        "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진 - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwN2VkRmxGbXZJMW9zYk5KTm5YdGJNRVViREZsaGNuYlRQd3RuRHZLSTV4UVZZQlNYUFlGVXQxQlFVd2piLWtza1RHdndIaFFrWkpfaWE0bE5FZ9IBX0FVX3lxTE9kN0ZNUXp4OU5meU9pQzZ6OERWRWs4TlVqY2ROQV8yemFLb1BEYzFtN0FOcjZVSmRHYnpqNmZtRjlzaWNZdkQ5UXJ6QjNUY2ZMaU4wT0xNNVJSTWoxSjl3?oc=5",
+        "title": "中 반도체 더 막는다더니…美, 中 D램 1위 블랙리스트서 뺀 이유 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mcGJSRzlCN1hLTy1DQmlHR1hndzA1MDNrVmQ1NTRmaFJnLTZMTnNfTG1ScUlLVkxZRGFOS3hsTzZ0UW4wblgyV1JMZXdhVVl1SnpZZjVVSmp3UQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "윤종군 “반도체 소부장 안성캠퍼스 산단계획 최종 승인” - 경기일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbDRGT2VzUTJoZEFOOE51RUIySEZTV295VlBJWExzaW5Zd3lGcTNDYjZwUzFlQzFYMy1YaGw3ZFJXLUdtaW1menpFOTlrak5TMUhIUHRBLUFmdTQ?oc=5",
+        "title": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1ZsQV94eVVkQl9UQTZ5ekR4eG1wQlFadmVENE9kbWZGcks4Z25lM1ZFdkVmU3lDUnhJZnNzWEVISFE3NjE2Y3pqUlFEOE5iQmNkMDVrMU5BY03SAWBBVV95cUxNLVlKNUZTdkFQMmpieGk4UFlpb0RQSUNfdkVsZFpabHRMNU8zYmdQaTAxLXhtUk5OOUk1VDN4UEk2b211WmJ1YnBFYWxwbGxjZFAzNkdkVXRMb18wWFlRMkg?oc=5",
+        "title": "전남공고, '반도체 마이스터고' 전환 추진…2029년 개교 목표 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EOEJWbjNDWkYwZldWcjNLVS1mX1lER3pCVUJKdjBoSzhZVlR3N29qZkl0Y3M1UDV6R2VYVV9LZjBDVW9JZkEyQmZ3Zk9pUGlaX0N1dTh1QXlKZHPSAWBBVV95cUxQdG94SXNSN0hmMzYxQjZqSVA4T01iR3ZhOUdhVXV3azM3WV95REFtc1RlWVV6ek81Y1BQd3liYmVkeEVEcEJoVG5OMkl6a2RoSVJ3R3VMV2RweHNYcFJmRXg?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\" - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OMVRBUldUaXdRUmlXdHFmdDg2UUMxU2hHNUwtS3hPNkttNmJ0bUFzd1pCU3NoaS1xNWdYN0x5UEtueXpveHBQQmVBRTZvX3p3c1RwUUdwWFE2NmZDRVh3?oc=5",
+        "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 인수...434억원 규모 - 서울경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2bXpHb21zSDNYTklWNEdpbFpQMVk3RGtGbmNIR1BYaThRYzBqRG9MSDVRQUZQNWltcXNWamRTMVR6SFdYVkt0dkNDUWlIRTd0bEHSAVNBVV95cUxNSy1COEpQSzRuV3J5enEyZmVvYWNqcnlOSWpITjdiZGd4QkJDcDZ5RFUyTUVTUE01WFlqZHV0Y2p1eld2SVU2Z25ZTkVvU0N1WlRIUQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
+      {
+        "title": "철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나? [월드 이슈] - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSTJiN0NmYWZIQnBHU0VxOHB4UVNQSWZMS1ZoX3BLcy1FVGRyd1FVMDVNVGFDSEpZcXg3VjhaOVQ1ZHhXZzYyTDNzMW1ZQnhERVlXbl9kNzBHZFR1NWYwbWs5OENQdw?oc=5",
+        "source": "구글 뉴스"
+      },
       {
         "title": "MS 인공지능 CEO \"AI 통제 상실 올 수도\" - 연합뉴스TV",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRzhpWHczSjFnelVIdmlIRGJYY1BoYzN6N0J0ZkRuSWxOYUJqUHk2UDBSNWNfWmhYdmJqVVlRb3V6ZnZiSGRXY2ZlcnkwSzM3MkZ5Q1Z6UzRUWXZnSW9FSDdNc3IxQnc?oc=5",
@@ -66,48 +71,43 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "국가유산청, 경복궁에서 인공지능(AI) 해설 서비스 시범 운영 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNlZVLVZUREo1RERFOHVpV0hjWm43X0FzZzNWNEhTLVNlX2R3V1pOcWg2bDh0c1k1ZWJ1RTMxa2E0NnlmdVNycFhEc01IRTZuNFdYeFhCQk5TUkdnRWhHa3d0bGI?oc=5",
+        "title": "일터 AI 도입 기준 나왔다… 고용부, ‘7대 노동 인공지능 윤리원칙’ 발표 - 안전정보",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcTVOQXd3bTk0SllEMU9PdTJubFY3RERQTDA1WDVvTndRQnRxcHMwa3NkMVpKcVZLbzl6RWlrWUM0cFRWYWxaWTYxel9QZW4tOW93OU5ZWWJDNm5hdnVPU2pFOVlSTVA5SUhLZw?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[샷!] 우리 곁의 '착한 AI'를 찾아서 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42eUl1VEluTjFxaWRPMVlTcFhyTEg1ZkdaOFM3MEItbnp3UV9ZNDk5T3A1bXRVTmZhVUZqOERxWVlMX1N1TW5sYk9zTXBpT1ZDWWtZcFJaV01ZY03SAWBBVV95cUxQdy0yNXJKclVZeWdFNVdkNlRjc1dRT19vakg4Tl9jdXpzRXdPdndLdTdqRWVIQnBrdXl6OXhkblNZVnJhUHFqSERrclE2WUlld0VqaDRkYWlIeXgtYzJ5dzY?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "코아스 “인공지능 전환 딛고 사회에 긍정 영향 미치는 가구 기업으로“ [이화 AI 특화 공동훈련센터] - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WYW9UcEdHeV9QSlBIX1VUVXlhYndOdV9zNW52akxHODVCMVZqM2lYMVYyX3dzRzhxSFQzR3BhMWdtbVI0czJHZ1poV2FNX3o1UU5xdzVTS1VRQ0p1d2tCSFFIT0ktTDhmQXBPV2ZJMNIBZkFVX3lxTE4yTWRpcGM2QVZDZGdjOXhwRWxoQWxKd1lqWjVfNTh1VGxVU2hyMjB5WUtsYWRsQlg3Q2ZOVmZjYUJ3YXl3aFU3UVRGcUUzX3hnQVVXYmpwYnd1V3N4WVZIV0piR1JfZw?oc=5",
+        "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MDR6a3NoUmJXdnViVTlydzd2d0ZGQnR4eEtCTUdrbG5IMnY0M09jOVdxcDd4UjNaOHFBLU9GQ0o4XzRuSVVSeE1Kc0Vzd2Q3YUlfTUNYeG9qZ3PSAWBBVV95cUxPMkNOOGZralJZU3ZpZHZHQlQ2S1l6THkzcnhqWjNPSHlmR2EyeTVxZHVOX1pLVDNUTUY5SVY3LU5yN1RSbzdDMDdlVGRxWHZFbjg3TGk0bnkzWUR2b1QtR1o?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "27년째 찾아온 전주 노송동 ‘얼굴없는 천사’",
-        "link": "https://n.news.naver.com/mnews/article/022/0004187098",
+        "title": "대학생들 “曺탄핵 철회 안하면 내달 8일 2차 총궐기”",
+        "link": "https://n.news.naver.com/mnews/article/020/0003773798",
         "source": "네이버 뉴스"
       },
       {
-        "title": "50대 이상이 생각하는 노후 시작 나이는 69.8세",
-        "link": "https://n.news.naver.com/mnews/article/003/0014416961",
+        "title": "부산 북항 돔 아레나 건립 본궤도…시민사회·정치권 \"유치 넘어 내실 다져야\"",
+        "link": "https://n.news.naver.com/mnews/article/629/0000567063",
         "source": "네이버 뉴스"
       },
       {
-        "title": "세금 체납자 1200만명 전수조사…관리인력 5배 늘린다",
-        "link": "https://n.news.naver.com/mnews/article/008/0005462356",
+        "title": "광주FC 해산까지 언급한 민형배, 팬들과 기싸움?…'역따봉' 논란",
+        "link": "https://n.news.naver.com/mnews/article/079/0004225497",
         "source": "네이버 뉴스"
       },
       {
-        "title": "서울경제진흥원 신임 대표이사에 이수연 전 서울시 경제실장",
-        "link": "https://n.news.naver.com/mnews/article/055/0001414387",
+        "title": "성남시, 시의회에 2027년 예산안 재의 요구 방침",
+        "link": "https://n.news.naver.com/mnews/article/011/0004698300",
         "source": "네이버 뉴스"
       },
       {
-        "title": "방학인데 새벽까지 5000명 모였다…경상국립대생들 ‘대법원장 탄핵 규탄’",
-        "link": "https://n.news.naver.com/mnews/article/009/0005785077",
+        "title": "‘청와대 학생총회 저지 공문’ 허위 글… 경찰, 내사 착수",
+        "link": "https://n.news.naver.com/mnews/article/023/0004018601",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-31 02:16"
+  "updated": "2026-12-31 09:44"
 }
