@@ -2,45 +2,35 @@
   "categories": {
     "IT": [
       {
-        "title": "네이버 '버드' 소상공인 AI 비서로…쿠폰 발급부터 매출 분석까지",
-        "link": "https://n.news.naver.com/mnews/article/018/0006433172",
+        "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화”",
+        "link": "https://n.news.naver.com/mnews/article/009/0005785629",
         "source": "네이버 뉴스"
       },
       {
-        "title": "오태석 우주청장 “누리호 6차, 차질없이…국민성장펀드로 성장 지원”",
-        "link": "https://n.news.naver.com/mnews/article/018/0006433561",
+        "title": "한국항공우주학회 제40대 회장에 이관중 서울대 교수",
+        "link": "https://n.news.naver.com/mnews/article/001/0016529646",
         "source": "네이버 뉴스"
       },
       {
-        "title": "정부, 내년 GPU 3만3천 장 배분...올해보다 3.7배↑",
-        "link": "https://n.news.naver.com/mnews/article/052/0002454039",
+        "title": "해킹 막으려 만든 AI가 해커 손에…제미나이 해킹으로 벌어진 일[AI세계속으로]",
+        "link": "https://n.news.naver.com/mnews/article/277/0005863260",
         "source": "네이버 뉴스"
       },
       {
-        "title": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단”",
-        "link": "https://n.news.naver.com/mnews/article/009/0005785078",
+        "title": "올해 SW 기술자 일평균 임금 43만 5천 원…전년 대비 4.96%↑",
+        "link": "https://n.news.naver.com/mnews/article/055/0001414431",
         "source": "네이버 뉴스"
       },
       {
-        "title": "배경훈 “프론티어 AI 개발 본격 착수…피지컬 AI 핵심기술 국산화”",
-        "link": "https://n.news.naver.com/mnews/article/081/0003713964",
+        "title": "‘인앱결제 갑질’ 구글, 결국 빗장 풀었다…국내 외부결제 허용",
+        "link": "https://n.news.naver.com/mnews/article/018/0006433495",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체 - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VazlkTV9PcGROZUo0N1ZncnN5Z0dvVjZmZWlwM3J3VDZIMU1nOVUxZE8zdzFKaXRRN2JSNUg2ell3WDFoUl84WTdOZTNuZUFpUW1mR2lGZ21yaWpVSllrS0tFdVlST0tzQUdxTlRSUlNzWWNuV1HSAWZBVV95cUxQeXlxRjlKU0hxM1hnaDZ3LUdqME12eG1yeEpGclA5el9oNmFHS1ZRbXFpX3ZERU5oYkFjWTI0MmN3NlpOUDNEZ1Byd3R0RDZoUjF2U0s3T0UtUlBSR3pHdkh3dGFHbWc?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "SK하이닉스, 반도체 증산 위해 9조원 규모 DUV 노광장비 도입 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDU4MTJrNW16TE1Kc0VQakJvUXBoUENOcGwteV9hNzNpYkhJMUFISGpjUGpYZzJPbkpoazd2U2FoN2xnSnRxX2tFVzNlTkpvdnZXdGpFcDRYTWJfaUwzWFdWckRVN3hjdVVjNjFsamV3dTJpRnlRbVVMejNyZmVYUjY0Yw?oc=5",
+        "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -49,8 +39,18 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체 세수 늘어난 용인·평택·이천…내년 보통교부세 못 받는다 - 서울경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBRlh6b0xrdnh3T3E0ZWtvTWNxNTk0anB0dFdFWmNFUkROX09yODM1OEFjaGVWcmU1dEdlZ1R6eHRSZndUMlQtUDk0c3c4STk5N3fSAVNBVV95cUxNT2dvNG5hbF9SNjVBQ0p1N01BcjQxYnd2WjRydE5JeHRpaVRoUDNZTHFEUndTaEZtLVk3c3ppYlF4Rm9tSktmYnFzSENYajRhUi1KVQ?oc=5",
+        "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1ZsQV94eVVkQl9UQTZ5ekR4eG1wQlFadmVENE9kbWZGcks4Z25lM1ZFdkVmU3lDUnhJZnNzWEVISFE3NjE2Y3pqUlFEOE5iQmNkMDVrMU5BY03SAWBBVV95cUxNLVlKNUZTdkFQMmpieGk4UFlpb0RQSUNfdkVsZFpabHRMNU8zYmdQaTAxLXhtUk5OOUk1VDN4UEk2b211WmJ1YnBFYWxwbGxjZFAzNkdkVXRMb18wWFlRMkg?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
@@ -61,18 +61,18 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "MS 인공지능 CEO \"AI 통제 상실 올 수도\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRzhpWHczSjFnelVIdmlIRGJYY1BoYzN6N0J0ZkRuSWxOYUJqUHk2UDBSNWNfWmhYdmJqVVlRb3V6ZnZiSGRXY2ZlcnkwSzM3MkZ5Q1Z6UzRUWXZnSW9FSDdNc3IxQnc?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
         "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포 - 보안뉴스",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "[노성열의 AI경제] 인공지능이 우리에게 던진 질문, ＂인간이란 무엇인가＂ - KPI뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMRENLQjBQNTdOdnhVaG5ad3BMeVJfODZ2aVZfd2dEdlJhMV9jeUxTVEJ5RmFSRE9vTUhMVXhhdmFFWWQ1N3IwcDF4QzZrSzBfUDlxLTZjb19SYUxX0gFTQVVfeXFMTmw2WlUtaGtKbHBaZGJiQWRvYzl1a2RHMUZwYXRWekZ5SVUzTE1wQ3ZZelZCSnFuNUx1VmlGa1M3dVBfNFpSc2xJRFAtSXNyUUI1M1k?oc=5",
+        "title": "[2027 신년특집] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래 - 코스모닝",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5eXIwWTE0TXhWM1pyYlMtdWE0a2tZT3ZhX09SbzkyZVZLNTN6a2tqWnhYYjZXaTBDLXc2Vy00TG1zSkhnRllsVHdjZV9ITjhNOHZMRXV5VEFXMjVuUmxlTE94TQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "MS 인공지능 CEO \"AI 통제 상실 올 수도\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRzhpWHczSjFnelVIdmlIRGJYY1BoYzN6N0J0ZkRuSWxOYUJqUHk2UDBSNWNfWmhYdmJqVVlRb3V6ZnZiSGRXY2ZlcnkwSzM3MkZ5Q1Z6UzRUWXZnSW9FSDdNc3IxQnc?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -83,31 +83,31 @@
     ],
     "사회": [
       {
-        "title": "10억 들여 'MZ 핫플' 차렸는데…남녀 혼탕 금지에 '날벼락'",
-        "link": "https://n.news.naver.com/mnews/article/015/0005371979",
+        "title": "조희대 측 “대법관 격려금 지급에 대법원장 관여 안해”···국회 측 “감사원은 조 대법원장 지목”",
+        "link": "https://n.news.naver.com/mnews/article/032/0003492458",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이화영 아내 “李정권서도 남편은 감옥에…모든 게 원망스럽다”",
-        "link": "https://n.news.naver.com/mnews/article/025/0003576508",
+        "title": "문체부, 대규모 돔구장 후보지로 부산 북항 선정...중규모는 인천 문학",
+        "link": "https://n.news.naver.com/mnews/article/023/0004018546",
         "source": "네이버 뉴스"
       },
       {
-        "title": "'투표록 사후 위·변조' 선관위 직원 구속적부심 기각…구속 유지",
-        "link": "https://n.news.naver.com/mnews/article/421/0009373366",
+        "title": "이정현 검찰총장 후보자 청문회 준비단 구성…단장에 박규형",
+        "link": "https://n.news.naver.com/mnews/article/018/0006433397",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이정현 검찰총장 후보자 청문회 준비 시작…'공소청 본청 검사' 다수 배치",
-        "link": "https://n.news.naver.com/mnews/article/586/0000145448",
+        "title": "제주까지 덮친 기름띠… 추위 속 힘겨운 방제작업",
+        "link": "https://n.news.naver.com/mnews/article/081/0003713662",
         "source": "네이버 뉴스"
       },
       {
-        "title": "노후 준비 1순위는 국민연금…노후 생활비는 기초연금 의존",
-        "link": "https://n.news.naver.com/mnews/article/014/0005627113",
+        "title": "‘서강대교 회군’ 보국훈장 조성현 대령에 징역 7년 구형",
+        "link": "https://n.news.naver.com/mnews/article/020/0003773837",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-31 17:44"
+  "updated": "2026-12-31 23:15"
 }
