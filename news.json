@@ -2,62 +2,72 @@
   "categories": {
     "IT": [
       {
-        "title": "정부 4.6조 출자…‘세계 최상위 AI’ 만들 민관 합작사 세운다",
-        "link": "https://n.news.naver.com/mnews/article/028/0002839229",
+        "title": "배경훈 \"10조 개 파라미터 프런티어AI 도전\"",
+        "link": "https://n.news.naver.com/mnews/article/421/0009373204",
         "source": "네이버 뉴스"
       },
       {
-        "title": "박관호 시대 막내린 위메이드…中 자본 체제로",
-        "link": "https://n.news.naver.com/mnews/article/648/0000053885",
+        "title": "포스코DX, 제조기업 AX 추진 본격화",
+        "link": "https://n.news.naver.com/mnews/article/022/0004187088",
         "source": "네이버 뉴스"
       },
       {
-        "title": "티빙, 1년 넘게 CI 안전조치 소홀…과태료 1125만원 제재",
-        "link": "https://n.news.naver.com/mnews/article/014/0005626800",
+        "title": "SW 기술자 하루 평균임금 43만5345원…전년 比 5%↑",
+        "link": "https://n.news.naver.com/mnews/article/366/0001215057",
         "source": "네이버 뉴스"
       },
       {
-        "title": "클로드, 개인 PC 정보 무단 수집 논란",
-        "link": "https://n.news.naver.com/mnews/article/022/0004186726",
+        "title": "글로벌 이용자가 선택한 ‘K-게임’은 ‘배틀그라운드’…“‘한국산’ 긍정적”",
+        "link": "https://n.news.naver.com/mnews/article/009/0005784630",
         "source": "네이버 뉴스"
       },
       {
-        "title": "내년 AI GPU 3.3만장 공급 … 활용 못하면 회수후 재배분",
-        "link": "https://n.news.naver.com/mnews/article/009/0005784835",
+        "title": "'KT 이음큐브'서 KTX 예매·결제 지원…환승 검색까지 한 번에",
+        "link": "https://n.news.naver.com/mnews/article/138/0002253853",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
+        "title": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xclBkS0JKZTR6TGctUnZqY01meGNIc09BNnEyY2xsOHNnTk9tSUtzaHQ3WnNlMlB2eEJDenJacEVBdVdDN09FOUFibHJvdGFQVDVXRA?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "반도체가 불러온 변화의 바람…광주 대학가 ‘들썩’ - 광주드림",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxQkNiQlByeFF4eEp3eVgwc2VxQ21hZEtPUUt6b0xxX21Fa1Q4Y2F1aE9adXBKbFE0c2trZnJjMXZoSmhPU1VOcG45dFhCUFRaWDBCOU9PeTR5U1RwcVB5V0FWVEZrazA3WEE?oc=5",
+        "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwN2VkRmxGbXZJMW9zYk5KTm5YdGJNRVViREZsaGNuYlRQd3RuRHZLSTV4UVZZQlNYUFlGVXQxQlFVd2piLWtza1RHdndIaFFrWkpfaWE0bE5FZ9IBX0FVX3lxTE9kN0ZNUXp4OU5meU9pQzZ6OERWRWs4TlVqY2ROQV8yemFLb1BEYzFtN0FOcjZVSmRHYnpqNmZtRjlzaWNZdkQ5UXJ6QjNUY2ZMaU4wT0xNNVJSTWoxSjl3?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "수출 전망 '맑음'...\"반도체 호조 전망\" - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLRG9OTkNTVXg2Y3ZOdmx2X05qb2c0NTlPcEZ1bXJDdHU5OG43RWNoc0hXZDR3NnhycVM0MXZxSTNPaUQydWFBZ2Vnd1lrSHg2d2tLamFNZFNUN2IyQmc?oc=5",
+        "title": "윤종군 “반도체 소부장 안성캠퍼스 산단계획 최종 승인” - 경기일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbDRGT2VzUTJoZEFOOE51RUIySEZTV295VlBJWExzaW5Zd3lGcTNDYjZwUzFlQzFYMy1YaGw3ZFJXLUdtaW1menpFOTlrak5TMUhIUHRBLUFmdTQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 - 기후에너지데이터뱅크",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UnpPa0RLY3g0ZEhRbWpuZjk5c2tjaldhWlFFSDBlU0hRcHpjdmVxc2RWWGxpZVVyVUFrX3d2YzRqYUl5SVFZeXRYaHBIUy01N2tiNGxSSjZWQ2paUXc?oc=5",
+        "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1ZsQV94eVVkQl9UQTZ5ekR4eG1wQlFadmVENE9kbWZGcks4Z25lM1ZFdkVmU3lDUnhJZnNzWEVISFE3NjE2Y3pqUlFEOE5iQmNkMDVrMU5BY03SAWBBVV95cUxNLVlKNUZTdkFQMmpieGk4UFlpb0RQSUNfdkVsZFpabHRMNU8zYmdQaTAxLXhtUk5OOUk1VDN4UEk2b211WmJ1YnBFYWxwbGxjZFAzNkdkVXRMb18wWFlRMkg?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "美, 대중 반도체 통제법 새해 첫날 자동 발효…복잡해진 한·중·일 '공급망 셈법' - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zREd1d2hUTDNSUHJZaXFYSHBDeENXTW5vZ2ItMGhCM0lodkgwNHdfNDJFcmVGdEFtR0lzUGRUVlpscFN3Vkh6ZllSdTRDZw?oc=5",
+        "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\" - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OMVRBUldUaXdRUmlXdHFmdDg2UUMxU2hHNUwtS3hPNkttNmJ0bUFzd1pCU3NoaS1xNWdYN0x5UEtueXpveHBQQmVBRTZvX3p3c1RwUUdwWFE2NmZDRVh3?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
       {
-        "title": "[AI와 미래] 2027년, 인공지능이 바꿀 대한민국의 10가지 풍경 - 강릉뉴스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XQW4tMHg5aUpzaFZ1QTlkcGVkQU1LdkpVRUhRbE1teFZ6TTRlSlItcUpQS3BkSXNfOE8ySGdmUTBVMmJlNVdEMEhmTTh3VHZobjEwdF82SVJ0Y1hEMGhFZkx6NDB1ZFZTSXdFOTNGZw?oc=5",
+        "title": "MS 인공지능 CEO \"AI 통제 상실 올 수도\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRzhpWHczSjFnelVIdmlIRGJYY1BoYzN6N0J0ZkRuSWxOYUJqUHk2UDBSNWNfWmhYdmJqVVlRb3V6ZnZiSGRXY2ZlcnkwSzM3MkZ5Q1Z6UzRUWXZnSW9FSDdNc3IxQnc?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "경북교육청, 인공지능(AI) 시대 지능형 사이버 위협에 선제 대응 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNjZBc01MRTAtR0s5UVVMV1pSRTZrWnl1cWV0Y2lXVU9qNHJrQms3QmFrSXF1SVNPb1hlOUpBYmNNRS1jdUtGaXRsWldMUkNKVDNmZ00zOVVtNnJESlF5QS1xWXlBZw?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "국가유산청, 경복궁에서 인공지능(AI) 해설 서비스 시범 운영 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNlZVLVZUREo1RERFOHVpV0hjWm43X0FzZzNWNEhTLVNlX2R3V1pOcWg2bDh0c1k1ZWJ1RTMxa2E0NnlmdVNycFhEc01IRTZuNFdYeFhCQk5TUkdnRWhHa3d0bGI?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -66,48 +76,38 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포 - 보안뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협 - 인공지능신문",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04aW1uckxmMGRDN1JOUVFZV0dyTDMyTUtKNHZ2cmwtMi1uM3hsXy1TTmk3OVZFaDdsLXgwV2lTVGh0eHhPVldOVFgwdnQyX2lzaFpLNV9tQnp6WUFFb3BDNmFBUmotSW8?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "오픈AI 인공지능 'GPT-Ada', 로봇 손으로 피아노 연주 - 로봇신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94UlliRkV1NlRNMWk2Vms0T05ZRG5WR2l3RVpqNTkzTC14RkVRWElWUXhZRklpNUw5Y1JmVFlVNG8xVFFMcmNfT1BDbHJPU1doc20xLU9yQTZYOGJRWkg3dXhxZDhTVzVpNF9INQ?oc=5",
+        "title": "코아스 “인공지능 전환 딛고 사회에 긍정 영향 미치는 가구 기업으로“ [이화 AI 특화 공동훈련센터] - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WYW9UcEdHeV9QSlBIX1VUVXlhYndOdV9zNW52akxHODVCMVZqM2lYMVYyX3dzRzhxSFQzR3BhMWdtbVI0czJHZ1poV2FNX3o1UU5xdzVTS1VRQ0p1d2tCSFFIT0ktTDhmQXBPV2ZJMNIBZkFVX3lxTE4yTWRpcGM2QVZDZGdjOXhwRWxoQWxKd1lqWjVfNTh1VGxVU2hyMjB5WUtsYWRsQlg3Q2ZOVmZjYUJ3YXl3aFU3UVRGcUUzX3hnQVVXYmpwYnd1V3N4WVZIV0piR1JfZw?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "홈플러스 피해 투자자들 “김병주 MBK회장 불기소 재고하라” 항고",
-        "link": "https://n.news.naver.com/mnews/article/020/0003773479",
+        "title": "27년째 찾아온 전주 노송동 ‘얼굴없는 천사’",
+        "link": "https://n.news.naver.com/mnews/article/022/0004187098",
         "source": "네이버 뉴스"
       },
       {
-        "title": "광주비엔날레 ‘대만관’ 명칭 변경 외교적 파장 책임은 “대표이사 해임” [이슈플러스]",
-        "link": "https://n.news.naver.com/mnews/article/022/0004187090",
+        "title": "50대 이상이 생각하는 노후 시작 나이는 69.8세",
+        "link": "https://n.news.naver.com/mnews/article/003/0014416961",
         "source": "네이버 뉴스"
       },
       {
-        "title": "최윤범 고려아연 회장 불기소…'유상증자 불공정거래 의혹' 수사 2년만",
-        "link": "https://n.news.naver.com/mnews/article/421/0009373411",
+        "title": "세금 체납자 1200만명 전수조사…관리인력 5배 늘린다",
+        "link": "https://n.news.naver.com/mnews/article/008/0005462356",
         "source": "네이버 뉴스"
       },
       {
-        "title": "눈·비 속 묵은해 배웅…목요일(31일) 빙판길·살얼음 주의",
-        "link": "https://n.news.naver.com/mnews/article/662/0000111704",
+        "title": "서울경제진흥원 신임 대표이사에 이수연 전 서울시 경제실장",
+        "link": "https://n.news.naver.com/mnews/article/055/0001414387",
         "source": "네이버 뉴스"
       },
       {
-        "title": "지난해 고독사 처음 4천 명 넘어‥70대 이상 17% 급증",
-        "link": "https://n.news.naver.com/mnews/article/214/0001545336",
+        "title": "방학인데 새벽까지 5000명 모였다…경상국립대생들 ‘대법원장 탄핵 규탄’",
+        "link": "https://n.news.naver.com/mnews/article/009/0005785077",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-30 21:36"
+  "updated": "2026-12-31 02:16"
 }
