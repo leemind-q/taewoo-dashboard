@@ -2,35 +2,45 @@
   "categories": {
     "IT": [
       {
-        "title": "정부, 내년 GPU 3만3000장 배분…올해보다 2만4000장 확대",
-        "link": "https://n.news.naver.com/mnews/article/277/0005862708",
+        "title": "네이버 '버드' 소상공인 AI 비서로…쿠폰 발급부터 매출 분석까지",
+        "link": "https://n.news.naver.com/mnews/article/018/0006433172",
         "source": "네이버 뉴스"
       },
       {
-        "title": "수수료 5%p 깎아주는 구글의 셈법…생태계 영향력 더 커지나 [IT클로즈업]",
-        "link": "https://n.news.naver.com/mnews/article/138/0002253922",
+        "title": "오태석 우주청장 “누리호 6차, 차질없이…국민성장펀드로 성장 지원”",
+        "link": "https://n.news.naver.com/mnews/article/018/0006433561",
         "source": "네이버 뉴스"
       },
       {
-        "title": "AI에 어디까지 맡길까…NIA ‘새해 12대 AI·디지털 트렌드’ 전망",
-        "link": "https://n.news.naver.com/mnews/article/025/0003576556",
+        "title": "정부, 내년 GPU 3만3천 장 배분...올해보다 3.7배↑",
+        "link": "https://n.news.naver.com/mnews/article/052/0002454039",
         "source": "네이버 뉴스"
       },
       {
-        "title": "KT AI 서비스 '이음큐브', KTX 열차 조회·예매·결제 지원",
-        "link": "https://n.news.naver.com/mnews/article/001/0016529336",
+        "title": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단”",
+        "link": "https://n.news.naver.com/mnews/article/009/0005785078",
         "source": "네이버 뉴스"
       },
       {
-        "title": "카카오 '프로젝트 단골' 39개 상권 지원…온라인 매출 3.7배[테크스냅]",
-        "link": "https://n.news.naver.com/mnews/article/001/0016529445",
+        "title": "배경훈 “프론티어 AI 개발 본격 착수…피지컬 AI 핵심기술 국산화”",
+        "link": "https://n.news.naver.com/mnews/article/081/0003713964",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
       {
-        "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
+        "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VazlkTV9PcGROZUo0N1ZncnN5Z0dvVjZmZWlwM3J3VDZIMU1nOVUxZE8zdzFKaXRRN2JSNUg2ell3WDFoUl84WTdOZTNuZUFpUW1mR2lGZ21yaWpVSllrS0tFdVlST0tzQUdxTlRSUlNzWWNuV1HSAWZBVV95cUxQeXlxRjlKU0hxM1hnaDZ3LUdqME12eG1yeEpGclA5el9oNmFHS1ZRbXFpX3ZERU5oYkFjWTI0MmN3NlpOUDNEZ1Byd3R0RDZoUjF2U0s3T0UtUlBSR3pHdkh3dGFHbWc?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "SK하이닉스, 반도체 증산 위해 9조원 규모 DUV 노광장비 도입 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDU4MTJrNW16TE1Kc0VQakJvUXBoUENOcGwteV9hNzNpYkhJMUFISGpjUGpYZzJPbkpoazd2U2FoN2xnSnRxX2tFVzNlTkpvdnZXdGpFcDRYTWJfaUwzWFdWckRVN3hjdVVjNjFsamV3dTJpRnlRbVVMejNyZmVYUjY0Yw?oc=5",
         "source": "구글 뉴스"
       },
       {
@@ -39,18 +49,8 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "전남공고, '반도체 마이스터고' 전환 추진…2029년 개교 목표 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EOEJWbjNDWkYwZldWcjNLVS1mX1lER3pCVUJKdjBoSzhZVlR3N29qZkl0Y3M1UDV6R2VYVV9LZjBDVW9JZkEyQmZ3Zk9pUGlaX0N1dTh1QXlKZHPSAWBBVV95cUxQdG94SXNSN0hmMzYxQjZqSVA4T01iR3ZhOUdhVXV3azM3WV95REFtc1RlWVV6ek81Y1BQd3liYmVkeEVEcEJoVG5OMkl6a2RoSVJ3R3VMV2RweHNYcFJmRXg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 인수...434억원 규모 - 서울경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2bXpHb21zSDNYTklWNEdpbFpQMVk3RGtGbmNIR1BYaThRYzBqRG9MSDVRQUZQNWltcXNWamRTMVR6SFdYVkt0dkNDUWlIRTd0bEHSAVNBVV95cUxNSy1COEpQSzRuV3J5enEyZmVvYWNqcnlOSWpITjdiZGd4QkJDcDZ5RFUyTUVTUE01WFlqZHV0Y2p1eld2SVU2Z25ZTkVvU0N1WlRIUQ?oc=5",
+        "title": "반도체 세수 늘어난 용인·평택·이천…내년 보통교부세 못 받는다 - 서울경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBRlh6b0xrdnh3T3E0ZWtvTWNxNTk0anB0dFdFWmNFUkROX09yODM1OEFjaGVWcmU1dEdlZ1R6eHRSZndUMlQtUDk0c3c4STk5N3fSAVNBVV95cUxNT2dvNG5hbF9SNjVBQ0p1N01BcjQxYnd2WjRydE5JeHRpaVRoUDNZTHFEUndTaEZtLVk3c3ppYlF4Rm9tSktmYnFzSENYajRhUi1KVQ?oc=5",
         "source": "구글 뉴스"
       }
     ],
@@ -66,48 +66,48 @@
         "source": "구글 뉴스"
       },
       {
-        "title": "경북교육청, 인공지능(AI) 시대 지능형 사이버 위협에 선제 대응 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNjZBc01MRTAtR0s5UVVMV1pSRTZrWnl1cWV0Y2lXVU9qNHJrQms3QmFrSXF1SVNPb1hlOUpBYmNNRS1jdUtGaXRsWldMUkNKVDNmZ00zOVVtNnJESlF5QS1xWXlBZw?oc=5",
+        "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포 - 보안뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "일터 AI 도입 기준 나왔다… 고용부, ‘7대 노동 인공지능 윤리원칙’ 발표 - 안전정보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcTVOQXd3bTk0SllEMU9PdTJubFY3RERQTDA1WDVvTndRQnRxcHMwa3NkMVpKcVZLbzl6RWlrWUM0cFRWYWxaWTYxel9QZW4tOW93OU5ZWWJDNm5hdnVPU2pFOVlSTVA5SUhLZw?oc=5",
+        "title": "[노성열의 AI경제] 인공지능이 우리에게 던진 질문, ＂인간이란 무엇인가＂ - KPI뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMRENLQjBQNTdOdnhVaG5ad3BMeVJfODZ2aVZfd2dEdlJhMV9jeUxTVEJ5RmFSRE9vTUhMVXhhdmFFWWQ1N3IwcDF4QzZrSzBfUDlxLTZjb19SYUxX0gFTQVVfeXFMTmw2WlUtaGtKbHBaZGJiQWRvYzl1a2RHMUZwYXRWekZ5SVUzTE1wQ3ZZelZCSnFuNUx1VmlGa1M3dVBfNFpSc2xJRFAtSXNyUUI1M1k?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MDR6a3NoUmJXdnViVTlydzd2d0ZGQnR4eEtCTUdrbG5IMnY0M09jOVdxcDd4UjNaOHFBLU9GQ0o4XzRuSVVSeE1Kc0Vzd2Q3YUlfTUNYeG9qZ3PSAWBBVV95cUxPMkNOOGZralJZU3ZpZHZHQlQ2S1l6THkzcnhqWjNPSHlmR2EyeTVxZHVOX1pLVDNUTUY5SVY3LU5yN1RSbzdDMDdlVGRxWHZFbjg3TGk0bnkzWUR2b1QtR1o?oc=5",
+        "title": "\"AI가 스스로 돈 벌고, 국가시설 공격\"…MS 인공지능 수장 '내년 재앙' 경고 - 시애틀N",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50T1ZXVkpQSTU5dFVSTXpJXzhYWG00TWFOWEdIbWpvQWpDTnk5cTFYNWtJUHhHNFFCSFdUZmVEZTJNZkJOT1djdGtsaw?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "대학생들 “曺탄핵 철회 안하면 내달 8일 2차 총궐기”",
-        "link": "https://n.news.naver.com/mnews/article/020/0003773798",
+        "title": "10억 들여 'MZ 핫플' 차렸는데…남녀 혼탕 금지에 '날벼락'",
+        "link": "https://n.news.naver.com/mnews/article/015/0005371979",
         "source": "네이버 뉴스"
       },
       {
-        "title": "부산 북항 돔 아레나 건립 본궤도…시민사회·정치권 \"유치 넘어 내실 다져야\"",
-        "link": "https://n.news.naver.com/mnews/article/629/0000567063",
+        "title": "이화영 아내 “李정권서도 남편은 감옥에…모든 게 원망스럽다”",
+        "link": "https://n.news.naver.com/mnews/article/025/0003576508",
         "source": "네이버 뉴스"
       },
       {
-        "title": "광주FC 해산까지 언급한 민형배, 팬들과 기싸움?…'역따봉' 논란",
-        "link": "https://n.news.naver.com/mnews/article/079/0004225497",
+        "title": "'투표록 사후 위·변조' 선관위 직원 구속적부심 기각…구속 유지",
+        "link": "https://n.news.naver.com/mnews/article/421/0009373366",
         "source": "네이버 뉴스"
       },
       {
-        "title": "성남시, 시의회에 2027년 예산안 재의 요구 방침",
-        "link": "https://n.news.naver.com/mnews/article/011/0004698300",
+        "title": "이정현 검찰총장 후보자 청문회 준비 시작…'공소청 본청 검사' 다수 배치",
+        "link": "https://n.news.naver.com/mnews/article/586/0000145448",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘청와대 학생총회 저지 공문’ 허위 글… 경찰, 내사 착수",
-        "link": "https://n.news.naver.com/mnews/article/023/0004018601",
+        "title": "노후 준비 1순위는 국민연금…노후 생활비는 기초연금 의존",
+        "link": "https://n.news.naver.com/mnews/article/014/0005627113",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-31 09:44"
+  "updated": "2026-12-31 17:44"
 }
