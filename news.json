@@ -2,8 +2,13 @@
   "categories": {
     "IT": [
       {
-        "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화”",
-        "link": "https://n.news.naver.com/mnews/article/009/0005785629",
+        "title": "LG유플러스, 고객 1170명과 'Simply. U+' 1주년 연말 행사",
+        "link": "https://n.news.naver.com/mnews/article/018/0006433673",
+        "source": "네이버 뉴스"
+      },
+      {
+        "title": "정재헌 SKT 대표 \"따뜻한 패기로 통신 혁신·AI 사업화\"[신년사]",
+        "link": "https://n.news.naver.com/mnews/article/031/0001088796",
         "source": "네이버 뉴스"
       },
       {
@@ -12,49 +17,49 @@
         "source": "네이버 뉴스"
       },
       {
-        "title": "해킹 막으려 만든 AI가 해커 손에…제미나이 해킹으로 벌어진 일[AI세계속으로]",
-        "link": "https://n.news.naver.com/mnews/article/277/0005863260",
-        "source": "네이버 뉴스"
-      },
-      {
         "title": "올해 SW 기술자 일평균 임금 43만 5천 원…전년 대비 4.96%↑",
         "link": "https://n.news.naver.com/mnews/article/055/0001414431",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘인앱결제 갑질’ 구글, 결국 빗장 풀었다…국내 외부결제 허용",
-        "link": "https://n.news.naver.com/mnews/article/018/0006433495",
+        "title": "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+        "link": "https://n.news.naver.com/mnews/article/092/0002451577",
         "source": "네이버 뉴스"
       }
     ],
     "반도체": [
+      {
+        "title": "K-반도체 ’HBM 내전’, 2027년 글로벌 1위는 누구 By FinancialPost - Investing.com 한국어",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tdWN4TkpFT1N1bDZhOXRyRXRoQXE1eDVOWFh0dXRZcGlBajRxeFpKaXZEUHR4aE9JX01rdDYyYnozaTdyNG83VmxYNk9YTW1VdHN2VmNmaXlXbmJKOHVBSjU5T0lCSk9rTFgzWGdxZmM?oc=5",
+        "source": "구글 뉴스"
+      },
+      {
+        "title": "K-반도체 투톱, 올해 영업이익 첫 ‘합산 1000조’ 넘본다 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SWWtzaDBXQ3h2dk9uWGQ0ZGdyQVZjY2tPNTdtXy04Y21lMGpIVHZpLTZhUk85RHpXc2JPY28zMnRMWTV3V3l6R1dHUEhObk1LeE00XzQ0TllLdnc?oc=5",
+        "source": "구글 뉴스"
+      },
       {
         "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "中 반도체 더 막는다더니…美, 中 D램 1위 블랙리스트서 뺀 이유 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mcGJSRzlCN1hLTy1DQmlHR1hndzA1MDNrVmQ1NTRmaFJnLTZMTnNfTG1ScUlLVkxZRGFOS3hsTzZ0UW4wblgyV1JMZXdhVVl1SnpZZjVVSmp3UQ?oc=5",
+        "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13WkF1X3RlV3ctb1llMWo4VFZMVGlabVJUX2FSVnV4d2czYXl0VzJUbV9CeVVyMHRHX2lWcUJYb3FRcXlXQnNrUVFuOXRWUQ?oc=5",
         "source": "구글 뉴스"
       },
       {
-        "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려 - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1ZsQV94eVVkQl9UQTZ5ekR4eG1wQlFadmVENE9kbWZGcks4Z25lM1ZFdkVmU3lDUnhJZnNzWEVISFE3NjE2Y3pqUlFEOE5iQmNkMDVrMU5BY03SAWBBVV95cUxNLVlKNUZTdkFQMmpieGk4UFlpb0RQSUNfdkVsZFpabHRMNU8zYmdQaTAxLXhtUk5OOUk1VDN4UEk2b211WmJ1YnBFYWxwbGxjZFAzNkdkVXRMb18wWFlRMkg?oc=5",
-        "source": "구글 뉴스"
-      },
-      {
-        "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
+        "title": "작년 수출 1조2천억 달러 '역대 최대'‥반도체 월 수출 첫 700억 달러 돌파 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUkVyUTU0YjM3Y0RzeklWSi1EUE5IMHlHdW85Ml9lN2IxNlBkQWVaS1VlRGxjNmR0cDR6TUJYVjhSMk11YVhNaDcwMXk2NFFEdHh3UTFrblRJUGpLS0xjQkNZOGxEdFVSMTE5UHhNNDY5bDlfQVHSAXZBVV95cUxNRjZKVDJYdXF2a3V1b3dXbmw2OGFhYU8xSm1UbGJEVmlmYTc2N3VqOEszTVVVOWVnLWE4c3U5bUh0c0g0UFNOU05OSWpxc08wRWZQT2Z3ekFJaUFtdlZMMUlKa3VOSjBCZXI5dnFSbjg1T0RCNnBn?oc=5",
         "source": "구글 뉴스"
       }
     ],
     "AI": [
+      {
+        "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다 - 인공지능신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zak9jTXZCZk5McTF4MlpHSXBScklaZEp0Y1FxQU51YVdTSEJONVJtSWRnYWZoSXExaEMwMnluUkxka0Y3Wlg3RjRkUTFSNmZwSHZ4WW52NGk4a093NWZTcGpXUEU4OXc?oc=5",
+        "source": "구글 뉴스"
+      },
       {
         "title": "철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나? [월드 이슈] - KBS 뉴스",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSTJiN0NmYWZIQnBHU0VxOHB4UVNQSWZMS1ZoX3BLcy1FVGRyd1FVMDVNVGFDSEpZcXg3VjhaOVQ1ZHhXZzYyTDNzMW1ZQnhERVlXbl9kNzBHZFR1NWYwbWs5OENQdw?oc=5",
@@ -74,40 +79,35 @@
         "title": "MS 인공지능 CEO \"AI 통제 상실 올 수도\" - 연합뉴스TV",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRzhpWHczSjFnelVIdmlIRGJYY1BoYzN6N0J0ZkRuSWxOYUJqUHk2UDBSNWNfWmhYdmJqVVlRb3V6ZnZiSGRXY2ZlcnkwSzM3MkZ5Q1Z6UzRUWXZnSW9FSDdNc3IxQnc?oc=5",
         "source": "구글 뉴스"
-      },
-      {
-        "title": "\"AI가 스스로 돈 벌고, 국가시설 공격\"…MS 인공지능 수장 '내년 재앙' 경고 - 시애틀N",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50T1ZXVkpQSTU5dFVSTXpJXzhYWG00TWFOWEdIbWpvQWpDTnk5cTFYNWtJUHhHNFFCSFdUZmVEZTJNZkJOT1djdGtsaw?oc=5",
-        "source": "구글 뉴스"
       }
     ],
     "사회": [
       {
-        "title": "조희대 측 “대법관 격려금 지급에 대법원장 관여 안해”···국회 측 “감사원은 조 대법원장 지목”",
-        "link": "https://n.news.naver.com/mnews/article/032/0003492458",
+        "title": "어린이합창단 불러놓고 ‘공연 외면’…“불찰” 사과한 구체육회",
+        "link": "https://n.news.naver.com/mnews/article/025/0003576612",
         "source": "네이버 뉴스"
       },
       {
-        "title": "문체부, 대규모 돔구장 후보지로 부산 북항 선정...중규모는 인천 문학",
-        "link": "https://n.news.naver.com/mnews/article/023/0004018546",
+        "title": "또 구속 실패…보안 관리 부실 은폐 선관위 직원 2명, 영장 기각",
+        "link": "https://n.news.naver.com/mnews/article/021/0002843893",
         "source": "네이버 뉴스"
       },
       {
-        "title": "이정현 검찰총장 후보자 청문회 준비단 구성…단장에 박규형",
-        "link": "https://n.news.naver.com/mnews/article/018/0006433397",
+        "title": "‘정미년’ 새해 첫 아기는 젬젬이·조이·삐삐…“밝은 세상에서 살길”",
+        "link": "https://n.news.naver.com/mnews/article/025/0003576667",
         "source": "네이버 뉴스"
       },
       {
-        "title": "제주까지 덮친 기름띠… 추위 속 힘겨운 방제작업",
-        "link": "https://n.news.naver.com/mnews/article/081/0003713662",
+        "title": "\"철회 안 하면 다시 국회로\"‥2차 총궐기 예고",
+        "link": "https://n.news.naver.com/mnews/article/214/0001545691",
         "source": "네이버 뉴스"
       },
       {
-        "title": "‘서강대교 회군’ 보국훈장 조성현 대령에 징역 7년 구형",
-        "link": "https://n.news.naver.com/mnews/article/020/0003773837",
+        "title": "최대호 안양시장 \"도시의 가능성을 현실로\"",
+        "link": "https://n.news.naver.com/mnews/article/119/0003173102",
         "source": "네이버 뉴스"
       }
     ]
   },
-  "updated": "2026-12-31 23:15"
+  "updated": "2027-01-01 03:55"
 }
